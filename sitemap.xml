@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://wanderingcities.com/</loc><lastmod>2026-11-28</lastmod></url>
-  <url><loc>https://wanderingcities.com/de/</loc><lastmod>2026-11-28</lastmod></url>
-  <url><loc>https://wanderingcities.com/nl/</loc><lastmod>2026-11-28</lastmod></url>
-  <url><loc>https://wanderingcities.com/fr/</loc><lastmod>2026-11-28</lastmod></url>
-  <url><loc>https://wanderingcities.com/es/</loc><lastmod>2026-11-28</lastmod></url>
-  <url><loc>https://wanderingcities.com/it/</loc><lastmod>2026-11-28</lastmod></url>
+  <url><loc>https://wanderingcities.com/</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://wanderingcities.com/de/</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://wanderingcities.com/nl/</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://wanderingcities.com/fr/</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://wanderingcities.com/es/</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://wanderingcities.com/it/</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://wanderingcities.com/about/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://wanderingcities.com/de/about/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://wanderingcities.com/nl/about/</loc><lastmod>2026-11-23</lastmod></url>
@@ -2200,18 +2200,24 @@
   <url><loc>https://wanderingcities.com/fr/netherlands/schiedam/story/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://wanderingcities.com/es/netherlands/schiedam/story/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://wanderingcities.com/it/netherlands/schiedam/story/</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://wanderingcities.com/belgium/sint-niklaas/</loc><lastmod>2026-11-28</lastmod></url>
-  <url><loc>https://wanderingcities.com/de/belgium/sint-niklaas/</loc><lastmod>2026-11-28</lastmod></url>
-  <url><loc>https://wanderingcities.com/nl/belgium/sint-niklaas/</loc><lastmod>2026-11-28</lastmod></url>
-  <url><loc>https://wanderingcities.com/fr/belgium/sint-niklaas/</loc><lastmod>2026-11-28</lastmod></url>
-  <url><loc>https://wanderingcities.com/es/belgium/sint-niklaas/</loc><lastmod>2026-11-28</lastmod></url>
-  <url><loc>https://wanderingcities.com/it/belgium/sint-niklaas/</loc><lastmod>2026-11-28</lastmod></url>
-  <url><loc>https://wanderingcities.com/belgium/sint-niklaas/podcast/</loc><lastmod>2026-11-28</lastmod></url>
-  <url><loc>https://wanderingcities.com/de/belgium/sint-niklaas/podcast/</loc><lastmod>2026-11-28</lastmod></url>
-  <url><loc>https://wanderingcities.com/nl/belgium/sint-niklaas/podcast/</loc><lastmod>2026-11-28</lastmod></url>
-  <url><loc>https://wanderingcities.com/fr/belgium/sint-niklaas/podcast/</loc><lastmod>2026-11-28</lastmod></url>
-  <url><loc>https://wanderingcities.com/es/belgium/sint-niklaas/podcast/</loc><lastmod>2026-11-28</lastmod></url>
-  <url><loc>https://wanderingcities.com/it/belgium/sint-niklaas/podcast/</loc><lastmod>2026-11-28</lastmod></url>
+  <url><loc>https://wanderingcities.com/belgium/sint-niklaas/</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://wanderingcities.com/de/belgium/sint-niklaas/</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://wanderingcities.com/nl/belgium/sint-niklaas/</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://wanderingcities.com/fr/belgium/sint-niklaas/</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://wanderingcities.com/es/belgium/sint-niklaas/</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://wanderingcities.com/it/belgium/sint-niklaas/</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://wanderingcities.com/belgium/sint-niklaas/podcast/</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://wanderingcities.com/de/belgium/sint-niklaas/podcast/</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://wanderingcities.com/nl/belgium/sint-niklaas/podcast/</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://wanderingcities.com/fr/belgium/sint-niklaas/podcast/</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://wanderingcities.com/es/belgium/sint-niklaas/podcast/</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://wanderingcities.com/it/belgium/sint-niklaas/podcast/</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://wanderingcities.com/belgium/sint-niklaas/map/</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://wanderingcities.com/de/belgium/sint-niklaas/map/</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://wanderingcities.com/nl/belgium/sint-niklaas/map/</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://wanderingcities.com/fr/belgium/sint-niklaas/map/</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://wanderingcities.com/es/belgium/sint-niklaas/map/</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://wanderingcities.com/it/belgium/sint-niklaas/map/</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://wanderingcities.com/netherlands/sittard/</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://wanderingcities.com/de/netherlands/sittard/</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://wanderingcities.com/nl/netherlands/sittard/</loc><lastmod>2026-11-26</lastmod></url>
