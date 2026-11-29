@@ -14,7 +14,47 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-de-3000.jpg"/>
-    <lastBuildDate>Sun, 29 Nov 2026 04:37:20 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 19:12:31 +0000</lastBuildDate>
+    <item>
+      <title>Ath Reiseführer &amp; Geschichte | Wenn hölzerne Riesen Hochzeit feiern</title>
+      <link>https://wanderingcities.com/de/belgium/ath/</link>
+      <description>Ath, in Belgien, markiert den alten, teils überbauten Lauf der Dender mit blauen LED-Lichtern im Boden, denen man abends etwa 45 Minuten durch enge Gassen bis zum Burbantturm folgt. 2022 strich die UNESCO die Ducasse von ihrer Liste, weil die Figur des Wilden von einer weißen Person mit Blackface, Nasenring und Ketten dargestellt wurde. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
+
+Andere Sprachen und mehr über Ath: https://wanderingcities.com/de/belgium/ath/
+
+Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</description>
+      <itunes:summary>Ath, in Belgien, markiert den alten, teils überbauten Lauf der Dender mit blauen LED-Lichtern im Boden, denen man abends etwa 45 Minuten durch enge Gassen bis zum Burbantturm folgt. 2022 strich die UNESCO die Ducasse von ihrer Liste, weil die Figur des Wilden von einer weißen Person mit Blackface, Nasenring und Ketten dargestellt wurde. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
+
+Andere Sprachen und mehr über Ath: https://wanderingcities.com/de/belgium/ath/
+
+Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/de/de-ath-1056512490-v1.mp3" length="23193619" type="audio/mpeg"/>
+      <guid isPermaLink="false">2df97c89-5938-5560-9db4-800fb887fd19</guid>
+      <pubDate>Sun, 29 Nov 2026 13:30:51 +0000</pubDate>
+      <itunes:duration>00:24:02</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Waterloo Reiseführer &amp; Geschichte | Niederlage auf der nassen Wiese</title>
+      <link>https://wanderingcities.com/de/belgium/waterloo/</link>
+      <description>Waterloo, in Belgien, bedeutet eigentlich „nasse Wiese“, und genau im Schlamm dieser Wiese blieben Napoleons Kanonenkugeln mit einem dumpfen Plop stecken, statt durch die Reihen zu springen. Die Schlacht heißt so wegen Wellington: Er datierte seinen Siegesbericht schlicht mit „Waterloo, 19. Juni 1815“, und die britische Presse druckte ihn am nächsten Tag. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
+
+Andere Sprachen und mehr über Waterloo: https://wanderingcities.com/de/belgium/waterloo/
+
+Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</description>
+      <itunes:summary>Waterloo, in Belgien, bedeutet eigentlich „nasse Wiese“, und genau im Schlamm dieser Wiese blieben Napoleons Kanonenkugeln mit einem dumpfen Plop stecken, statt durch die Reihen zu springen. Die Schlacht heißt so wegen Wellington: Er datierte seinen Siegesbericht schlicht mit „Waterloo, 19. Juni 1815“, und die britische Presse druckte ihn am nächsten Tag. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
+
+Andere Sprachen und mehr über Waterloo: https://wanderingcities.com/de/belgium/waterloo/
+
+Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/de/de-waterloo-1056353647-v1.mp3" length="17939455" type="audio/mpeg"/>
+      <guid isPermaLink="false">e5b36e8a-2e41-523d-8506-684c1ceed037</guid>
+      <pubDate>Sun, 29 Nov 2026 12:00:43 +0000</pubDate>
+      <itunes:duration>00:18:34</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Dendermonde Reiseführer &amp; Geschichte | Vom Millionenschatz zur Pferdewurst</title>
       <link>https://wanderingcities.com/de/belgium/dendermonde/</link>

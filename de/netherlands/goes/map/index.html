@@ -16,9 +16,9 @@
 <script>
 window.WC={lang:"de",alt:{"en": "/netherlands/goes/map/", "de": "/de/netherlands/goes/map/", "nl": "/nl/netherlands/goes/map/", "fr": "/fr/netherlands/goes/map/", "es": "/es/netherlands/goes/map/", "it": "/it/netherlands/goes/map/"},fixed:1,go(l,auto){if(!auto)try{localStorage.setItem('wc-lang',l)}catch(e){}const p=new URLSearchParams(location.search);p.delete('lang');const f=p.get('from'),m=f&&f.match(/^\/(?:[a-z]{2}\/)?([a-z0-9-]+\/[a-z0-9-]+\/)$/);if(m)p.set('from',(l==='en'?'/':'/'+l+'/')+m[1]);const h=location.hash.slice(1),s=p.toString(),t=this.alt[l]+(s?'?'+s:'')+(h&&!this.alt[h]?'#'+h:'');auto?location.replace(t):location.href=t}};
 </script>
-<meta name="description" content="Karte von Goes: 20 Sehenswürdigkeiten, 17 davon aus der Folge, mit Fotos und Wegbeschreibung.">
+<meta name="description" content="Karte von Goes: 20 Sehenswürdigkeiten, 17 davon aus der Folge, mit Fotos und Wegbeschreibung. Teil des kostenlosen Reiseführers Wandering Cities.">
 <meta property="og:title" content="Goes Karte: Sehenswürdigkeiten · Wandering Cities">
-<meta property="og:description" content="Karte von Goes: 20 Sehenswürdigkeiten, 17 davon aus der Folge, mit Fotos und Wegbeschreibung.">
+<meta property="og:description" content="Karte von Goes: 20 Sehenswürdigkeiten, 17 davon aus der Folge, mit Fotos und Wegbeschreibung. Teil des kostenlosen Reiseführers Wandering Cities.">
 <meta property="og:url" content="https://wanderingcities.com/de/netherlands/goes/map/">
 <meta property="og:image" content="https://wanderingcities.com/city-art/1528134132.jpg">
 <meta property="og:type" content="website">

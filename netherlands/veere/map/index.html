@@ -17,9 +17,9 @@
 window.WC={lang:"en",alt:{"en": "/netherlands/veere/map/", "de": "/de/netherlands/veere/map/", "nl": "/nl/netherlands/veere/map/", "fr": "/fr/netherlands/veere/map/", "es": "/es/netherlands/veere/map/", "it": "/it/netherlands/veere/map/"},fixed:0,go(l,auto){if(!auto)try{localStorage.setItem('wc-lang',l)}catch(e){}const p=new URLSearchParams(location.search);p.delete('lang');const f=p.get('from'),m=f&&f.match(/^\/(?:[a-z]{2}\/)?([a-z0-9-]+\/[a-z0-9-]+\/)$/);if(m)p.set('from',(l==='en'?'/':'/'+l+'/')+m[1]);const h=location.hash.slice(1),s=p.toString(),t=this.alt[l]+(s?'?'+s:'')+(h&&!this.alt[h]?'#'+h:'');auto?location.replace(t):location.href=t}};
 (()=>{const q=new URLSearchParams(location.search).get('lang'),h=location.hash.slice(1);let s=null;try{s=localStorage.getItem('wc-lang')}catch(e){}const l=[q,h,s,(navigator.language||'en').slice(0,2)].find(x=>x&&WC.alt[x]);if(l&&l!=='en')WC.go(l,1)})();
 </script>
-<meta name="description" content="Map of Veere&#x27;s highlights: 13 places from the Wandering Cities episode, with photos and directions.">
+<meta name="description" content="Map of Veere&#x27;s highlights: 13 places from the Wandering Cities episode, with photos and directions. Part of the free Wandering Cities travel guide.">
 <meta property="og:title" content="Veere map · Wandering Cities">
-<meta property="og:description" content="Map of Veere&#x27;s highlights: 13 places from the Wandering Cities episode, with photos and directions.">
+<meta property="og:description" content="Map of Veere&#x27;s highlights: 13 places from the Wandering Cities episode, with photos and directions. Part of the free Wandering Cities travel guide.">
 <meta property="og:url" content="https://wanderingcities.com/netherlands/veere/map/">
 <meta property="og:image" content="https://wanderingcities.com/city-art/1528999906.jpg">
 <meta property="og:type" content="website">

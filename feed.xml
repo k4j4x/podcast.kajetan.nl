@@ -14,7 +14,7 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-3000.jpg"/>
-    <lastBuildDate>Sun, 29 Nov 2026 04:37:20 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 19:12:31 +0000</lastBuildDate>
     <item>
       <title>Liège Travel Guide &amp; History | 374 Steps and a Rebellious Soul</title>
       <link>https://wanderingcities.com/belgium/liege/?lang=en</link>
@@ -31,8 +31,48 @@ Other languages and more about Liège: https://wanderingcities.com/belgium/liege
 Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, heritage and museum websites. The conversation and voices are AI-generated.</itunes:summary>
       <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/wandering-cities-liège-1056513284-v1.mp3" length="20709648" type="audio/mpeg"/>
       <guid isPermaLink="false">80004813-223d-54c3-b95b-9971695436bc</guid>
-      <pubDate>Sun, 29 Nov 2026 04:34:39 +0000</pubDate>
+      <pubDate>Sun, 29 Nov 2026 19:00:42 +0000</pubDate>
       <itunes:duration>00:21:25</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Ath Travel Guide &amp; History | When Wooden Giants Dance</title>
+      <link>https://wanderingcities.com/belgium/ath/?lang=en</link>
+      <description>Ath, in Belgium, keeps three restored second-century Celtic river boats in a museum, displayed right next to two 12-metre wooden festival giants. In 1667, Louis XIV's army conquered the town in a single day, making it the first French city of the Spanish Netherlands. Listen to the full episode for more stories and tips on what to see.
+
+Other languages and more about Ath: https://wanderingcities.com/belgium/ath/?lang=en
+
+Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, heritage and museum websites. The conversation and voices are AI-generated.</description>
+      <itunes:summary>Ath, in Belgium, keeps three restored second-century Celtic river boats in a museum, displayed right next to two 12-metre wooden festival giants. In 1667, Louis XIV's army conquered the town in a single day, making it the first French city of the Spanish Netherlands. Listen to the full episode for more stories and tips on what to see.
+
+Other languages and more about Ath: https://wanderingcities.com/belgium/ath/?lang=en
+
+Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, heritage and museum websites. The conversation and voices are AI-generated.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/wandering-cities-ath-1056512490-v1.mp3" length="22656010" type="audio/mpeg"/>
+      <guid isPermaLink="false">8d76080e-ab8d-5134-a203-f5d3d4359255</guid>
+      <pubDate>Sun, 29 Nov 2026 13:31:39 +0000</pubDate>
+      <itunes:duration>00:23:26</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Waterloo Travel Guide &amp; History | Defeat on the Wet Meadow</title>
+      <link>https://wanderingcities.com/belgium/waterloo/?lang=en</link>
+      <description>Waterloo, in Belgium, has a farm that was an English field hospital for nearly 6,000 soldiers, where surgeon Charles Bell amputated limbs without modern anesthetics; today it is a microbrewery making Waterloo beer. In 1861, Victor Hugo stayed in Waterloo to finish writing Les Misérables. Listen to the full episode for more stories and tips on what to see.
+
+Other languages and more about Waterloo: https://wanderingcities.com/belgium/waterloo/?lang=en
+
+Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, heritage and museum websites. The conversation and voices are AI-generated.</description>
+      <itunes:summary>Waterloo, in Belgium, has a farm that was an English field hospital for nearly 6,000 soldiers, where surgeon Charles Bell amputated limbs without modern anesthetics; today it is a microbrewery making Waterloo beer. In 1861, Victor Hugo stayed in Waterloo to finish writing Les Misérables. Listen to the full episode for more stories and tips on what to see.
+
+Other languages and more about Waterloo: https://wanderingcities.com/belgium/waterloo/?lang=en
+
+Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, heritage and museum websites. The conversation and voices are AI-generated.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/wandering-cities-waterloo-1056353647-v1.mp3" length="20516482" type="audio/mpeg"/>
+      <guid isPermaLink="false">d46e579d-2370-55df-8452-f52c900134c8</guid>
+      <pubDate>Sun, 29 Nov 2026 12:01:28 +0000</pubDate>
+      <itunes:duration>00:21:13</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>

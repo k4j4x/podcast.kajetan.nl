@@ -16,9 +16,9 @@
 <script>
 window.WC={lang:"it",alt:{"en": "/netherlands/kampen/map/", "de": "/de/netherlands/kampen/map/", "nl": "/nl/netherlands/kampen/map/", "fr": "/fr/netherlands/kampen/map/", "es": "/es/netherlands/kampen/map/", "it": "/it/netherlands/kampen/map/"},fixed:1,go(l,auto){if(!auto)try{localStorage.setItem('wc-lang',l)}catch(e){}const p=new URLSearchParams(location.search);p.delete('lang');const f=p.get('from'),m=f&&f.match(/^\/(?:[a-z]{2}\/)?([a-z0-9-]+\/[a-z0-9-]+\/)$/);if(m)p.set('from',(l==='en'?'/':'/'+l+'/')+m[1]);const h=location.hash.slice(1),s=p.toString(),t=this.alt[l]+(s?'?'+s:'')+(h&&!this.alt[h]?'#'+h:'');auto?location.replace(t):location.href=t}};
 </script>
-<meta name="description" content="Mappa di Kampen: 17 luoghi da vedere, con foto e indicazioni.">
+<meta name="description" content="Mappa di Kampen: 17 luoghi da vedere, con foto e indicazioni. Parte di Wandering Cities: guide di viaggio rapide e gratuite con mappe, cibo e frasi.">
 <meta property="og:title" content="Kampen mappa: luoghi da vedere · Wandering Cities">
-<meta property="og:description" content="Mappa di Kampen: 17 luoghi da vedere, con foto e indicazioni.">
+<meta property="og:description" content="Mappa di Kampen: 17 luoghi da vedere, con foto e indicazioni. Parte di Wandering Cities: guide di viaggio rapide e gratuite con mappe, cibo e frasi.">
 <meta property="og:url" content="https://wanderingcities.com/it/netherlands/kampen/map/">
 <meta property="og:image" content="https://wanderingcities.com/city-art/1528270646.jpg">
 <meta property="og:type" content="website">

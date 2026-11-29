@@ -14,7 +14,47 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-es-3000.jpg"/>
-    <lastBuildDate>Sun, 29 Nov 2026 04:37:21 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 19:12:32 +0000</lastBuildDate>
+    <item>
+      <title>Ath: guía de viaje e historia | Cuando los gigantes cobran vida</title>
+      <link>https://wanderingcities.com/es/belgium/ath/</link>
+      <description>Ath, en Bélgica, saca a la calle cada agosto un caballo de mimbre y madera de más de 630 kilos que 16 hombres, metidos debajo, hacen bailar. En 1667, el ejército de Luis XIV conquistó la ciudad en un solo día, y el rey la bautizó como su pequeño París. Escucha el episodio completo para más historias y consejos sobre qué ver.
+
+Otros idiomas y más sobre Ath: https://wanderingcities.com/es/belgium/ath/
+
+Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de turismo, patrimonio y museos. La conversación y las voces están generadas por IA.</description>
+      <itunes:summary>Ath, en Bélgica, saca a la calle cada agosto un caballo de mimbre y madera de más de 630 kilos que 16 hombres, metidos debajo, hacen bailar. En 1667, el ejército de Luis XIV conquistó la ciudad en un solo día, y el rey la bautizó como su pequeño París. Escucha el episodio completo para más historias y consejos sobre qué ver.
+
+Otros idiomas y más sobre Ath: https://wanderingcities.com/es/belgium/ath/
+
+Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de turismo, patrimonio y museos. La conversación y las voces están generadas por IA.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/es/es-ath-1056512490-v1.mp3" length="23538997" type="audio/mpeg"/>
+      <guid isPermaLink="false">32b48a6d-9520-5826-a8fa-b5061bb82a75</guid>
+      <pubDate>Sun, 29 Nov 2026 14:30:51 +0000</pubDate>
+      <itunes:duration>00:24:23</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Waterloo: guía de viaje e historia | Más allá del campo de batalla</title>
+      <link>https://wanderingcities.com/es/belgium/waterloo/</link>
+      <description>Waterloo, en Bélgica, guarda la granja de Monsanyen, donde los cirujanos británicos operaron sin anestesia a casi 6000 soldados y en cuyo patio hoy funciona una microcervecería. En 1824 levantaron la Colina del León, de 40 metros, con tierra raspada del propio campo de batalla, borrando las lomas que protegieron a la infantería británica. Escucha el episodio completo para más historias y consejos sobre qué ver.
+
+Otros idiomas y más sobre Waterloo: https://wanderingcities.com/es/belgium/waterloo/
+
+Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de turismo, patrimonio y museos. La conversación y las voces están generadas por IA.</description>
+      <itunes:summary>Waterloo, en Bélgica, guarda la granja de Monsanyen, donde los cirujanos británicos operaron sin anestesia a casi 6000 soldados y en cuyo patio hoy funciona una microcervecería. En 1824 levantaron la Colina del León, de 40 metros, con tierra raspada del propio campo de batalla, borrando las lomas que protegieron a la infantería británica. Escucha el episodio completo para más historias y consejos sobre qué ver.
+
+Otros idiomas y más sobre Waterloo: https://wanderingcities.com/es/belgium/waterloo/
+
+Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de turismo, patrimonio y museos. La conversación y las voces están generadas por IA.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/es/es-waterloo-1056353647-v1.mp3" length="13256789" type="audio/mpeg"/>
+      <guid isPermaLink="false">6d60ef1e-2359-58e0-b4ae-e9731ac6177e</guid>
+      <pubDate>Sun, 29 Nov 2026 13:00:31 +0000</pubDate>
+      <itunes:duration>00:13:41</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Dendermonde: guía de viaje e historia | De tesoros ocultos al corcel legendario</title>
       <link>https://wanderingcities.com/es/belgium/dendermonde/</link>

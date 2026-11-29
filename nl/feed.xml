@@ -14,7 +14,47 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-nl-3000.jpg"/>
-    <lastBuildDate>Sun, 29 Nov 2026 04:37:20 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 19:12:31 +0000</lastBuildDate>
+    <item>
+      <title>Aat reisgids &amp; geschiedenis | Als houten reuzen dansen</title>
+      <link>https://wanderingcities.com/nl/belgium/ath/</link>
+      <description>Aat, in België, laat tijdens de Ducas reuzen van 4 meter en ruim 100 kilo dansen: holle poppen van wilgentenen met binnenin een drager in een houten harnas. In 1667 walste het leger van de Franse zonnekoning Lodewijk de 14e in één dag over de verdediging van de stad heen. Luister de hele aflevering voor meer verhalen en tips over wat je moet zien.
+
+Andere talen en meer over Ath: https://wanderingcities.com/nl/belgium/ath/
+
+Bronnen o.a. Wikipedia en Wikivoyage (CC BY-SA 4.0) en officiële websites over toerisme, erfgoed en musea. Het gesprek en de stemmen zijn door AI gegenereerd.</description>
+      <itunes:summary>Aat, in België, laat tijdens de Ducas reuzen van 4 meter en ruim 100 kilo dansen: holle poppen van wilgentenen met binnenin een drager in een houten harnas. In 1667 walste het leger van de Franse zonnekoning Lodewijk de 14e in één dag over de verdediging van de stad heen. Luister de hele aflevering voor meer verhalen en tips over wat je moet zien.
+
+Andere talen en meer over Ath: https://wanderingcities.com/nl/belgium/ath/
+
+Bronnen o.a. Wikipedia en Wikivoyage (CC BY-SA 4.0) en officiële websites over toerisme, erfgoed en musea. Het gesprek en de stemmen zijn door AI gegenereerd.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/nl/nl-ath-1056512490-v1.mp3" length="11538660" type="audio/mpeg"/>
+      <guid isPermaLink="false">a3637481-3990-58a6-acb4-b08c088322a8</guid>
+      <pubDate>Sun, 29 Nov 2026 14:01:01 +0000</pubDate>
+      <itunes:duration>00:11:54</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Waterloo reisgids &amp; geschiedenis | Voorbij het modderige slagveld</title>
+      <link>https://wanderingcities.com/nl/belgium/waterloo/</link>
+      <description>Waterloo, in België, betekent letterlijk 'natte weide', maar volgens de legende hebben vakmannen uit dit dorp zelfs het Rode Plein in Moskou geplaveid. Na de slag van 18 juni 1815 reed Wellington terug naar zijn bed in een herberg in Waterloo en zette die plaatsnaam boven zijn overwinningsrapport. Luister de hele aflevering voor meer verhalen en tips over wat je moet zien.
+
+Andere talen en meer over Waterloo: https://wanderingcities.com/nl/belgium/waterloo/
+
+Bronnen o.a. Wikipedia en Wikivoyage (CC BY-SA 4.0) en officiële websites over toerisme, erfgoed en musea. Het gesprek en de stemmen zijn door AI gegenereerd.</description>
+      <itunes:summary>Waterloo, in België, betekent letterlijk 'natte weide', maar volgens de legende hebben vakmannen uit dit dorp zelfs het Rode Plein in Moskou geplaveid. Na de slag van 18 juni 1815 reed Wellington terug naar zijn bed in een herberg in Waterloo en zette die plaatsnaam boven zijn overwinningsrapport. Luister de hele aflevering voor meer verhalen en tips over wat je moet zien.
+
+Andere talen en meer over Waterloo: https://wanderingcities.com/nl/belgium/waterloo/
+
+Bronnen o.a. Wikipedia en Wikivoyage (CC BY-SA 4.0) en officiële websites over toerisme, erfgoed en musea. Het gesprek en de stemmen zijn door AI gegenereerd.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/nl/nl-waterloo-1056353647-v1.mp3" length="15875833" type="audio/mpeg"/>
+      <guid isPermaLink="false">07610a76-00ea-5015-81dd-67e7d9575bba</guid>
+      <pubDate>Sun, 29 Nov 2026 12:31:22 +0000</pubDate>
+      <itunes:duration>00:16:25</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Dendermonde reisgids &amp; geschiedenis | Van de goudschat tot het Ros Beiaard</title>
       <link>https://wanderingcities.com/nl/belgium/dendermonde/</link>

@@ -16,9 +16,9 @@
 <script>
 window.WC={lang:"es",alt:{"en": "/netherlands/woerden/map/", "de": "/de/netherlands/woerden/map/", "nl": "/nl/netherlands/woerden/map/", "fr": "/fr/netherlands/woerden/map/", "es": "/es/netherlands/woerden/map/", "it": "/it/netherlands/woerden/map/"},fixed:1,go(l,auto){if(!auto)try{localStorage.setItem('wc-lang',l)}catch(e){}const p=new URLSearchParams(location.search);p.delete('lang');const f=p.get('from'),m=f&&f.match(/^\/(?:[a-z]{2}\/)?([a-z0-9-]+\/[a-z0-9-]+\/)$/);if(m)p.set('from',(l==='en'?'/':'/'+l+'/')+m[1]);const h=location.hash.slice(1),s=p.toString(),t=this.alt[l]+(s?'?'+s:'')+(h&&!this.alt[h]?'#'+h:'');auto?location.replace(t):location.href=t}};
 </script>
-<meta name="description" content="Mapa de Woerden: 14 lugares destacados, 12 de ellos del episodio, con fotos e indicaciones.">
+<meta name="description" content="Mapa de Woerden: 14 lugares destacados, 12 de ellos del episodio, con fotos e indicaciones. Parte de la guía de viaje gratis Wandering Cities.">
 <meta property="og:title" content="Woerden mapa: lugares destacados · Wandering Cities">
-<meta property="og:description" content="Mapa de Woerden: 14 lugares destacados, 12 de ellos del episodio, con fotos e indicaciones.">
+<meta property="og:description" content="Mapa de Woerden: 14 lugares destacados, 12 de ellos del episodio, con fotos e indicaciones. Parte de la guía de viaje gratis Wandering Cities.">
 <meta property="og:url" content="https://wanderingcities.com/es/netherlands/woerden/map/">
 <meta property="og:image" content="https://wanderingcities.com/city-art/1528805215.jpg">
 <meta property="og:type" content="website">
