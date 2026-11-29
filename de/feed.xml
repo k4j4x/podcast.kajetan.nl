@@ -14,7 +14,7 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-de-3000.jpg"/>
-    <lastBuildDate>Sun, 29 Nov 2026 01:51:28 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 04:37:20 +0000</lastBuildDate>
     <item>
       <title>Dendermonde Reiseführer &amp; Geschichte | Vom Millionenschatz zur Pferdewurst</title>
       <link>https://wanderingcities.com/de/belgium/dendermonde/</link>
@@ -50,10 +50,10 @@ Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites 
 Andere Sprachen und mehr über Sint-Niklaas: https://wanderingcities.com/de/belgium/sint-niklaas/
 
 Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</itunes:summary>
-      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/de/de-sint-niklaas-1056028982-v1.mp3" length="21672258" type="audio/mpeg"/>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/de/de-sint-niklaas-1056028982-v2.mp3" length="22351442" type="audio/mpeg"/>
       <guid isPermaLink="false">710d2673-fd9b-5261-ae31-7e0df7d98c6e</guid>
       <pubDate>Fri, 27 Nov 2026 11:30:47 +0000</pubDate>
-      <itunes:duration>00:22:27</itunes:duration>
+      <itunes:duration>00:23:09</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
