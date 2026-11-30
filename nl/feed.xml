@@ -14,10 +14,11 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-nl-3000.jpg"/>
-    <lastBuildDate>Mon, 30 Nov 2026 02:16:05 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 04:38:49 +0000</lastBuildDate>
     <item>
       <title>Aat reisgids &amp; geschiedenis | Als houten reuzen dansen</title>
       <link>https://wanderingcities.com/nl/belgium/ath/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/ath/transcript-nl.txt" type="text/plain" language="nl"/>
       <description>Aat, in België, laat tijdens de Ducas reuzen van 4 meter en ruim 100 kilo dansen: holle poppen van wilgentenen met binnenin een drager in een houten harnas. In 1667 walste het leger van de Franse zonnekoning Lodewijk de 14e in één dag over de verdediging van de stad heen. Luister de hele aflevering voor meer verhalen en tips over wat je moet zien.
 
 Andere talen en meer over Ath: https://wanderingcities.com/nl/belgium/ath/
@@ -38,6 +39,7 @@ Bronnen o.a. Wikipedia en Wikivoyage (CC BY-SA 4.0) en officiële websites over 
     <item>
       <title>Waterloo reisgids &amp; geschiedenis | Voorbij het modderige slagveld</title>
       <link>https://wanderingcities.com/nl/belgium/waterloo/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/waterloo/transcript-nl.txt" type="text/plain" language="nl"/>
       <description>Waterloo, in België, betekent letterlijk 'natte weide', maar volgens de legende hebben vakmannen uit dit dorp zelfs het Rode Plein in Moskou geplaveid. Na de slag van 18 juni 1815 reed Wellington terug naar zijn bed in een herberg in Waterloo en zette die plaatsnaam boven zijn overwinningsrapport. Luister de hele aflevering voor meer verhalen en tips over wat je moet zien.
 
 Andere talen en meer over Waterloo: https://wanderingcities.com/nl/belgium/waterloo/

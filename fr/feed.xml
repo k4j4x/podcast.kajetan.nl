@@ -14,10 +14,11 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-fr-3000.jpg"/>
-    <lastBuildDate>Mon, 30 Nov 2026 02:16:05 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 04:38:49 +0000</lastBuildDate>
     <item>
       <title>Ath : guide de voyage et histoire | Des remparts de Vauban aux géants</title>
       <link>https://wanderingcities.com/fr/belgium/ath/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/ath/transcript-fr.txt" type="text/plain" language="fr"/>
       <description>Ath, en Belgique, ouvre sa Ducasse le vendredi soir en brûlant sur la place publique un pantalon géant bourré de paille, les « maronnes » de Goliath. L'UNESCO avait inscrit la Ducasse en 2008 au patrimoine immatériel de l'humanité, puis l'a retirée en 2022 à cause du « sauvage », un personnage grimé en noir. Écoutez l'épisode complet pour plus d'histoires et de conseils sur ce qu'il faut voir.
 
 Autres langues et plus sur Ath : https://wanderingcities.com/fr/belgium/ath/
@@ -38,6 +39,7 @@ Sources, entre autres : Wikipédia et Wikivoyage (CC BY-SA 4.0) ainsi que les si
     <item>
       <title>Waterloo : guide de voyage et histoire | Bien plus qu'un champ de bataille</title>
       <link>https://wanderingcities.com/fr/belgium/waterloo/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/waterloo/transcript-fr.txt" type="text/plain" language="fr"/>
       <description>Waterloo, en Belgique, garde la ferme de Mont-Saint-Jean : près de 6000 hommes y ont afflué quand elle servait d'hôpital de campagne britannique, et elle abrite aujourd'hui une microbrasserie. En 1963, Sœur Sourire, qui vivait au couvent de Fischermont, enregistre « Dominique » à la guitare et se classe numéro 1 du Billboard aux États-Unis. Écoutez l'épisode complet pour plus d'histoires et de conseils sur ce qu'il faut voir.
 
 Autres langues et plus sur Waterloo : https://wanderingcities.com/fr/belgium/waterloo/

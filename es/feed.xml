@@ -14,10 +14,11 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-es-3000.jpg"/>
-    <lastBuildDate>Mon, 30 Nov 2026 02:16:05 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 04:38:49 +0000</lastBuildDate>
     <item>
       <title>Ath: guía de viaje e historia | Cuando los gigantes cobran vida</title>
       <link>https://wanderingcities.com/es/belgium/ath/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/ath/transcript-es.txt" type="text/plain" language="es"/>
       <description>Ath, en Bélgica, saca a la calle cada agosto un caballo de mimbre y madera de más de 630 kilos que 16 hombres, metidos debajo, hacen bailar. En 1667, el ejército de Luis XIV conquistó la ciudad en un solo día, y el rey la bautizó como su pequeño París. Escucha el episodio completo para más historias y consejos sobre qué ver.
 
 Otros idiomas y más sobre Ath: https://wanderingcities.com/es/belgium/ath/
@@ -38,6 +39,7 @@ Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de 
     <item>
       <title>Waterloo: guía de viaje e historia | Más allá del campo de batalla</title>
       <link>https://wanderingcities.com/es/belgium/waterloo/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/waterloo/transcript-es.txt" type="text/plain" language="es"/>
       <description>Waterloo, en Bélgica, guarda la granja de Monsanyen, donde los cirujanos británicos operaron sin anestesia a casi 6000 soldados y en cuyo patio hoy funciona una microcervecería. En 1824 levantaron la Colina del León, de 40 metros, con tierra raspada del propio campo de batalla, borrando las lomas que protegieron a la infantería británica. Escucha el episodio completo para más historias y consejos sobre qué ver.
 
 Otros idiomas y más sobre Waterloo: https://wanderingcities.com/es/belgium/waterloo/

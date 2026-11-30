@@ -14,10 +14,11 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-de-3000.jpg"/>
-    <lastBuildDate>Mon, 30 Nov 2026 02:16:04 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 04:38:49 +0000</lastBuildDate>
     <item>
       <title>Ath Reiseführer &amp; Geschichte | Wenn hölzerne Riesen Hochzeit feiern</title>
       <link>https://wanderingcities.com/de/belgium/ath/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/ath/transcript-de.txt" type="text/plain" language="de"/>
       <description>Ath, in Belgien, markiert den alten, teils überbauten Lauf der Dender mit blauen LED-Lichtern im Boden, denen man abends etwa 45 Minuten durch enge Gassen bis zum Burbantturm folgt. 2022 strich die UNESCO die Ducasse von ihrer Liste, weil die Figur des Wilden von einer weißen Person mit Blackface, Nasenring und Ketten dargestellt wurde. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
 
 Andere Sprachen und mehr über Ath: https://wanderingcities.com/de/belgium/ath/
@@ -38,6 +39,7 @@ Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites 
     <item>
       <title>Waterloo Reiseführer &amp; Geschichte | Niederlage auf der nassen Wiese</title>
       <link>https://wanderingcities.com/de/belgium/waterloo/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/waterloo/transcript-de.txt" type="text/plain" language="de"/>
       <description>Waterloo, in Belgien, bedeutet eigentlich „nasse Wiese“, und genau im Schlamm dieser Wiese blieben Napoleons Kanonenkugeln mit einem dumpfen Plop stecken, statt durch die Reihen zu springen. Die Schlacht heißt so wegen Wellington: Er datierte seinen Siegesbericht schlicht mit „Waterloo, 19. Juni 1815“, und die britische Presse druckte ihn am nächsten Tag. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
 
 Andere Sprachen und mehr über Waterloo: https://wanderingcities.com/de/belgium/waterloo/

@@ -14,10 +14,11 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-it-3000.jpg"/>
-    <lastBuildDate>Mon, 30 Nov 2026 02:16:05 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 04:38:49 +0000</lastBuildDate>
     <item>
       <title>Ath: guida di viaggio e storia | Dalla Tour Burbant ai giganti</title>
       <link>https://wanderingcities.com/it/belgium/ath/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/ath/transcript-it.txt" type="text/plain" language="it"/>
       <description>Ath, in Belgio, di notte mostra un circuito di luci blu nella pavimentazione che ricalca il vecchio corso del fiume, cancellato dall'urbanistica. Nel 1667 l'esercito francese del Re Sole conquistò la città in un solo giorno, e il re la ribattezzò la sua piccola Parigi. Ascolta l'episodio completo per altre storie e consigli su cosa vedere.
 
 Altre lingue e altro su Ath: https://wanderingcities.com/it/belgium/ath/
@@ -38,6 +39,7 @@ Fonti, tra le altre: Wikipedia e Wikivoyage (CC BY-SA 4.0) e siti ufficiali di t
     <item>
       <title>Waterloo: guida di viaggio e storia | Come il fango fermò Napoleone</title>
       <link>https://wanderingcities.com/it/belgium/waterloo/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/waterloo/transcript-it.txt" type="text/plain" language="it"/>
       <description>Waterloo, in Belgio, ha una chiesa barocca, San Giuseppe, costruita nel 1690 come cappella reale per curare la sterilità del re Carlo II di Spagna. Il 18 giugno 1815 si combatté più a sud, ma Wellington scrisse il bollettino della vittoria nella sua locanda di Waterloo, e quel nome restò. Ascolta l'episodio completo per altre storie e consigli su cosa vedere.
 
 Altre lingue e altro su Waterloo: https://wanderingcities.com/it/belgium/waterloo/
