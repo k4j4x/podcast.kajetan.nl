@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-fr-3000.jpg"/>
-    <lastBuildDate>Tue, 01 Dec 2026 15:55:36 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 16:01:57 +0000</lastBuildDate>
+    <item>
+      <title>Poperinge : guide de voyage et histoire | Le refuge des soldats britanniques</title>
+      <link>https://wanderingcities.com/fr/belgium/poperinge/</link>
+      <description>Poperinge, en Belgique, abritait la Talbot House, où des soldats britanniques revenus des tranchées buvaient du thé dans une vraie tasse, sous une pancarte leur demandant d'abandonner leur grade. La maison a été fondée en décembre 1915 et baptisée en l'honneur du frère cadet de Neville Talbot, tombé au front à l'été 1915. Écoutez l'épisode complet pour plus d'histoires et de conseils sur ce qu'il faut voir.
+
+Autres langues et plus sur Poperinge : https://wanderingcities.com/fr/belgium/poperinge/
+
+Sources, entre autres : Wikipédia et Wikivoyage (CC BY-SA 4.0) ainsi que les sites officiels du tourisme, du patrimoine et des musées. La conversation et les voix sont générées par IA.</description>
+      <itunes:summary>Poperinge, en Belgique, abritait la Talbot House, où des soldats britanniques revenus des tranchées buvaient du thé dans une vraie tasse, sous une pancarte leur demandant d'abandonner leur grade. La maison a été fondée en décembre 1915 et baptisée en l'honneur du frère cadet de Neville Talbot, tombé au front à l'été 1915. Écoutez l'épisode complet pour plus d'histoires et de conseils sur ce qu'il faut voir.
+
+Autres langues et plus sur Poperinge : https://wanderingcities.com/fr/belgium/poperinge/
+
+Sources, entre autres : Wikipédia et Wikivoyage (CC BY-SA 4.0) ainsi que les sites officiels du tourisme, du patrimoine et des musées. La conversation et les voix sont générées par IA.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/fr/fr-poperinge-1056648990-v1.mp3" length="16066135" type="audio/mpeg"/>
+      <guid isPermaLink="false">7fd8a267-31cf-5712-b47c-88fe0bc95d94</guid>
+      <pubDate>Tue, 01 Dec 2026 16:00:11 +0000</pubDate>
+      <itunes:duration>00:16:36</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Louvain : guide de voyage et histoire | L'illusion temporelle d'une cité</title>
       <link>https://wanderingcities.com/fr/belgium/leuven/</link>

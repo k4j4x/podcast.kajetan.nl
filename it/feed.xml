@@ -14,7 +14,47 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-it-3000.jpg"/>
-    <lastBuildDate>Tue, 01 Dec 2026 15:55:36 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 16:01:58 +0000</lastBuildDate>
+    <item>
+      <title>Arlon: guida di viaggio e storia | Le mura nate dai monumenti funebri</title>
+      <link>https://wanderingcities.com/it/belgium/arlon/</link>
+      <description>Arlon, in Belgio, si regge su mura romane costruite smantellando le tombe: i blocchi funerari scolpiti, sigillati dentro le mura, sono rimasti protetti per secoli. Nel 1681 Voban trasformò in cittadella fortificata il convento dei cappuccini sulla collina della Knipen. Ascolta l'episodio completo per altre storie e consigli su cosa vedere.
+
+Altre lingue e altro su Arlon: https://wanderingcities.com/it/belgium/arlon/
+
+Fonti, tra le altre: Wikipedia e Wikivoyage (CC BY-SA 4.0) e siti ufficiali di turismo, patrimonio e musei. La conversazione e le voci sono generate dall'IA.</description>
+      <itunes:summary>Arlon, in Belgio, si regge su mura romane costruite smantellando le tombe: i blocchi funerari scolpiti, sigillati dentro le mura, sono rimasti protetti per secoli. Nel 1681 Voban trasformò in cittadella fortificata il convento dei cappuccini sulla collina della Knipen. Ascolta l'episodio completo per altre storie e consigli su cosa vedere.
+
+Altre lingue e altro su Arlon: https://wanderingcities.com/it/belgium/arlon/
+
+Fonti, tra le altre: Wikipedia e Wikivoyage (CC BY-SA 4.0) e siti ufficiali di turismo, patrimonio e musei. La conversazione e le voci sono generate dall'IA.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/it/it-arlon-1056746428-v1.mp3" length="21612032" type="audio/mpeg"/>
+      <guid isPermaLink="false">1d0bfafa-7d9c-5445-91de-feb00f7f9a61</guid>
+      <pubDate>Tue, 01 Dec 2026 16:01:56 +0000</pubDate>
+      <itunes:duration>00:22:23</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Diest: guida di viaggio e storia | Dal vaso di senape ai principi Nassau</title>
+      <link>https://wanderingcities.com/it/belgium/diest/</link>
+      <description>Diest, in Belgio, ha una chiesa con un campanile tozzo e una piccola cupola che ricorda un vasetto di senape, da cui il soprannome dei suoi abitanti. Nel febbraio del 1618 Filippo Guglielmo morì a Bruxelles e, per testamento, fu sepolto nella città dei suoi possedimenti più vicina: Diest. Ascolta l'episodio completo per altre storie e consigli su cosa vedere.
+
+Altre lingue e altro su Diest: https://wanderingcities.com/it/belgium/diest/
+
+Fonti, tra le altre: Wikipedia e Wikivoyage (CC BY-SA 4.0) e siti ufficiali di turismo, patrimonio e musei. La conversazione e le voci sono generate dall'IA.</description>
+      <itunes:summary>Diest, in Belgio, ha una chiesa con un campanile tozzo e una piccola cupola che ricorda un vasetto di senape, da cui il soprannome dei suoi abitanti. Nel febbraio del 1618 Filippo Guglielmo morì a Bruxelles e, per testamento, fu sepolto nella città dei suoi possedimenti più vicina: Diest. Ascolta l'episodio completo per altre storie e consigli su cosa vedere.
+
+Altre lingue e altro su Diest: https://wanderingcities.com/it/belgium/diest/
+
+Fonti, tra le altre: Wikipedia e Wikivoyage (CC BY-SA 4.0) e siti ufficiali di turismo, patrimonio e musei. La conversazione e le voci sono generate dall'IA.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/it/it-diest-1056065349-v1.mp3" length="23968071" type="audio/mpeg"/>
+      <guid isPermaLink="false">690e10b3-ff2e-58b3-a34f-ff1e7c824563</guid>
+      <pubDate>Tue, 01 Dec 2026 15:58:56 +0000</pubDate>
+      <itunes:duration>00:24:50</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Lovanio: guida di viaggio e storia | Tra libri, bombe e boccali di birra</title>
       <link>https://wanderingcities.com/it/belgium/leuven/</link>
