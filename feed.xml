@@ -14,7 +14,7 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-3000.jpg"/>
-    <lastBuildDate>Mon, 30 Nov 2026 04:38:48 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 01:36:34 +0000</lastBuildDate>
     <item>
       <title>Liège Travel Guide &amp; History | 374 Steps and a Rebellious Soul</title>
       <link>https://wanderingcities.com/belgium/liege/?lang=en</link>
@@ -31,8 +31,48 @@ Other languages and more about Liège: https://wanderingcities.com/belgium/liege
 Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, heritage and museum websites. The conversation and voices are AI-generated.</itunes:summary>
       <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/wandering-cities-liège-1056513284-v1.mp3" length="20709648" type="audio/mpeg"/>
       <guid isPermaLink="false">80004813-223d-54c3-b95b-9971695436bc</guid>
-      <pubDate>Mon, 30 Nov 2026 04:30:42 +0000</pubDate>
+      <pubDate>Tue, 01 Dec 2026 01:30:42 +0000</pubDate>
       <itunes:duration>00:21:25</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Diest Travel Guide &amp; History | The Belfry Behind a Rude Nickname</title>
+      <link>https://wanderingcities.com/belgium/diest/?lang=en</link>
+      <description>Diest, in Belgium, has locals proudly nicknamed the mustard shitters, because residents thought the Baroque belfry put on their main church in 1766 looked exactly like a mustard pot. Starting around 2016, the town broke up the concrete it had paved over the Demer River in the 1960s and let the river flow open again. Listen to the full episode for more stories and tips on what to see.
+
+Other languages and more about Diest: https://wanderingcities.com/belgium/diest/?lang=en
+
+Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, heritage and museum websites. The conversation and voices are AI-generated.</description>
+      <itunes:summary>Diest, in Belgium, has locals proudly nicknamed the mustard shitters, because residents thought the Baroque belfry put on their main church in 1766 looked exactly like a mustard pot. Starting around 2016, the town broke up the concrete it had paved over the Demer River in the 1960s and let the river flow open again. Listen to the full episode for more stories and tips on what to see.
+
+Other languages and more about Diest: https://wanderingcities.com/belgium/diest/?lang=en
+
+Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, heritage and museum websites. The conversation and voices are AI-generated.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/wandering-cities-diest-1056065349-v1.mp3" length="22057922" type="audio/mpeg"/>
+      <guid isPermaLink="false">3c463210-0ace-5eca-b205-f125dadd5b4a</guid>
+      <pubDate>Mon, 30 Nov 2026 15:00:48 +0000</pubDate>
+      <itunes:duration>00:22:49</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Charleroi Travel Guide &amp; History | Not the Ugliest City After All</title>
+      <link>https://wanderingcities.com/belgium/charleroi/?lang=en</link>
+      <description>Charleroi, in Belgium, has a city hall council room lit by three chandeliers holding 90,000 crystal beads, meant to outshine the smog outside. On August 8, 1956, a mining cart sticking out of a lift cage sparked a fire 975 metres underground that killed 262 miners from 12 nationalities. Listen to the full episode for more stories and tips on what to see.
+
+Other languages and more about Charleroi: https://wanderingcities.com/belgium/charleroi/?lang=en
+
+Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, heritage and museum websites. The conversation and voices are AI-generated.</description>
+      <itunes:summary>Charleroi, in Belgium, has a city hall council room lit by three chandeliers holding 90,000 crystal beads, meant to outshine the smog outside. On August 8, 1956, a mining cart sticking out of a lift cage sparked a fire 975 metres underground that killed 262 miners from 12 nationalities. Listen to the full episode for more stories and tips on what to see.
+
+Other languages and more about Charleroi: https://wanderingcities.com/belgium/charleroi/?lang=en
+
+Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, heritage and museum websites. The conversation and voices are AI-generated.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/wandering-cities-charleroi-1056263311-v1.mp3" length="22462507" type="audio/mpeg"/>
+      <guid isPermaLink="false">50bfbcd8-f195-527b-9e5b-6ba9bba9e0ac</guid>
+      <pubDate>Mon, 30 Nov 2026 13:01:34 +0000</pubDate>
+      <itunes:duration>00:23:14</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
@@ -92,10 +132,10 @@ Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, he
 Other languages and more about Dendermonde: https://wanderingcities.com/belgium/dendermonde/?lang=en
 
 Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, heritage and museum websites. The conversation and voices are AI-generated.</itunes:summary>
-      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/wandering-cities-dendermonde-1056277590-v1.mp3" length="22314555" type="audio/mpeg"/>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/wandering-cities-dendermonde-1056277590-v3.mp3" length="23052671" type="audio/mpeg"/>
       <guid isPermaLink="false">5d14213b-85e9-57e2-9958-d752b85f4141</guid>
       <pubDate>Fri, 27 Nov 2026 13:01:44 +0000</pubDate>
-      <itunes:duration>00:23:05</itunes:duration>
+      <itunes:duration>00:23:51</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>

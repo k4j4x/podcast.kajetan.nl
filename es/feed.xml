@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-es-3000.jpg"/>
-    <lastBuildDate>Mon, 30 Nov 2026 04:38:49 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 01:36:35 +0000</lastBuildDate>
+    <item>
+      <title>Charleroi: guía de viaje e historia | La metamorfosis del País Negro</title>
+      <link>https://wanderingcities.com/es/belgium/charleroi/</link>
+      <description>Charleroi, en Bélgica, tiene a sus afueras terrils: colinas verdes con bosques y senderos que esconden millones de toneladas de escombros y polvo de carbón de las minas. El 8 de agosto de 1956, un incendio en una mina de Marcinelle, a 975 metros de profundidad, mató a 262 mineros de 12 nacionalidades. Escucha el episodio completo para más historias y consejos sobre qué ver.
+
+Otros idiomas y más sobre Charleroi: https://wanderingcities.com/es/belgium/charleroi/
+
+Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de turismo, patrimonio y museos. La conversación y las voces están generadas por IA.</description>
+      <itunes:summary>Charleroi, en Bélgica, tiene a sus afueras terrils: colinas verdes con bosques y senderos que esconden millones de toneladas de escombros y polvo de carbón de las minas. El 8 de agosto de 1956, un incendio en una mina de Marcinelle, a 975 metros de profundidad, mató a 262 mineros de 12 nacionalidades. Escucha el episodio completo para más historias y consejos sobre qué ver.
+
+Otros idiomas y más sobre Charleroi: https://wanderingcities.com/es/belgium/charleroi/
+
+Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de turismo, patrimonio y museos. La conversación y las voces están generadas por IA.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/es/es-charleroi-1056263311-v1.mp3" length="26418328" type="audio/mpeg"/>
+      <guid isPermaLink="false">b00d2110-11b3-5d2b-833d-41dc073d31e7</guid>
+      <pubDate>Mon, 30 Nov 2026 14:00:57 +0000</pubDate>
+      <itunes:duration>00:27:23</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Ath: guía de viaje e historia | Cuando los gigantes cobran vida</title>
       <link>https://wanderingcities.com/es/belgium/ath/</link>
