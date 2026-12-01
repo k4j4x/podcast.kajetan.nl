@@ -14,10 +14,11 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-de-3000.jpg"/>
-    <lastBuildDate>Tue, 01 Dec 2026 01:36:34 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 05:13:26 +0000</lastBuildDate>
     <item>
       <title>Diest Reiseführer &amp; Geschichte | Ein barocker Senftopf als Spottname</title>
       <link>https://wanderingcities.com/de/belgium/diest/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/diest/transcript-de.txt" type="text/plain" language="de"/>
       <description>Diest, in Belgien, hat einen bauchigen barocken Glockenturm, den man Senftopf nennt – deshalb nennen die Nachbarn die Einwohner „Mostard Schreiters“, also Senfscheißer. 2016 grub die Stadt die Demer im Zentrum wieder komplett aus, nachdem man den Fluss in den 1960er Jahren zugeschüttet und Straßen darüber gebaut hatte. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
 
 Andere Sprachen und mehr über Diest: https://wanderingcities.com/de/belgium/diest/
@@ -38,6 +39,7 @@ Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites 
     <item>
       <title>Charleroi Reiseführer &amp; Geschichte | Doch nicht die hässlichste Stadt</title>
       <link>https://wanderingcities.com/de/belgium/charleroi/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/charleroi/transcript-de.txt" type="text/plain" language="de"/>
       <description>Charleroi, in Belgien, hat seine eigene süße Kohle: Die Gaillets sind Schokoladentrüffel mit Buttercreme-Füllung, die von außen genau wie kleine, unebene Kohlestücke aussehen. Am 8. August 1956 brach im Bergwerk Baducasier in Marsinell ein Feuer aus, bei dem 262 Bergleute erstickten oder verbrannten, darunter 136 italienische Einwanderer. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
 
 Andere Sprachen und mehr über Charleroi: https://wanderingcities.com/de/belgium/charleroi/
@@ -69,10 +71,10 @@ Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites 
 Andere Sprachen und mehr über Ath: https://wanderingcities.com/de/belgium/ath/
 
 Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</itunes:summary>
-      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/de/de-ath-1056512490-v1.mp3" length="23193619" type="audio/mpeg"/>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/de/de-ath-1056512490-v2.mp3" length="18784986" type="audio/mpeg"/>
       <guid isPermaLink="false">2df97c89-5938-5560-9db4-800fb887fd19</guid>
       <pubDate>Sun, 29 Nov 2026 13:30:51 +0000</pubDate>
-      <itunes:duration>00:24:02</itunes:duration>
+      <itunes:duration>00:19:26</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>

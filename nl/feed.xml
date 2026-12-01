@@ -14,10 +14,11 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-nl-3000.jpg"/>
-    <lastBuildDate>Tue, 01 Dec 2026 01:36:34 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 05:13:26 +0000</lastBuildDate>
     <item>
       <title>Diest reisgids &amp; geschiedenis | Het loden geheim van een Oranjeprins</title>
       <link>https://wanderingcities.com/nl/belgium/diest/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/diest/transcript-nl.txt" type="text/plain" language="nl"/>
       <description>Diest, in België, liet de resten van Anna van Lotaringen 's nachts op een geheime plek in de Sint-Sulpiciuskerk herbegraven, en niemand heeft ze ooit teruggevonden. In 1499 ruilde graaf Engelbrecht van Nassau een deel van zijn bezittingen en kreeg zo Diest, dat daarmee in handen kwam van de latere Prinsen van Oranje. Luister de hele aflevering voor meer verhalen en tips over wat je moet zien.
 
 Andere talen en meer over Diest: https://wanderingcities.com/nl/belgium/diest/
@@ -38,6 +39,7 @@ Bronnen o.a. Wikipedia en Wikivoyage (CC BY-SA 4.0) en officiële websites over 
     <item>
       <title>Charleroi reisgids &amp; geschiedenis | Voorbij de roest en steenkool</title>
       <link>https://wanderingcities.com/nl/belgium/charleroi/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/charleroi/transcript-nl.txt" type="text/plain" language="nl"/>
       <description>Charleroi, in België, heeft een art-decostadhuis uit 1936 waarin 90.000 kristallen in gigantische kroonluchters hangen, betaald met het geld van de steenkool. Op 8 augustus 1956 kwamen in de steenkoolmijn in Marcinelle 262 mannen om bij een brand op 975 meter diepte, bijna de helft Italiaanse gastarbeiders. Luister de hele aflevering voor meer verhalen en tips over wat je moet zien.
 
 Andere talen en meer over Charleroi: https://wanderingcities.com/nl/belgium/charleroi/

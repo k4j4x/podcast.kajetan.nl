@@ -14,7 +14,7 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-3000.jpg"/>
-    <lastBuildDate>Tue, 01 Dec 2026 01:36:34 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 05:13:26 +0000</lastBuildDate>
     <item>
       <title>Liège Travel Guide &amp; History | 374 Steps and a Rebellious Soul</title>
       <link>https://wanderingcities.com/belgium/liege/?lang=en</link>
@@ -31,7 +31,7 @@ Other languages and more about Liège: https://wanderingcities.com/belgium/liege
 Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, heritage and museum websites. The conversation and voices are AI-generated.</itunes:summary>
       <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/wandering-cities-liège-1056513284-v1.mp3" length="20709648" type="audio/mpeg"/>
       <guid isPermaLink="false">80004813-223d-54c3-b95b-9971695436bc</guid>
-      <pubDate>Tue, 01 Dec 2026 01:30:42 +0000</pubDate>
+      <pubDate>Tue, 01 Dec 2026 05:02:07 +0000</pubDate>
       <itunes:duration>00:21:25</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
@@ -39,6 +39,7 @@ Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, he
     <item>
       <title>Diest Travel Guide &amp; History | The Belfry Behind a Rude Nickname</title>
       <link>https://wanderingcities.com/belgium/diest/?lang=en</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/diest/transcript-en.txt" type="text/plain" language="en"/>
       <description>Diest, in Belgium, has locals proudly nicknamed the mustard shitters, because residents thought the Baroque belfry put on their main church in 1766 looked exactly like a mustard pot. Starting around 2016, the town broke up the concrete it had paved over the Demer River in the 1960s and let the river flow open again. Listen to the full episode for more stories and tips on what to see.
 
 Other languages and more about Diest: https://wanderingcities.com/belgium/diest/?lang=en
@@ -59,6 +60,7 @@ Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, he
     <item>
       <title>Charleroi Travel Guide &amp; History | Not the Ugliest City After All</title>
       <link>https://wanderingcities.com/belgium/charleroi/?lang=en</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/charleroi/transcript-en.txt" type="text/plain" language="en"/>
       <description>Charleroi, in Belgium, has a city hall council room lit by three chandeliers holding 90,000 crystal beads, meant to outshine the smog outside. On August 8, 1956, a mining cart sticking out of a lift cage sparked a fire 975 metres underground that killed 262 miners from 12 nationalities. Listen to the full episode for more stories and tips on what to see.
 
 Other languages and more about Charleroi: https://wanderingcities.com/belgium/charleroi/?lang=en
@@ -90,10 +92,10 @@ Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, he
 Other languages and more about Ath: https://wanderingcities.com/belgium/ath/?lang=en
 
 Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, heritage and museum websites. The conversation and voices are AI-generated.</itunes:summary>
-      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/wandering-cities-ath-1056512490-v1.mp3" length="22656010" type="audio/mpeg"/>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/wandering-cities-ath-1056512490-v2.mp3" length="19528840" type="audio/mpeg"/>
       <guid isPermaLink="false">8d76080e-ab8d-5134-a203-f5d3d4359255</guid>
       <pubDate>Sun, 29 Nov 2026 13:31:39 +0000</pubDate>
-      <itunes:duration>00:23:26</itunes:duration>
+      <itunes:duration>00:20:11</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
