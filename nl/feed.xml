@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-nl-3000.jpg"/>
-    <lastBuildDate>Wed, 02 Dec 2026 13:01:23 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 13:31:16 +0000</lastBuildDate>
+    <item>
+      <title>Tervuren reisgids &amp; geschiedenis | Van koninklijk domein tot AfricaMuseum</title>
+      <link>https://wanderingcities.com/nl/belgium/tervuren/</link>
+      <description>Tervuren, in België, heeft een ijskelder van 8 meter diep waarin ijsblokken uit de vijvers werden bewaard, zodat de elite hartje zomer gekoelde sorbet kon eten. Voor de wereldtentoonstelling van 1897 werden bijna 300 Congolezen in een nagebouwd dorp tentoongesteld; zeven van hen stierven en liggen begraven bij de Sint-Jan Evangelistkerk. Luister de hele aflevering voor meer verhalen en tips over wat je moet zien.
+
+Andere talen en meer over Tervuren: https://wanderingcities.com/nl/belgium/tervuren/
+
+Bronnen o.a. Wikipedia en Wikivoyage (CC BY-SA 4.0) en officiële websites over toerisme, erfgoed en musea. Het gesprek en de stemmen zijn door AI gegenereerd.</description>
+      <itunes:summary>Tervuren, in België, heeft een ijskelder van 8 meter diep waarin ijsblokken uit de vijvers werden bewaard, zodat de elite hartje zomer gekoelde sorbet kon eten. Voor de wereldtentoonstelling van 1897 werden bijna 300 Congolezen in een nagebouwd dorp tentoongesteld; zeven van hen stierven en liggen begraven bij de Sint-Jan Evangelistkerk. Luister de hele aflevering voor meer verhalen en tips over wat je moet zien.
+
+Andere talen en meer over Tervuren: https://wanderingcities.com/nl/belgium/tervuren/
+
+Bronnen o.a. Wikipedia en Wikivoyage (CC BY-SA 4.0) en officiële websites over toerisme, erfgoed en musea. Het gesprek en de stemmen zijn door AI gegenereerd.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/nl/nl-tervuren-1056221910-v1.mp3" length="13877578" type="audio/mpeg"/>
+      <guid isPermaLink="false">7245114e-6875-5c7a-a3ce-1bdc0930c514</guid>
+      <pubDate>Wed, 02 Dec 2026 13:31:15 +0000</pubDate>
+      <itunes:duration>00:14:20</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Aarlen reisgids &amp; geschiedenis | Gebouwd op Romeinse grafstenen</title>
       <link>https://wanderingcities.com/nl/belgium/arlon/</link>
