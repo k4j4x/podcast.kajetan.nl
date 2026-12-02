@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-de-3000.jpg"/>
-    <lastBuildDate>Wed, 02 Dec 2026 15:31:20 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 16:01:47 +0000</lastBuildDate>
+    <item>
+      <title>Bastogne Reiseführer &amp; Geschichte | Wenn Walnüsse vom Balkon fliegen</title>
+      <link>https://wanderingcities.com/de/belgium/bastogne/</link>
+      <description>Bastogne, in Belgien, feiert Mitte Dezember die Nussmesse: Vom Balkon des historischen Rathauses werfen die Würdenträger der Stadt massenweise Walnüsse in die feiernde Menge. Am 22. Dezember 1944 antwortete der amerikanische Kommandant auf die deutsche Forderung, sich zu ergeben, mit nur einem Wort: „Nuts“. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
+
+Andere Sprachen und mehr über Bastogne: https://wanderingcities.com/de/belgium/bastogne/
+
+Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</description>
+      <itunes:summary>Bastogne, in Belgien, feiert Mitte Dezember die Nussmesse: Vom Balkon des historischen Rathauses werfen die Würdenträger der Stadt massenweise Walnüsse in die feiernde Menge. Am 22. Dezember 1944 antwortete der amerikanische Kommandant auf die deutsche Forderung, sich zu ergeben, mit nur einem Wort: „Nuts“. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
+
+Andere Sprachen und mehr über Bastogne: https://wanderingcities.com/de/belgium/bastogne/
+
+Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/de/de-bastogne-1056747497-v1.mp3" length="24276972" type="audio/mpeg"/>
+      <guid isPermaLink="false">ba83af79-56e3-5f3e-907b-8d346e34febf</guid>
+      <pubDate>Wed, 02 Dec 2026 16:00:55 +0000</pubDate>
+      <itunes:duration>00:25:10</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Koksijde Reiseführer &amp; Geschichte | Krabbenfischer hoch zu Ross</title>
       <link>https://wanderingcities.com/de/belgium/koksijde/</link>

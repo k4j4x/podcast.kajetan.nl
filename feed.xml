@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-3000.jpg"/>
-    <lastBuildDate>Wed, 02 Dec 2026 15:31:20 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 16:01:47 +0000</lastBuildDate>
+    <item>
+      <title>Bastogne Travel Guide &amp; History | Why Walnuts Fly from the Balcony</title>
+      <link>https://wanderingcities.com/belgium/bastogne/?lang=en</link>
+      <description>Bastogne, in Belgium, kept one 14th-century gate tower when its walls came down, and locals used it to lock up drunks and troublemakers until 1877. On December 22, 1944, the surrounded American general McAuliffe answered a German surrender demand with one typed word, "Nuts," and the German officers had to ask what it meant. Listen to the full episode for more stories and tips on what to see.
+
+Other languages and more about Bastogne: https://wanderingcities.com/belgium/bastogne/?lang=en
+
+Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, heritage and museum websites. The conversation and voices are AI-generated.</description>
+      <itunes:summary>Bastogne, in Belgium, kept one 14th-century gate tower when its walls came down, and locals used it to lock up drunks and troublemakers until 1877. On December 22, 1944, the surrounded American general McAuliffe answered a German surrender demand with one typed word, "Nuts," and the German officers had to ask what it meant. Listen to the full episode for more stories and tips on what to see.
+
+Other languages and more about Bastogne: https://wanderingcities.com/belgium/bastogne/?lang=en
+
+Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, heritage and museum websites. The conversation and voices are AI-generated.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/wandering-cities-bastogne-1056747497-v1.mp3" length="22243498" type="audio/mpeg"/>
+      <guid isPermaLink="false">ee12acb8-dbf5-5959-9e86-f05e24eb9236</guid>
+      <pubDate>Wed, 02 Dec 2026 16:01:47 +0000</pubDate>
+      <itunes:duration>00:23:00</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Koksijde Travel Guide &amp; History | Shrimp Fishing on Horseback</title>
       <link>https://wanderingcities.com/belgium/koksijde/?lang=en</link>
