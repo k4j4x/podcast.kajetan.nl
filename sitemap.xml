@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://wanderingcities.com/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://wanderingcities.com/de/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://wanderingcities.com/nl/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://wanderingcities.com/fr/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://wanderingcities.com/es/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://wanderingcities.com/it/</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://wanderingcities.com/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://wanderingcities.com/de/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://wanderingcities.com/nl/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://wanderingcities.com/fr/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://wanderingcities.com/es/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://wanderingcities.com/it/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://wanderingcities.com/about/</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://wanderingcities.com/de/about/</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://wanderingcities.com/nl/about/</loc><lastmod>2026-11-29</lastmod></url>
@@ -972,18 +972,24 @@
   <url><loc>https://wanderingcities.com/fr/belgium/brussels/story/</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://wanderingcities.com/es/belgium/brussels/story/</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://wanderingcities.com/it/belgium/brussels/story/</loc><lastmod>2026-11-29</lastmod></url>
-  <url><loc>https://wanderingcities.com/belgium/charleroi/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://wanderingcities.com/de/belgium/charleroi/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://wanderingcities.com/nl/belgium/charleroi/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://wanderingcities.com/fr/belgium/charleroi/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://wanderingcities.com/es/belgium/charleroi/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://wanderingcities.com/it/belgium/charleroi/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://wanderingcities.com/belgium/charleroi/podcast/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://wanderingcities.com/de/belgium/charleroi/podcast/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://wanderingcities.com/nl/belgium/charleroi/podcast/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://wanderingcities.com/fr/belgium/charleroi/podcast/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://wanderingcities.com/es/belgium/charleroi/podcast/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://wanderingcities.com/it/belgium/charleroi/podcast/</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://wanderingcities.com/belgium/charleroi/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://wanderingcities.com/de/belgium/charleroi/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://wanderingcities.com/nl/belgium/charleroi/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://wanderingcities.com/fr/belgium/charleroi/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://wanderingcities.com/es/belgium/charleroi/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://wanderingcities.com/it/belgium/charleroi/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://wanderingcities.com/belgium/charleroi/podcast/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://wanderingcities.com/de/belgium/charleroi/podcast/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://wanderingcities.com/nl/belgium/charleroi/podcast/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://wanderingcities.com/fr/belgium/charleroi/podcast/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://wanderingcities.com/es/belgium/charleroi/podcast/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://wanderingcities.com/it/belgium/charleroi/podcast/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://wanderingcities.com/belgium/charleroi/map/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://wanderingcities.com/de/belgium/charleroi/map/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://wanderingcities.com/nl/belgium/charleroi/map/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://wanderingcities.com/fr/belgium/charleroi/map/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://wanderingcities.com/es/belgium/charleroi/map/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://wanderingcities.com/it/belgium/charleroi/map/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://wanderingcities.com/netherlands/coevorden/</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://wanderingcities.com/de/netherlands/coevorden/</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://wanderingcities.com/nl/netherlands/coevorden/</loc><lastmod>2026-11-29</lastmod></url>
