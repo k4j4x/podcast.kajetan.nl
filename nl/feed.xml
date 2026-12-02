@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-nl-3000.jpg"/>
-    <lastBuildDate>Wed, 02 Dec 2026 14:31:44 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 15:01:19 +0000</lastBuildDate>
+    <item>
+      <title>Koksijde reisgids &amp; geschiedenis | Van monniken tot vissers te paard</title>
+      <link>https://wanderingcities.com/nl/belgium/koksijde/</link>
+      <description>Koksijde, in België, heeft een strand waar Brabantse trekpaarden tot aan hun borst door de branding ploegen met zware netten achter zich, en ruiters in felgele oliejassen op hun rug. In 1989 spoelde de potvis Valentijn aan op het strand; zijn complete skelet is te zien in een nieuwe vleugel van het Navigo Nationaal Visserijmuseum. Luister de hele aflevering voor meer verhalen en tips over wat je moet zien.
+
+Andere talen en meer over Koksijde: https://wanderingcities.com/nl/belgium/koksijde/
+
+Bronnen o.a. Wikipedia en Wikivoyage (CC BY-SA 4.0) en officiële websites over toerisme, erfgoed en musea. Het gesprek en de stemmen zijn door AI gegenereerd.</description>
+      <itunes:summary>Koksijde, in België, heeft een strand waar Brabantse trekpaarden tot aan hun borst door de branding ploegen met zware netten achter zich, en ruiters in felgele oliejassen op hun rug. In 1989 spoelde de potvis Valentijn aan op het strand; zijn complete skelet is te zien in een nieuwe vleugel van het Navigo Nationaal Visserijmuseum. Luister de hele aflevering voor meer verhalen en tips over wat je moet zien.
+
+Andere talen en meer over Koksijde: https://wanderingcities.com/nl/belgium/koksijde/
+
+Bronnen o.a. Wikipedia en Wikivoyage (CC BY-SA 4.0) en officiële websites over toerisme, erfgoed en musea. Het gesprek en de stemmen zijn door AI gegenereerd.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/nl/nl-koksijde-1056544281-v1.mp3" length="18508561" type="audio/mpeg"/>
+      <guid isPermaLink="false">2d490cfc-66ec-572d-984f-6c087ee6020d</guid>
+      <pubDate>Wed, 02 Dec 2026 15:01:19 +0000</pubDate>
+      <itunes:duration>00:19:09</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Tervuren reisgids &amp; geschiedenis | Van koninklijk domein tot AfricaMuseum</title>
       <link>https://wanderingcities.com/nl/belgium/tervuren/</link>
