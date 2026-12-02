@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-it-3000.jpg"/>
-    <lastBuildDate>Wed, 02 Dec 2026 13:31:16 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 14:01:30 +0000</lastBuildDate>
+    <item>
+      <title>Tervuren: guida di viaggio e storia | L'eredità coloniale nel parco reale</title>
+      <link>https://wanderingcities.com/it/belgium/tervuren/</link>
+      <description>Tervuren, in Belgio, l'ultima domenica di ottobre benedice centinaia di cani, e il sacerdote distribuisce circa 1200 pistolè, il pane che secondo la leggenda di Sant'Uberto curava la rabbia. Nel 1782 l'imperatore Giuseppe II fece demolire il castello dei duchi di Brabante: oggi ne restano solo le rovine. Ascolta l'episodio completo per altre storie e consigli su cosa vedere.
+
+Altre lingue e altro su Tervuren: https://wanderingcities.com/it/belgium/tervuren/
+
+Fonti, tra le altre: Wikipedia e Wikivoyage (CC BY-SA 4.0) e siti ufficiali di turismo, patrimonio e musei. La conversazione e le voci sono generate dall'IA.</description>
+      <itunes:summary>Tervuren, in Belgio, l'ultima domenica di ottobre benedice centinaia di cani, e il sacerdote distribuisce circa 1200 pistolè, il pane che secondo la leggenda di Sant'Uberto curava la rabbia. Nel 1782 l'imperatore Giuseppe II fece demolire il castello dei duchi di Brabante: oggi ne restano solo le rovine. Ascolta l'episodio completo per altre storie e consigli su cosa vedere.
+
+Altre lingue e altro su Tervuren: https://wanderingcities.com/it/belgium/tervuren/
+
+Fonti, tra le altre: Wikipedia e Wikivoyage (CC BY-SA 4.0) e siti ufficiali di turismo, patrimonio e musei. La conversazione e le voci sono generate dall'IA.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/it/it-tervuren-1056221910-v1.mp3" length="14630104" type="audio/mpeg"/>
+      <guid isPermaLink="false">cd1934e0-fdf4-57c5-8102-767fe1a357c8</guid>
+      <pubDate>Wed, 02 Dec 2026 14:01:28 +0000</pubDate>
+      <itunes:duration>00:15:07</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Poperinge: guida di viaggio e storia | La Piccola Parigi dietro le trincee</title>
       <link>https://wanderingcities.com/it/belgium/poperinge/</link>

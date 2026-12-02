@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-es-3000.jpg"/>
-    <lastBuildDate>Wed, 02 Dec 2026 13:31:16 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 14:01:29 +0000</lastBuildDate>
+    <item>
+      <title>Tervuren: guía de viaje e historia | El zoológico humano tras el idilio</title>
+      <link>https://wanderingcities.com/es/belgium/tervuren/</link>
+      <description>Tervuren, en Bélgica, tiene en una rotonda una fuente de bronce donde unas ranas tocan el acordeón y un hipopótamo sopla una tuba que echa agua, como si se hubieran escapado del museo colonial cercano. En 1897, Leopoldo II exhibió a 267 congoleños en aldeas recreadas en el parque, y siete murieron allí. Escucha el episodio completo para más historias y consejos sobre qué ver.
+
+Otros idiomas y más sobre Tervuren: https://wanderingcities.com/es/belgium/tervuren/
+
+Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de turismo, patrimonio y museos. La conversación y las voces están generadas por IA.</description>
+      <itunes:summary>Tervuren, en Bélgica, tiene en una rotonda una fuente de bronce donde unas ranas tocan el acordeón y un hipopótamo sopla una tuba que echa agua, como si se hubieran escapado del museo colonial cercano. En 1897, Leopoldo II exhibió a 267 congoleños en aldeas recreadas en el parque, y siete murieron allí. Escucha el episodio completo para más historias y consejos sobre qué ver.
+
+Otros idiomas y más sobre Tervuren: https://wanderingcities.com/es/belgium/tervuren/
+
+Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de turismo, patrimonio y museos. La conversación y las voces están generadas por IA.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/es/es-tervuren-1056221910-v1.mp3" length="25418994" type="audio/mpeg"/>
+      <guid isPermaLink="false">8fc6c7c4-1ae2-559f-8be0-d549840d8133</guid>
+      <pubDate>Wed, 02 Dec 2026 14:00:56 +0000</pubDate>
+      <itunes:duration>00:26:21</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Arlon: guía de viaje e historia | En el cruce de tres fronteras</title>
       <link>https://wanderingcities.com/es/belgium/arlon/</link>
