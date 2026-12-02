@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-de-3000.jpg"/>
-    <lastBuildDate>Wed, 02 Dec 2026 14:01:29 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 14:31:44 +0000</lastBuildDate>
+    <item>
+      <title>Koksijde Reiseführer &amp; Geschichte | Krabbenfischer hoch zu Ross</title>
+      <link>https://wanderingcities.com/de/belgium/koksijde/</link>
+      <description>Koksijde, in Belgien: Hier reitet ein Fischer in gelbem Ölzeug auf einem Brabanter Kaltblutpferd brusttief durch die Nordseebrandung und zieht ein Netz für Krabben hinter sich her. 2013 erklärte die UNESCO diese über 500 Jahre alte Krabbenfischerei zu Pferd zum immateriellen Weltkulturerbe, und Koksijde ist der letzte Ort, wo sie noch praktiziert wird. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
+
+Andere Sprachen und mehr über Koksijde: https://wanderingcities.com/de/belgium/koksijde/
+
+Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</description>
+      <itunes:summary>Koksijde, in Belgien: Hier reitet ein Fischer in gelbem Ölzeug auf einem Brabanter Kaltblutpferd brusttief durch die Nordseebrandung und zieht ein Netz für Krabben hinter sich her. 2013 erklärte die UNESCO diese über 500 Jahre alte Krabbenfischerei zu Pferd zum immateriellen Weltkulturerbe, und Koksijde ist der letzte Ort, wo sie noch praktiziert wird. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
+
+Andere Sprachen und mehr über Koksijde: https://wanderingcities.com/de/belgium/koksijde/
+
+Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/de/de-koksijde-1056544281-v1.mp3" length="25681304" type="audio/mpeg"/>
+      <guid isPermaLink="false">35628867-641c-5367-8a30-762777f48ff3</guid>
+      <pubDate>Wed, 02 Dec 2026 14:30:56 +0000</pubDate>
+      <itunes:duration>00:26:37</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Tervuren Reiseführer &amp; Geschichte | Trügerische Idylle im Schlosspark</title>
       <link>https://wanderingcities.com/de/belgium/tervuren/</link>
