@@ -14,10 +14,11 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-fr-3000.jpg"/>
-    <lastBuildDate>Wed, 02 Dec 2026 02:50:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 04:37:28 +0000</lastBuildDate>
     <item>
       <title>Arlon : guide de voyage et histoire | Deux mille ans au carrefour des empires</title>
       <link>https://wanderingcities.com/fr/belgium/arlon/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/arlon/transcript-fr.txt" type="text/plain" language="fr"/>
       <description>Arlon, en Belgique, a une colline, la Knipchen, où l'église se dresse sur une forteresse du 17e siècle, bâtie sur les ruines d'un couvent qui repose sur les fondations d'anciens thermes romains. En 1681, Louis XIV prend la ville, chasse les moines capucins et fait venir Vauban pour transformer la colline en citadelle. Écoutez l'épisode complet pour plus d'histoires et de conseils sur ce qu'il faut voir.
 
 Autres langues et plus sur Arlon : https://wanderingcities.com/fr/belgium/arlon/
@@ -38,6 +39,7 @@ Sources, entre autres : Wikipédia et Wikivoyage (CC BY-SA 4.0) ainsi que les si
     <item>
       <title>Poperinge : guide de voyage et histoire | Le refuge des soldats britanniques</title>
       <link>https://wanderingcities.com/fr/belgium/poperinge/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/poperinge/transcript-fr.txt" type="text/plain" language="fr"/>
       <description>Poperinge, en Belgique, abritait la Talbot House, où des soldats britanniques revenus des tranchées buvaient du thé dans une vraie tasse, sous une pancarte leur demandant d'abandonner leur grade. La maison a été fondée en décembre 1915 et baptisée en l'honneur du frère cadet de Neville Talbot, tombé au front à l'été 1915. Écoutez l'épisode complet pour plus d'histoires et de conseils sur ce qu'il faut voir.
 
 Autres langues et plus sur Poperinge : https://wanderingcities.com/fr/belgium/poperinge/
@@ -331,6 +333,7 @@ Sources, entre autres : Wikipédia et Wikivoyage (CC BY-SA 4.0) ainsi que les si
     <item>
       <title>Beveren : guide de voyage et histoire | Entre châteaux et centrale nucléaire</title>
       <link>https://wanderingcities.com/fr/belgium/beveren/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/beveren/transcript-fr.txt" type="text/plain" language="fr"/>
       <description>Beveren, en Belgique, possède le château de Cortewalle, qui figurait à l'arrière-plan de l'Agneau mystique des frères Van Eyck jusqu'à ce qu'un peintre le recouvre lors d'une restauration. En 1334, Jan van Beveren a revendu son domaine au comte de Flandre, ce qui a mis fin à l'indépendance des seigneurs de Beveren. Écoutez l'épisode complet pour plus d'histoires et de conseils sur ce qu'il faut voir.
 
 Autres langues et plus sur Beveren : https://wanderingcities.com/fr/belgium/beveren/

@@ -14,10 +14,11 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-es-3000.jpg"/>
-    <lastBuildDate>Wed, 02 Dec 2026 02:50:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 04:37:29 +0000</lastBuildDate>
     <item>
       <title>Arlon: guía de viaje e historia | En el cruce de tres fronteras</title>
       <link>https://wanderingcities.com/es/belgium/arlon/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/arlon/transcript-es.txt" type="text/plain" language="es"/>
       <description>Arlon, en Bélgica, tiene en la colina de Knipchen un túnel verde de charmilles, árboles guiados durante más de 350 años, por el que se sube junto a 14 cruces de piedra. En 1719, tras el impacto de un rayo, la iglesia de la cima se dedicó a San Donato, invocado contra los rayos. Escucha el episodio completo para más historias y consejos sobre qué ver.
 
 Otros idiomas y más sobre Arlon: https://wanderingcities.com/es/belgium/arlon/
@@ -38,6 +39,7 @@ Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de 
     <item>
       <title>Poperinge: guía de viaje e historia | El secreto de la capital del lúpulo</title>
       <link>https://wanderingcities.com/es/belgium/poperinge/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/poperinge/transcript-es.txt" type="text/plain" language="es"/>
       <description>Poperinge, en Bélgica, guarda en el patio del ayuntamiento las celdas de la muerte y el poste donde el ejército británico ejecutaba a soldados juzgados por cobardía o deserción. En 1322 el conde prohibió a sus tejedores fabricar telas finas, y su resistencia les valió el apodo de Keikopen: cabezas de piedra. Escucha el episodio completo para más historias y consejos sobre qué ver.
 
 Otros idiomas y más sobre Poperinge: https://wanderingcities.com/es/belgium/poperinge/
@@ -58,6 +60,7 @@ Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de 
     <item>
       <title>Diest: guía de viaje e historia | Del tarro de mostaza a los príncipes</title>
       <link>https://wanderingcities.com/es/belgium/diest/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/diest/transcript-es.txt" type="text/plain" language="es"/>
       <description>Diest, en Bélgica, tiene un campanario barroco tan achatado que la gente lo vio como un tarro de mostaza; de ahí el apodo de sus habitantes: «cagadores de mostaza». Philips Willem murió en Bruselas en febrero de 1618 y lo enterraron en Diest porque su testamento pedía la más cercana de sus cuatro ciudades. Escucha el episodio completo para más historias y consejos sobre qué ver.
 
 Otros idiomas y más sobre Diest: https://wanderingcities.com/es/belgium/diest/
@@ -351,6 +354,7 @@ Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de 
     <item>
       <title>Beveren: guía de viaje e historia | Entre castillos y torres nucleares</title>
       <link>https://wanderingcities.com/es/belgium/beveren/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/beveren/transcript-es.txt" type="text/plain" language="es"/>
       <description>Beveren, en Bélgica, tiene al fondo las torres de refrigeración de 176 metros de la central nuclear de Doel, en cuya cima anidan halcones peregrinos. En 1575, con Amberes asediada por las tropas españolas, se rompieron a propósito los diques que quedaban en pie y el agua inundó kilómetros de polders. Escucha el episodio completo para más historias y consejos sobre qué ver.
 
 Otros idiomas y más sobre Beveren: https://wanderingcities.com/es/belgium/beveren/

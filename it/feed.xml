@@ -14,10 +14,11 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-it-3000.jpg"/>
-    <lastBuildDate>Wed, 02 Dec 2026 02:50:01 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 04:37:29 +0000</lastBuildDate>
     <item>
       <title>Poperinge: guida di viaggio e storia | La Piccola Parigi dietro le trincee</title>
       <link>https://wanderingcities.com/it/belgium/poperinge/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/poperinge/transcript-it.txt" type="text/plain" language="it"/>
       <description>Poperinge, in Belgio, ha nella Talbot House il pianoforte suonato dai soldati della Prima guerra mondiale: è ancora accordato e i visitatori possono suonarlo. Nel 1322 il conte Luigi I di Fiandra diede a Ipre il monopolio dei tessuti pregiati; gli abitanti si ribellarono e si guadagnarono il soprannome di "teste di pietra". Ascolta l'episodio completo per altre storie e consigli su cosa vedere.
 
 Altre lingue e altro su Poperinge: https://wanderingcities.com/it/belgium/poperinge/
@@ -38,6 +39,7 @@ Fonti, tra le altre: Wikipedia e Wikivoyage (CC BY-SA 4.0) e siti ufficiali di t
     <item>
       <title>Arlon: guida di viaggio e storia | Le mura nate dai monumenti funebri</title>
       <link>https://wanderingcities.com/it/belgium/arlon/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/arlon/transcript-it.txt" type="text/plain" language="it"/>
       <description>Arlon, in Belgio, si regge su mura romane costruite smantellando le tombe: i blocchi funerari scolpiti, sigillati dentro le mura, sono rimasti protetti per secoli. Nel 1681 Voban trasformò in cittadella fortificata il convento dei cappuccini sulla collina della Knipen. Ascolta l'episodio completo per altre storie e consigli su cosa vedere.
 
 Altre lingue e altro su Arlon: https://wanderingcities.com/it/belgium/arlon/
@@ -58,6 +60,7 @@ Fonti, tra le altre: Wikipedia e Wikivoyage (CC BY-SA 4.0) e siti ufficiali di t
     <item>
       <title>Diest: guida di viaggio e storia | Dal vaso di senape ai principi Nassau</title>
       <link>https://wanderingcities.com/it/belgium/diest/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/diest/transcript-it.txt" type="text/plain" language="it"/>
       <description>Diest, in Belgio, ha una chiesa con un campanile tozzo e una piccola cupola che ricorda un vasetto di senape, da cui il soprannome dei suoi abitanti. Nel febbraio del 1618 Filippo Guglielmo morì a Bruxelles e, per testamento, fu sepolto nella città dei suoi possedimenti più vicina: Diest. Ascolta l'episodio completo per altre storie e consigli su cosa vedere.
 
 Altre lingue e altro su Diest: https://wanderingcities.com/it/belgium/diest/
@@ -351,6 +354,7 @@ Fonti, tra le altre: Wikipedia e Wikivoyage (CC BY-SA 4.0) e siti ufficiali di t
     <item>
       <title>Beveren: guida di viaggio e storia | Tra giganti e nucleare</title>
       <link>https://wanderingcities.com/it/belgium/beveren/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/beveren/transcript-it.txt" type="text/plain" language="it"/>
       <description>Beveren, in Belgio, ha una sua misura: se al bar ordini una birra come Beverse Mat, ti arriva un bicchiere decisamente abbondante. Nel 1334 Jan Van Beveren vendette il territorio al Conte di Fiandra, e i cittadini accettarono il nuovo sovrano a una condizione: le loro misure non si toccavano. Ascolta l'episodio completo per altre storie e consigli su cosa vedere.
 
 Altre lingue e altro su Beveren: https://wanderingcities.com/it/belgium/beveren/

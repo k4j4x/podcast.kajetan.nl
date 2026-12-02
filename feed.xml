@@ -14,7 +14,7 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-3000.jpg"/>
-    <lastBuildDate>Wed, 02 Dec 2026 02:49:59 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 04:37:28 +0000</lastBuildDate>
     <item>
       <title>Leuven Travel Guide &amp; History | From Jewel Beetle to Longest Bar</title>
       <link>https://wanderingcities.com/belgium/leuven/?lang=en</link>
@@ -165,6 +165,7 @@ Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, he
     <item>
       <title>Arlon Travel Guide &amp; History | A Name on the Arc de Triomphe</title>
       <link>https://wanderingcities.com/belgium/arlon/?lang=en</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/arlon/transcript-en.txt" type="text/plain" language="en"/>
       <description>Arlon, in Belgium, has a hill where a church sits on a French citadel, which sits on a friars' convent, on a medieval castle, on Gallo-Roman fortifications. In 1793 and 1794, French revolutionary troops beat Austrian forces just outside the town, and that victory put Arlon's name on the Arc de Triomphe in Paris. Listen to the full episode for more stories and tips on what to see.
 
 Other languages and more about Arlon: https://wanderingcities.com/belgium/arlon/?lang=en
@@ -332,6 +333,7 @@ Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, he
     <item>
       <title>Beveren Travel Guide &amp; History | Moated Castles by Malls and Ports</title>
       <link>https://wanderingcities.com/belgium/beveren/?lang=en</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/beveren/transcript-en.txt" type="text/plain" language="en"/>
       <description>Beveren, in Belgium, has a 17th-century windmill on a dyke in the village of Doel, with the cooling towers of the Doel nuclear power plant right behind it and peregrine falcons nesting on the towers. In 1570, the All Saints flood breached the dikes and swallowed the Wasland polders. Listen to the full episode for more stories and tips on what to see.
 
 Other languages and more about Beveren: https://wanderingcities.com/belgium/beveren/?lang=en

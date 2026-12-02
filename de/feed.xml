@@ -14,7 +14,7 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-de-3000.jpg"/>
-    <lastBuildDate>Wed, 02 Dec 2026 02:49:59 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 04:37:28 +0000</lastBuildDate>
     <item>
       <title>Löwen Reiseführer &amp; Geschichte | Vom Juwelenkäfer zur längsten Theke</title>
       <link>https://wanderingcities.com/de/belgium/leuven/</link>
@@ -165,6 +165,7 @@ Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites 
     <item>
       <title>Arlon Reiseführer &amp; Geschichte | Ein Name am Pariser Triumphbogen</title>
       <link>https://wanderingcities.com/de/belgium/arlon/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/arlon/transcript-de.txt" type="text/plain" language="de"/>
       <description>Arlon, in Belgien, hat zur Mitte der Fastenzeit einen Brauch: Kinder ziehen zu den Paaren, die im Laufe des Jahres geheiratet haben, singen ein Lied auf Luxemburgisch und bitten um Süßigkeiten oder etwas Geld. Im Jahr 1785 brach im Karmeliterkloster ein Feuer aus und zerstörte fast die gesamte historische Bausubstanz der Stadt. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
 
 Andere Sprachen und mehr über Arlon: https://wanderingcities.com/de/belgium/arlon/
@@ -332,6 +333,7 @@ Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites 
     <item>
       <title>Beveren Reiseführer &amp; Geschichte | Wasserburgen neben Einkauf und Hafen</title>
       <link>https://wanderingcities.com/de/belgium/beveren/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/beveren/transcript-de.txt" type="text/plain" language="de"/>
       <description>Beveren, in Belgien, hat sein eigenes Biermaß: Schenkt der Wirt das Glas bis zum allerletzten Tropfen randvoll ein, stammt das aus der Zeit, als die Herren von Beveren eigene Maßeinheiten hatten. 1585, im 80-jährigen Krieg, durchstachen Aufständische absichtlich die Deiche gegen die Spanier vor Antwerpen; erst 1846 wurde das letzte Polderland wieder eingedeicht. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
 
 Andere Sprachen und mehr über Beveren: https://wanderingcities.com/de/belgium/beveren/
