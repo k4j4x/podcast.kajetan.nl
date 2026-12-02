@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-3000.jpg"/>
-    <lastBuildDate>Wed, 02 Dec 2026 11:15:48 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 13:01:23 +0000</lastBuildDate>
+    <item>
+      <title>Tervuren Travel Guide &amp; History | Leopold's Deceptive Royal Park</title>
+      <link>https://wanderingcities.com/belgium/tervuren/?lang=en</link>
+      <description>Tervuren, in Belgium, marks the last Sunday of October with a priest splashing holy water on horses, hunting dogs, cats, rabbits and guinea pigs at the St. Hubert Chapel. At the 1897 Brussels International Expo, Congolese people were housed as a living exhibit in a mock African village in the park, and several died. Listen to the full episode for more stories and tips on what to see.
+
+Other languages and more about Tervuren: https://wanderingcities.com/belgium/tervuren/?lang=en
+
+Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, heritage and museum websites. The conversation and voices are AI-generated.</description>
+      <itunes:summary>Tervuren, in Belgium, marks the last Sunday of October with a priest splashing holy water on horses, hunting dogs, cats, rabbits and guinea pigs at the St. Hubert Chapel. At the 1897 Brussels International Expo, Congolese people were housed as a living exhibit in a mock African village in the park, and several died. Listen to the full episode for more stories and tips on what to see.
+
+Other languages and more about Tervuren: https://wanderingcities.com/belgium/tervuren/?lang=en
+
+Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, heritage and museum websites. The conversation and voices are AI-generated.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/wandering-cities-tervuren-1056221910-v1.mp3" length="20419522" type="audio/mpeg"/>
+      <guid isPermaLink="false">7b1cafd9-ff3f-5d6a-b77f-9f100071ecdd</guid>
+      <pubDate>Wed, 02 Dec 2026 13:01:22 +0000</pubDate>
+      <itunes:duration>00:21:06</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Leuven Travel Guide &amp; History | From Jewel Beetle to Longest Bar</title>
       <link>https://wanderingcities.com/belgium/leuven/?lang=en</link>

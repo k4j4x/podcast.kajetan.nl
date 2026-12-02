@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-de-3000.jpg"/>
-    <lastBuildDate>Wed, 02 Dec 2026 11:15:48 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 13:01:23 +0000</lastBuildDate>
+    <item>
+      <title>Tervuren Reiseführer &amp; Geschichte | Trügerische Idylle im Schlosspark</title>
+      <link>https://wanderingcities.com/de/belgium/tervuren/</link>
+      <description>Tervuren, in Belgien, lässt jeden letzten Sonntag im Oktober bei der Hubertus-Feier Pferde, Hunde, Katzen und sogar Meerschweinchen im Wald mit Weihwasser segnen. Für die Weltausstellung 1897 ließ König Leopold im Park ein afrikanisches Dorf nachbauen und kongolesische Menschen ausstellen; sieben von ihnen starben während der Ausstellung. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
+
+Andere Sprachen und mehr über Tervuren: https://wanderingcities.com/de/belgium/tervuren/
+
+Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</description>
+      <itunes:summary>Tervuren, in Belgien, lässt jeden letzten Sonntag im Oktober bei der Hubertus-Feier Pferde, Hunde, Katzen und sogar Meerschweinchen im Wald mit Weihwasser segnen. Für die Weltausstellung 1897 ließ König Leopold im Park ein afrikanisches Dorf nachbauen und kongolesische Menschen ausstellen; sieben von ihnen starben während der Ausstellung. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
+
+Andere Sprachen und mehr über Tervuren: https://wanderingcities.com/de/belgium/tervuren/
+
+Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/de/de-tervuren-1056221910-v1.mp3" length="16560193" type="audio/mpeg"/>
+      <guid isPermaLink="false">d9b4b9fb-808e-5770-acf3-ab5819e623d4</guid>
+      <pubDate>Wed, 02 Dec 2026 13:00:38 +0000</pubDate>
+      <itunes:duration>00:17:07</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Löwen Reiseführer &amp; Geschichte | Vom Juwelenkäfer zur längsten Theke</title>
       <link>https://wanderingcities.com/de/belgium/leuven/</link>
