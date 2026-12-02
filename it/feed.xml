@@ -14,7 +14,7 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-it-3000.jpg"/>
-    <lastBuildDate>Wed, 02 Dec 2026 04:37:29 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 05:01:35 +0000</lastBuildDate>
     <item>
       <title>Poperinge: guida di viaggio e storia | La Piccola Parigi dietro le trincee</title>
       <link>https://wanderingcities.com/it/belgium/poperinge/</link>
@@ -407,10 +407,10 @@ Fonti, tra le altre: Wikipedia e Wikivoyage (CC BY-SA 4.0) e siti ufficiali di t
 Altre lingue e altro su Charleroi: https://wanderingcities.com/it/belgium/charleroi/
 
 Fonti, tra le altre: Wikipedia e Wikivoyage (CC BY-SA 4.0) e siti ufficiali di turismo, patrimonio e musei. La conversazione e le voci sono generate dall'IA.</itunes:summary>
-      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/it/it-charleroi-1056263311-v1.mp3" length="22501452" type="audio/mpeg"/>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/it/it-charleroi-1056263311-v2.mp3" length="20588453" type="audio/mpeg"/>
       <guid isPermaLink="false">f2148cbe-7d82-5a0b-8257-8effd8d69489</guid>
       <pubDate>Mon, 30 Nov 2026 14:01:44 +0000</pubDate>
-      <itunes:duration>00:23:19</itunes:duration>
+      <itunes:duration>00:21:19</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
