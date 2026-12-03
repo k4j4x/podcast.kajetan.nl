@@ -14,7 +14,7 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-fr-3000.jpg"/>
-    <lastBuildDate>Thu, 03 Dec 2026 04:02:03 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 04:30:38 +0000</lastBuildDate>
     <item>
       <title>Coxyde : guide de voyage et histoire | Des moines aux pêcheurs à cheval</title>
       <link>https://wanderingcities.com/fr/belgium/koksijde/</link>
@@ -38,6 +38,7 @@ Sources, entre autres : Wikipédia et Wikivoyage (CC BY-SA 4.0) ainsi que les si
     <item>
       <title>Tervuren : guide de voyage et histoire | Entre forêt et mémoire coloniale</title>
       <link>https://wanderingcities.com/fr/belgium/tervuren/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/tervuren/transcript-fr.txt" type="text/plain" language="fr"/>
       <description>Tervuren, en Belgique, accueille sur un rond-point une fontaine en bronze de Tom Fransen où des grenouilles jouent de l'accordéon, un crocodile gratte une contrebasse et un hippopotame souffle dans un tuba. En 1213, le duc Henri Ier y a établi son pavillon de chasse, persuadé que saint Hubert était mort ici. Écoutez l'épisode complet pour plus d'histoires et de conseils sur ce qu'il faut voir.
 
 Autres langues et plus sur Tervuren : https://wanderingcities.com/fr/belgium/tervuren/
@@ -69,10 +70,10 @@ Sources, entre autres : Wikipédia et Wikivoyage (CC BY-SA 4.0) ainsi que les si
 Autres langues et plus sur Arlon : https://wanderingcities.com/fr/belgium/arlon/
 
 Sources, entre autres : Wikipédia et Wikivoyage (CC BY-SA 4.0) ainsi que les sites officiels du tourisme, du patrimoine et des musées. La conversation et les voix sont générées par IA.</itunes:summary>
-      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/fr/fr-arlon-1056746428-v1.mp3" length="15809091" type="audio/mpeg"/>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/fr/fr-arlon-1056746428-v2.mp3" length="15938658" type="audio/mpeg"/>
       <guid isPermaLink="false">32e65af5-3694-5cb5-a385-1a49d3fcfa2a</guid>
       <pubDate>Tue, 01 Dec 2026 18:00:36 +0000</pubDate>
-      <itunes:duration>00:16:20</itunes:duration>
+      <itunes:duration>00:16:28</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
