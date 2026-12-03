@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-es-3000.jpg"/>
-    <lastBuildDate>Thu, 03 Dec 2026 11:15:10 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 13:30:44 +0000</lastBuildDate>
+    <item>
+      <title>Bastoña: guía de viaje e historia | Entre la guerra y las nueces</title>
+      <link>https://wanderingcities.com/es/belgium/bastogne/</link>
+      <description>Bastoña, en Bélgica, celebra cada diciembre el Nuts Weekend, en el que las autoridades salen al balcón del ayuntamiento y arrojan puñados de nueces sobre la multitud. El 22 de diciembre de 1944, con la ciudad rodeada, un general estadounidense respondió al ultimátum alemán de rendición con un seco «Nuts», que significa nueces. Escucha el episodio completo para más historias y consejos sobre qué ver.
+
+Otros idiomas y más sobre Bastogne: https://wanderingcities.com/es/belgium/bastogne/
+
+Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de turismo, patrimonio y museos. La conversación y las voces están generadas por IA.</description>
+      <itunes:summary>Bastoña, en Bélgica, celebra cada diciembre el Nuts Weekend, en el que las autoridades salen al balcón del ayuntamiento y arrojan puñados de nueces sobre la multitud. El 22 de diciembre de 1944, con la ciudad rodeada, un general estadounidense respondió al ultimátum alemán de rendición con un seco «Nuts», que significa nueces. Escucha el episodio completo para más historias y consejos sobre qué ver.
+
+Otros idiomas y más sobre Bastogne: https://wanderingcities.com/es/belgium/bastogne/
+
+Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de turismo, patrimonio y museos. La conversación y las voces están generadas por IA.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/es/es-bastogne-1056747497-v1.mp3" length="19154189" type="audio/mpeg"/>
+      <guid isPermaLink="false">a5ddee4c-ea1b-51fa-8030-9ca658315e48</guid>
+      <pubDate>Thu, 03 Dec 2026 13:30:43 +0000</pubDate>
+      <itunes:duration>00:19:49</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Koksijde: guía de viaje e historia | Pescadores de camarones a caballo</title>
       <link>https://wanderingcities.com/es/belgium/koksijde/</link>
