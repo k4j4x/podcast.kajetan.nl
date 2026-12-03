@@ -14,10 +14,11 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-it-3000.jpg"/>
-    <lastBuildDate>Thu, 03 Dec 2026 04:30:39 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 05:43:34 +0000</lastBuildDate>
     <item>
       <title>Koksijde: guida di viaggio e storia | Pescatori di gamberi a cavallo</title>
       <link>https://wanderingcities.com/it/belgium/koksijde/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/koksijde/transcript-it.txt" type="text/plain" language="it"/>
       <description>Koksijde, in Belgio, ha pescatori in cerata gialla che entrano nel mare del Nord in sella a cavalli brabantini, con l'acqua al petto, trascinando una catena che fa saltare i gamberetti nella rete. Questo metodo di pesca, identico da 500 anni, è diventato patrimonio UNESCO nel 2013. Ascolta l'episodio completo per altre storie e consigli su cosa vedere.
 
 Altre lingue e altro su Koksijde: https://wanderingcities.com/it/belgium/koksijde/
@@ -38,6 +39,7 @@ Fonti, tra le altre: Wikipedia e Wikivoyage (CC BY-SA 4.0) e siti ufficiali di t
     <item>
       <title>Tervuren: guida di viaggio e storia | L'eredità coloniale nel parco reale</title>
       <link>https://wanderingcities.com/it/belgium/tervuren/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/tervuren/transcript-it.txt" type="text/plain" language="it"/>
       <description>Tervuren, in Belgio, l'ultima domenica di ottobre benedice centinaia di cani, e il sacerdote distribuisce circa 1200 pistolè, il pane che secondo la leggenda di Sant'Uberto curava la rabbia. Nel 1782 l'imperatore Giuseppe II fece demolire il castello dei duchi di Brabante: oggi ne restano solo le rovine. Ascolta l'episodio completo per altre storie e consigli su cosa vedere.
 
 Altre lingue e altro su Tervuren: https://wanderingcities.com/it/belgium/tervuren/

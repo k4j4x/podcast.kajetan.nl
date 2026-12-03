@@ -14,10 +14,11 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-fr-3000.jpg"/>
-    <lastBuildDate>Thu, 03 Dec 2026 04:30:38 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 05:43:33 +0000</lastBuildDate>
     <item>
       <title>Coxyde : guide de voyage et histoire | Des moines aux pêcheurs à cheval</title>
       <link>https://wanderingcities.com/fr/belgium/koksijde/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/koksijde/transcript-fr.txt" type="text/plain" language="fr"/>
       <description>Coxyde, en Belgique : des pêcheurs en ciré jaune s'avancent dans la mer du Nord sur des chevaux de trait, l'eau jusqu'au poitrail, et une chaîne raclant le sable fait sauter les crevettes dans leur filet. En 1107, un ermite nommé Ligérius s'installe dans les dunes, et en 1139 sa communauté fonde l'abbaye des Dunes. Écoutez l'épisode complet pour plus d'histoires et de conseils sur ce qu'il faut voir.
 
 Autres langues et plus sur Koksijde : https://wanderingcities.com/fr/belgium/koksijde/

@@ -14,10 +14,11 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-nl-3000.jpg"/>
-    <lastBuildDate>Thu, 03 Dec 2026 04:30:38 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 05:43:33 +0000</lastBuildDate>
     <item>
       <title>Bastenaken reisgids &amp; geschiedenis | Tussen oorlogsverleden en Notenfoor</title>
       <link>https://wanderingcities.com/nl/belgium/bastogne/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/bastogne/transcript-nl.txt" type="text/plain" language="nl"/>
       <description>Bastenaken, in België, is de plek waar de burgemeester in december walnoten vanaf het stadhuisbalkon gooit, een gebruik van meer dan 150 jaar oud, van knechten die walnoten aan de meisjes gaven. Op 22 december 1944, toen de Duitsers de omsingelde Amerikanen om overgave vroegen, antwoordde een Amerikaanse generaal met één woord: "Nuts". Luister de hele aflevering voor meer verhalen en tips over wat je moet zien.
 
 Andere talen en meer over Bastogne: https://wanderingcities.com/nl/belgium/bastogne/
@@ -38,6 +39,7 @@ Bronnen o.a. Wikipedia en Wikivoyage (CC BY-SA 4.0) en officiële websites over 
     <item>
       <title>Koksijde reisgids &amp; geschiedenis | Van monniken tot vissers te paard</title>
       <link>https://wanderingcities.com/nl/belgium/koksijde/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/koksijde/transcript-nl.txt" type="text/plain" language="nl"/>
       <description>Koksijde, in België, heeft een strand waar Brabantse trekpaarden tot aan hun borst door de branding ploegen met zware netten achter zich, en ruiters in felgele oliejassen op hun rug. In 1989 spoelde de potvis Valentijn aan op het strand; zijn complete skelet is te zien in een nieuwe vleugel van het Navigo Nationaal Visserijmuseum. Luister de hele aflevering voor meer verhalen en tips over wat je moet zien.
 
 Andere talen en meer over Koksijde: https://wanderingcities.com/nl/belgium/koksijde/
@@ -58,6 +60,7 @@ Bronnen o.a. Wikipedia en Wikivoyage (CC BY-SA 4.0) en officiële websites over 
     <item>
       <title>Tervuren reisgids &amp; geschiedenis | Van koninklijk domein tot AfricaMuseum</title>
       <link>https://wanderingcities.com/nl/belgium/tervuren/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/tervuren/transcript-nl.txt" type="text/plain" language="nl"/>
       <description>Tervuren, in België, heeft een ijskelder van 8 meter diep waarin ijsblokken uit de vijvers werden bewaard, zodat de elite hartje zomer gekoelde sorbet kon eten. Voor de wereldtentoonstelling van 1897 werden bijna 300 Congolezen in een nagebouwd dorp tentoongesteld; zeven van hen stierven en liggen begraven bij de Sint-Jan Evangelistkerk. Luister de hele aflevering voor meer verhalen en tips over wat je moet zien.
 
 Andere talen en meer over Tervuren: https://wanderingcities.com/nl/belgium/tervuren/
