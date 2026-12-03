@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://wanderingcities.com/</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://wanderingcities.com/de/</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://wanderingcities.com/nl/</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://wanderingcities.com/fr/</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://wanderingcities.com/es/</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://wanderingcities.com/it/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://wanderingcities.com/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://wanderingcities.com/de/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://wanderingcities.com/nl/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://wanderingcities.com/fr/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://wanderingcities.com/es/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://wanderingcities.com/it/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://wanderingcities.com/about/</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://wanderingcities.com/de/about/</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://wanderingcities.com/nl/about/</loc><lastmod>2026-11-29</lastmod></url>
@@ -1980,24 +1980,30 @@
   <url><loc>https://wanderingcities.com/fr/netherlands/lisse/story/</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://wanderingcities.com/es/netherlands/lisse/story/</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://wanderingcities.com/it/netherlands/lisse/story/</loc><lastmod>2026-11-29</lastmod></url>
-  <url><loc>https://wanderingcities.com/belgium/liege/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://wanderingcities.com/de/belgium/liege/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://wanderingcities.com/nl/belgium/liege/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://wanderingcities.com/fr/belgium/liege/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://wanderingcities.com/es/belgium/liege/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://wanderingcities.com/it/belgium/liege/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://wanderingcities.com/belgium/liege/podcast/</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://wanderingcities.com/de/belgium/liege/podcast/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://wanderingcities.com/nl/belgium/liege/podcast/</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://wanderingcities.com/fr/belgium/liege/podcast/</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://wanderingcities.com/es/belgium/liege/podcast/</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://wanderingcities.com/it/belgium/liege/podcast/</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://wanderingcities.com/belgium/liege/story/</loc><lastmod>2026-11-29</lastmod></url>
-  <url><loc>https://wanderingcities.com/de/belgium/liege/story/</loc><lastmod>2026-11-29</lastmod></url>
-  <url><loc>https://wanderingcities.com/nl/belgium/liege/story/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://wanderingcities.com/fr/belgium/liege/story/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://wanderingcities.com/es/belgium/liege/story/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://wanderingcities.com/it/belgium/liege/story/</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://wanderingcities.com/belgium/liege/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://wanderingcities.com/de/belgium/liege/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://wanderingcities.com/nl/belgium/liege/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://wanderingcities.com/fr/belgium/liege/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://wanderingcities.com/es/belgium/liege/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://wanderingcities.com/it/belgium/liege/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://wanderingcities.com/belgium/liege/podcast/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://wanderingcities.com/de/belgium/liege/podcast/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://wanderingcities.com/nl/belgium/liege/podcast/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://wanderingcities.com/fr/belgium/liege/podcast/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://wanderingcities.com/es/belgium/liege/podcast/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://wanderingcities.com/it/belgium/liege/podcast/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://wanderingcities.com/belgium/liege/map/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://wanderingcities.com/de/belgium/liege/map/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://wanderingcities.com/nl/belgium/liege/map/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://wanderingcities.com/fr/belgium/liege/map/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://wanderingcities.com/es/belgium/liege/map/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://wanderingcities.com/it/belgium/liege/map/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://wanderingcities.com/belgium/liege/story/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://wanderingcities.com/de/belgium/liege/story/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://wanderingcities.com/nl/belgium/liege/story/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://wanderingcities.com/fr/belgium/liege/story/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://wanderingcities.com/es/belgium/liege/story/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://wanderingcities.com/it/belgium/liege/story/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://wanderingcities.com/netherlands/maastricht/</loc><lastmod>2026-12-01</lastmod></url>
   <url><loc>https://wanderingcities.com/de/netherlands/maastricht/</loc><lastmod>2026-12-01</lastmod></url>
   <url><loc>https://wanderingcities.com/nl/netherlands/maastricht/</loc><lastmod>2026-12-01</lastmod></url>
