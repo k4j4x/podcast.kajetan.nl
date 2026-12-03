@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-fr-3000.jpg"/>
-    <lastBuildDate>Thu, 03 Dec 2026 14:32:16 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 15:01:11 +0000</lastBuildDate>
+    <item>
+      <title>Thuin : guide de voyage et histoire | Quand un clocher servait de beffroi</title>
+      <link>https://wanderingcities.com/fr/belgium/thuin/</link>
+      <description>Thuin, en Belgique : l'église a été rasée, mais sa tour de 60 m, qui servait aussi de beffroi communal, est restée debout, avec une cicatrice triangulaire laissée par l'ancien toit. En 1654, une sortie surprise des habitants a levé en 15 jours le siège espagnol : 400 morts côté espagnol, 12 côté local. Écoutez l'épisode complet pour plus d'histoires et de conseils sur ce qu'il faut voir.
+
+Autres langues et plus sur Thuin : https://wanderingcities.com/fr/belgium/thuin/
+
+Sources, entre autres : Wikipédia et Wikivoyage (CC BY-SA 4.0) ainsi que les sites officiels du tourisme, du patrimoine et des musées. La conversation et les voix sont générées par IA.</description>
+      <itunes:summary>Thuin, en Belgique : l'église a été rasée, mais sa tour de 60 m, qui servait aussi de beffroi communal, est restée debout, avec une cicatrice triangulaire laissée par l'ancien toit. En 1654, une sortie surprise des habitants a levé en 15 jours le siège espagnol : 400 morts côté espagnol, 12 côté local. Écoutez l'épisode complet pour plus d'histoires et de conseils sur ce qu'il faut voir.
+
+Autres langues et plus sur Thuin : https://wanderingcities.com/fr/belgium/thuin/
+
+Sources, entre autres : Wikipédia et Wikivoyage (CC BY-SA 4.0) ainsi que les sites officiels du tourisme, du patrimoine et des musées. La conversation et les voix sont générées par IA.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/fr/fr-thuin-1056107614-v1.mp3" length="14071630" type="audio/mpeg"/>
+      <guid isPermaLink="false">5f775320-c65f-5044-a46c-dc1355df0200</guid>
+      <pubDate>Thu, 03 Dec 2026 15:01:10 +0000</pubDate>
+      <itunes:duration>00:14:32</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Bastogne : guide de voyage et histoire | Derrière le fameux mot Nuts</title>
       <link>https://wanderingcities.com/fr/belgium/bastogne/</link>
