@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-fr-3000.jpg"/>
-    <lastBuildDate>Thu, 03 Dec 2026 15:31:26 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 16:01:39 +0000</lastBuildDate>
+    <item>
+      <title>Dinant : guide de voyage et histoire | Des falaises abruptes au saxophone</title>
+      <link>https://wanderingcities.com/fr/belgium/dinant/</link>
+      <description>Dinant, en Belgique, a coiffé sa collégiale d'un clocher en bulbe prévu pour un pilier du pont ou l'hôtel de ville, mais trop lourd, il a fini posé entre les deux tours de l'église. En 1845, sur le Champ de Mars, les saxophones d'Adolphe Sax battent un orchestre traditionnel devant 20 000 personnes. Écoutez l'épisode complet pour plus d'histoires et de conseils sur ce qu'il faut voir.
+
+Autres langues et plus sur Dinant : https://wanderingcities.com/fr/belgium/dinant/
+
+Sources, entre autres : Wikipédia et Wikivoyage (CC BY-SA 4.0) ainsi que les sites officiels du tourisme, du patrimoine et des musées. La conversation et les voix sont générées par IA.</description>
+      <itunes:summary>Dinant, en Belgique, a coiffé sa collégiale d'un clocher en bulbe prévu pour un pilier du pont ou l'hôtel de ville, mais trop lourd, il a fini posé entre les deux tours de l'église. En 1845, sur le Champ de Mars, les saxophones d'Adolphe Sax battent un orchestre traditionnel devant 20 000 personnes. Écoutez l'épisode complet pour plus d'histoires et de conseils sur ce qu'il faut voir.
+
+Autres langues et plus sur Dinant : https://wanderingcities.com/fr/belgium/dinant/
+
+Sources, entre autres : Wikipédia et Wikivoyage (CC BY-SA 4.0) ainsi que les sites officiels du tourisme, du patrimoine et des musées. La conversation et les voix sont générées par IA.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/fr/fr-dinant-1056337712-v1.mp3" length="17138615" type="audio/mpeg"/>
+      <guid isPermaLink="false">0ca80450-230f-5d5f-92d0-3af631b90cc7</guid>
+      <pubDate>Thu, 03 Dec 2026 16:01:38 +0000</pubDate>
+      <itunes:duration>00:17:43</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Thuin : guide de voyage et histoire | Quand un clocher servait de beffroi</title>
       <link>https://wanderingcities.com/fr/belgium/thuin/</link>
