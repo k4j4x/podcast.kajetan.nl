@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-it-3000.jpg"/>
-    <lastBuildDate>Thu, 03 Dec 2026 15:01:12 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 15:31:27 +0000</lastBuildDate>
+    <item>
+      <title>Thuin: guida di viaggio e storia | Oro celtico e vigneti sulle mura</title>
+      <link>https://wanderingcities.com/it/belgium/thuin/</link>
+      <description>Thuin, in Belgio, ha un vigneto in attività sui vecchi bastioni militari: le mura di arenaria esposte a sud assorbono calore di giorno e lo rilasciano di notte. Nel 1654, assediati dalle truppe francesi del principe di Condé, gli abitanti fecero una sortita a sorpresa il 14 gennaio e l'esercito scappò dopo 15 giorni. Ascolta l'episodio completo per altre storie e consigli su cosa vedere.
+
+Altre lingue e altro su Thuin: https://wanderingcities.com/it/belgium/thuin/
+
+Fonti, tra le altre: Wikipedia e Wikivoyage (CC BY-SA 4.0) e siti ufficiali di turismo, patrimonio e musei. La conversazione e le voci sono generate dall'IA.</description>
+      <itunes:summary>Thuin, in Belgio, ha un vigneto in attività sui vecchi bastioni militari: le mura di arenaria esposte a sud assorbono calore di giorno e lo rilasciano di notte. Nel 1654, assediati dalle truppe francesi del principe di Condé, gli abitanti fecero una sortita a sorpresa il 14 gennaio e l'esercito scappò dopo 15 giorni. Ascolta l'episodio completo per altre storie e consigli su cosa vedere.
+
+Altre lingue e altro su Thuin: https://wanderingcities.com/it/belgium/thuin/
+
+Fonti, tra le altre: Wikipedia e Wikivoyage (CC BY-SA 4.0) e siti ufficiali di turismo, patrimonio e musei. La conversazione e le voci sono generate dall'IA.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/it/it-thuin-1056107614-v1.mp3" length="19113470" type="audio/mpeg"/>
+      <guid isPermaLink="false">51c96f0e-8d07-59a4-8be0-b84f9aee22fb</guid>
+      <pubDate>Thu, 03 Dec 2026 15:30:44 +0000</pubDate>
+      <itunes:duration>00:19:47</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Bastogne: guida di viaggio e storia | L'assedio oltre la leggenda</title>
       <link>https://wanderingcities.com/it/belgium/bastogne/</link>

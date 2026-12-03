@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-nl-3000.jpg"/>
-    <lastBuildDate>Thu, 03 Dec 2026 15:01:11 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 15:31:26 +0000</lastBuildDate>
+    <item>
+      <title>Dinant reisgids &amp; geschiedenis | Waar de saxofoon werd geboren</title>
+      <link>https://wanderingcities.com/nl/belgium/dinant/</link>
+      <description>Dinant, in België, heeft een gotische kerk met een houten uienkoepel, omdat de grond bij de rivier drassig was en het geld voor twee stenen torens keer op keer op raakte. Op 23 augustus 1914 executeerden Saksische troepen er 674 burgers en brandden ze meer dan 1000 huizen plat. Luister de hele aflevering voor meer verhalen en tips over wat je moet zien.
+
+Andere talen en meer over Dinant: https://wanderingcities.com/nl/belgium/dinant/
+
+Bronnen o.a. Wikipedia en Wikivoyage (CC BY-SA 4.0) en officiële websites over toerisme, erfgoed en musea. Het gesprek en de stemmen zijn door AI gegenereerd.</description>
+      <itunes:summary>Dinant, in België, heeft een gotische kerk met een houten uienkoepel, omdat de grond bij de rivier drassig was en het geld voor twee stenen torens keer op keer op raakte. Op 23 augustus 1914 executeerden Saksische troepen er 674 burgers en brandden ze meer dan 1000 huizen plat. Luister de hele aflevering voor meer verhalen en tips over wat je moet zien.
+
+Andere talen en meer over Dinant: https://wanderingcities.com/nl/belgium/dinant/
+
+Bronnen o.a. Wikipedia en Wikivoyage (CC BY-SA 4.0) en officiële websites over toerisme, erfgoed en musea. Het gesprek en de stemmen zijn door AI gegenereerd.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/nl/nl-dinant-1056337712-v1.mp3" length="18855043" type="audio/mpeg"/>
+      <guid isPermaLink="false">7fcf44f3-6627-5ac2-a93d-b8cc2861868f</guid>
+      <pubDate>Thu, 03 Dec 2026 15:31:25 +0000</pubDate>
+      <itunes:duration>00:19:31</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Thuin reisgids &amp; geschiedenis | Keltisch goud en hangende wijngaarden</title>
       <link>https://wanderingcities.com/nl/belgium/thuin/</link>
