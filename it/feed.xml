@@ -14,7 +14,7 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-it-3000.jpg"/>
-    <lastBuildDate>Thu, 03 Dec 2026 02:42:30 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 04:02:04 +0000</lastBuildDate>
     <item>
       <title>Koksijde: guida di viaggio e storia | Pescatori di gamberi a cavallo</title>
       <link>https://wanderingcities.com/it/belgium/koksijde/</link>
@@ -69,10 +69,10 @@ Fonti, tra le altre: Wikipedia e Wikivoyage (CC BY-SA 4.0) e siti ufficiali di t
 Altre lingue e altro su Poperinge: https://wanderingcities.com/it/belgium/poperinge/
 
 Fonti, tra le altre: Wikipedia e Wikivoyage (CC BY-SA 4.0) e siti ufficiali di turismo, patrimonio e musei. La conversazione e le voci sono generate dall'IA.</itunes:summary>
-      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/it/it-poperinge-1056648990-v1.mp3" length="12641797" type="audio/mpeg"/>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/it/it-poperinge-1056648990-v2.mp3" length="16973108" type="audio/mpeg"/>
       <guid isPermaLink="false">efba0234-e052-5108-a993-5f348ba8922b</guid>
       <pubDate>Tue, 01 Dec 2026 16:30:29 +0000</pubDate>
-      <itunes:duration>00:13:02</itunes:duration>
+      <itunes:duration>00:17:33</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
