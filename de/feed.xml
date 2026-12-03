@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-de-3000.jpg"/>
-    <lastBuildDate>Thu, 03 Dec 2026 17:00:51 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 17:30:43 +0000</lastBuildDate>
+    <item>
+      <title>De Haan Reiseführer &amp; Geschichte | Wo Einstein Schutz vor den Nazis fand</title>
+      <link>https://wanderingcities.com/de/belgium/de-haan/</link>
+      <description>De Haan, in Belgien, hat eine Tramstation von 1902, in der das Ofenrohr des Bahnhofsvorstehers mitten durch den Wassertank auf dem Dachboden lief, damit das Wasser für die Dampfstraßenbahnen im Winter nicht gefror. 1933 fand Albert Einstein hier sechs Monate Zuflucht in der Villa Savoyard, bewacht von zwei Dorfpolizisten. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
+
+Andere Sprachen und mehr über De Haan: https://wanderingcities.com/de/belgium/de-haan/
+
+Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</description>
+      <itunes:summary>De Haan, in Belgien, hat eine Tramstation von 1902, in der das Ofenrohr des Bahnhofsvorstehers mitten durch den Wassertank auf dem Dachboden lief, damit das Wasser für die Dampfstraßenbahnen im Winter nicht gefror. 1933 fand Albert Einstein hier sechs Monate Zuflucht in der Villa Savoyard, bewacht von zwei Dorfpolizisten. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
+
+Andere Sprachen und mehr über De Haan: https://wanderingcities.com/de/belgium/de-haan/
+
+Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/de/de-de-haan-1056930293-v1.mp3" length="19397724" type="audio/mpeg"/>
+      <guid isPermaLink="false">c54721b6-de1a-58ac-a87d-e491c46f4225</guid>
+      <pubDate>Thu, 03 Dec 2026 17:30:42 +0000</pubDate>
+      <itunes:duration>00:20:05</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Thuin Reiseführer &amp; Geschichte | Weinbau auf alten Festungsmauern</title>
       <link>https://wanderingcities.com/de/belgium/thuin/</link>
