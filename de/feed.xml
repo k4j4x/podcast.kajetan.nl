@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-de-3000.jpg"/>
-    <lastBuildDate>Thu, 03 Dec 2026 14:01:15 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 14:32:15 +0000</lastBuildDate>
+    <item>
+      <title>Thuin Reiseführer &amp; Geschichte | Weinbau auf alten Festungsmauern</title>
+      <link>https://wanderingcities.com/de/belgium/thuin/</link>
+      <description>Thuin, in Belgien, hat rund 200 Gärten in Terrassen an einen steilen Südhang gebaut, und ihre dicken Sandsteinmauern speichern tagsüber die Sonnenwärme und geben sie nachts wieder ab, sodass dort Wein wächst. 1811 wurde die Stiftskirche abgerissen, doch ihr Turm blieb stehen, weil die Stadtverwaltung ihn als städtisches Eigentum verteidigte. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
+
+Andere Sprachen und mehr über Thuin: https://wanderingcities.com/de/belgium/thuin/
+
+Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</description>
+      <itunes:summary>Thuin, in Belgien, hat rund 200 Gärten in Terrassen an einen steilen Südhang gebaut, und ihre dicken Sandsteinmauern speichern tagsüber die Sonnenwärme und geben sie nachts wieder ab, sodass dort Wein wächst. 1811 wurde die Stiftskirche abgerissen, doch ihr Turm blieb stehen, weil die Stadtverwaltung ihn als städtisches Eigentum verteidigte. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
+
+Andere Sprachen und mehr über Thuin: https://wanderingcities.com/de/belgium/thuin/
+
+Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/de/de-thuin-1056107614-v1.mp3" length="25238690" type="audio/mpeg"/>
+      <guid isPermaLink="false">dad3ee7f-2294-5d54-a2c9-98ab208f2653</guid>
+      <pubDate>Thu, 03 Dec 2026 14:30:56 +0000</pubDate>
+      <itunes:duration>00:26:10</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Bastogne Reiseführer &amp; Geschichte | Wenn Walnüsse vom Balkon fliegen</title>
       <link>https://wanderingcities.com/de/belgium/bastogne/</link>
