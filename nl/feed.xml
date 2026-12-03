@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-nl-3000.jpg"/>
-    <lastBuildDate>Thu, 03 Dec 2026 16:31:49 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 17:00:51 +0000</lastBuildDate>
+    <item>
+      <title>De Haan reisgids &amp; geschiedenis | Waar hoogbouw aan zee verboden werd</title>
+      <link>https://wanderingcities.com/nl/belgium/de-haan/</link>
+      <description>De Haan, in België, was zes maanden de veilige haven van Albert Einstein: hij speelde viool in villa Savoyaarde, terwijl rijkswachters in de struiken rond het huis de wacht hielden. In 1889 begon de concessie: wie hier duingrond in erfpacht kreeg, mocht maximaal een zesde ervan bebouwen en moest de rest groen houden. Luister de hele aflevering voor meer verhalen en tips over wat je moet zien.
+
+Andere talen en meer over De Haan: https://wanderingcities.com/nl/belgium/de-haan/
+
+Bronnen o.a. Wikipedia en Wikivoyage (CC BY-SA 4.0) en officiële websites over toerisme, erfgoed en musea. Het gesprek en de stemmen zijn door AI gegenereerd.</description>
+      <itunes:summary>De Haan, in België, was zes maanden de veilige haven van Albert Einstein: hij speelde viool in villa Savoyaarde, terwijl rijkswachters in de struiken rond het huis de wacht hielden. In 1889 begon de concessie: wie hier duingrond in erfpacht kreeg, mocht maximaal een zesde ervan bebouwen en moest de rest groen houden. Luister de hele aflevering voor meer verhalen en tips over wat je moet zien.
+
+Andere talen en meer over De Haan: https://wanderingcities.com/nl/belgium/de-haan/
+
+Bronnen o.a. Wikipedia en Wikivoyage (CC BY-SA 4.0) en officiële websites over toerisme, erfgoed en musea. Het gesprek en de stemmen zijn door AI gegenereerd.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/nl/nl-de-haan-1056930293-v1.mp3" length="23324288" type="audio/mpeg"/>
+      <guid isPermaLink="false">5e0b3395-f518-58f7-96cb-e482131dbbac</guid>
+      <pubDate>Thu, 03 Dec 2026 17:00:51 +0000</pubDate>
+      <itunes:duration>00:24:10</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Dinant reisgids &amp; geschiedenis | Waar de saxofoon werd geboren</title>
       <link>https://wanderingcities.com/nl/belgium/dinant/</link>
