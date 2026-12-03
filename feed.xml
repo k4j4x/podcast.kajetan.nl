@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-3000.jpg"/>
-    <lastBuildDate>Thu, 03 Dec 2026 16:01:38 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 16:31:49 +0000</lastBuildDate>
+    <item>
+      <title>De Haan Travel Guide &amp; History | Where High-Rises Were Banned</title>
+      <link>https://wanderingcities.com/belgium/de-haan/?lang=en</link>
+      <description>De Haan, in Belgium, is where Albert Einstein hid from the Nazis in 1933, in the Villa Savoyard, guarded discreetly by two local gendarmes so tourists wouldn't panic. In 1910 a master planner laid out winding streets to break the sea wind and let builders use only one sixth of each plot. Listen to the full episode for more stories and tips on what to see.
+
+Other languages and more about De Haan: https://wanderingcities.com/belgium/de-haan/?lang=en
+
+Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, heritage and museum websites. The conversation and voices are AI-generated.</description>
+      <itunes:summary>De Haan, in Belgium, is where Albert Einstein hid from the Nazis in 1933, in the Villa Savoyard, guarded discreetly by two local gendarmes so tourists wouldn't panic. In 1910 a master planner laid out winding streets to break the sea wind and let builders use only one sixth of each plot. Listen to the full episode for more stories and tips on what to see.
+
+Other languages and more about De Haan: https://wanderingcities.com/belgium/de-haan/?lang=en
+
+Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, heritage and museum websites. The conversation and voices are AI-generated.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/wandering-cities-de-haan-1056930293-v1.mp3" length="22649749" type="audio/mpeg"/>
+      <guid isPermaLink="false">a3971a8e-b280-537f-9a74-bcc266fe2488</guid>
+      <pubDate>Thu, 03 Dec 2026 16:31:49 +0000</pubDate>
+      <itunes:duration>00:23:26</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Thuin Travel Guide &amp; History | Vineyards on Medieval Ramparts</title>
       <link>https://wanderingcities.com/belgium/thuin/?lang=en</link>
