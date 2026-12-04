@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-de-3000.jpg"/>
-    <lastBuildDate>Fri, 04 Dec 2026 16:01:25 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 16:31:38 +0000</lastBuildDate>
+    <item>
+      <title>Durbuy Reiseführer &amp; Geschichte | Wie die kleinste Stadt entstand</title>
+      <link>https://wanderingcities.com/de/belgium/durbuy/</link>
+      <description>Durbuy, in Belgien: Wer im Zentrum parkt, steht mit den Reifen auf dem Grund eines alten Flussarms, der die Stadt einst zur Inselfestung machte und später zugeschüttet wurde. 1331 verlieh Johann der Blinde dem Dorf die Stadtrechte, verbunden mit der Pflicht, eine Armee aufzustellen und eine Stadtmauer gegen Lüttich zu errichten. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
+
+Andere Sprachen und mehr über Durbuy: https://wanderingcities.com/de/belgium/durbuy/
+
+Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</description>
+      <itunes:summary>Durbuy, in Belgien: Wer im Zentrum parkt, steht mit den Reifen auf dem Grund eines alten Flussarms, der die Stadt einst zur Inselfestung machte und später zugeschüttet wurde. 1331 verlieh Johann der Blinde dem Dorf die Stadtrechte, verbunden mit der Pflicht, eine Armee aufzustellen und eine Stadtmauer gegen Lüttich zu errichten. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
+
+Andere Sprachen und mehr über Durbuy: https://wanderingcities.com/de/belgium/durbuy/
+
+Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/de/de-durbuy-1056196256-v1.mp3" length="22902716" type="audio/mpeg"/>
+      <guid isPermaLink="false">e2c69fe3-a4fc-5313-a4c3-0731a78f00ab</guid>
+      <pubDate>Fri, 04 Dec 2026 16:30:53 +0000</pubDate>
+      <itunes:duration>00:23:44</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Verviers Reiseführer &amp; Geschichte | Aufstieg zur Welthauptstadt der Wolle</title>
       <link>https://wanderingcities.com/de/belgium/verviers/</link>
