@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-3000.jpg"/>
-    <lastBuildDate>Fri, 04 Dec 2026 17:02:29 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 17:31:56 +0000</lastBuildDate>
+    <item>
+      <title>Nieuwpoort Travel Guide &amp; History | How Seawater Drowned an Army</title>
+      <link>https://wanderingcities.com/belgium/nieuwpoort/?lang=en</link>
+      <description>Nieuwpoort, in Belgium, has a giant bronze sea turtle on its beach, with a bronze man riding on its shell looking out to sea. In October 1914, a local boatman helped Belgian army engineers open the sluice gates at high tide, flooding the low-lying land and stopping the German army. Listen to the full episode for more stories and tips on what to see.
+
+Other languages and more about Nieuwpoort: https://wanderingcities.com/belgium/nieuwpoort/?lang=en
+
+Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, heritage and museum websites. The conversation and voices are AI-generated.</description>
+      <itunes:summary>Nieuwpoort, in Belgium, has a giant bronze sea turtle on its beach, with a bronze man riding on its shell looking out to sea. In October 1914, a local boatman helped Belgian army engineers open the sluice gates at high tide, flooding the low-lying land and stopping the German army. Listen to the full episode for more stories and tips on what to see.
+
+Other languages and more about Nieuwpoort: https://wanderingcities.com/belgium/nieuwpoort/?lang=en
+
+Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, heritage and museum websites. The conversation and voices are AI-generated.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/wandering-cities-nieuwpoort-1056198212-v1.mp3" length="22949429" type="audio/mpeg"/>
+      <guid isPermaLink="false">6d7941c0-ed50-58aa-bacd-60728b5fcb13</guid>
+      <pubDate>Fri, 04 Dec 2026 17:31:55 +0000</pubDate>
+      <itunes:duration>00:23:45</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Durbuy Travel Guide &amp; History | How the Smallest City Was Born</title>
       <link>https://wanderingcities.com/belgium/durbuy/?lang=en</link>
