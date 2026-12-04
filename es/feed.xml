@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-es-3000.jpg"/>
-    <lastBuildDate>Fri, 04 Dec 2026 14:31:39 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 15:01:35 +0000</lastBuildDate>
+    <item>
+      <title>Verviers: guía de viaje e historia | El secreto del agua ácida de la Vesdre</title>
+      <link>https://wanderingcities.com/es/belgium/verviers/</link>
+      <description>Verviers, en Bélgica, levantó una enorme fuente con un león y conchas esculpidas para honrar al alcalde que trajo agua potable a una ciudad atravesada por el río Vesdre. Jean François Ortmans fue alcalde desde 1855 hasta 1885, y su red de agua potable salvó a la ciudad de las epidemias de cólera. Escucha el episodio completo para más historias y consejos sobre qué ver.
+
+Otros idiomas y más sobre Verviers: https://wanderingcities.com/es/belgium/verviers/
+
+Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de turismo, patrimonio y museos. La conversación y las voces están generadas por IA.</description>
+      <itunes:summary>Verviers, en Bélgica, levantó una enorme fuente con un león y conchas esculpidas para honrar al alcalde que trajo agua potable a una ciudad atravesada por el río Vesdre. Jean François Ortmans fue alcalde desde 1855 hasta 1885, y su red de agua potable salvó a la ciudad de las epidemias de cólera. Escucha el episodio completo para más historias y consejos sobre qué ver.
+
+Otros idiomas y más sobre Verviers: https://wanderingcities.com/es/belgium/verviers/
+
+Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de turismo, patrimonio y museos. La conversación y las voces están generadas por IA.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/es/es-verviers-1056464610-v1.mp3" length="23772660" type="audio/mpeg"/>
+      <guid isPermaLink="false">d140c9fc-0840-5098-b6cc-eefbfb24a567</guid>
+      <pubDate>Fri, 04 Dec 2026 15:00:52 +0000</pubDate>
+      <itunes:duration>00:24:38</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Dinant: guía de viaje e historia | De las masacres al eco del saxofón</title>
       <link>https://wanderingcities.com/es/belgium/dinant/</link>
