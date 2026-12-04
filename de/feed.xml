@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-de-3000.jpg"/>
-    <lastBuildDate>Fri, 04 Dec 2026 17:31:56 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 18:00:33 +0000</lastBuildDate>
+    <item>
+      <title>Nieuwpoort Reiseführer &amp; Geschichte | Wie Meerwasser ein Land rettete</title>
+      <link>https://wanderingcities.com/de/belgium/nieuwpoort/</link>
+      <description>Nieuwpoort, in Belgien, hat einen 11,4 Meter hohen Stadtriesen, den 24 Personen tragen, die komplett unter seinem Rock verschwinden. 1914 half der Schiffer Henrik Gerard, nachts die Schleusen bei Flut zu öffnen und bei Ebbe zu schließen, bis die Ebene für den deutschen Vormarsch ein unpassierbarer Sumpf war. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
+
+Andere Sprachen und mehr über Nieuwpoort: https://wanderingcities.com/de/belgium/nieuwpoort/
+
+Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</description>
+      <itunes:summary>Nieuwpoort, in Belgien, hat einen 11,4 Meter hohen Stadtriesen, den 24 Personen tragen, die komplett unter seinem Rock verschwinden. 1914 half der Schiffer Henrik Gerard, nachts die Schleusen bei Flut zu öffnen und bei Ebbe zu schließen, bis die Ebene für den deutschen Vormarsch ein unpassierbarer Sumpf war. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
+
+Andere Sprachen und mehr über Nieuwpoort: https://wanderingcities.com/de/belgium/nieuwpoort/
+
+Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/de/de-nieuwpoort-1056198212-v1.mp3" length="14378864" type="audio/mpeg"/>
+      <guid isPermaLink="false">eb2d6a14-0edc-51f2-9aa7-d4908258d8f3</guid>
+      <pubDate>Fri, 04 Dec 2026 18:00:33 +0000</pubDate>
+      <itunes:duration>00:14:51</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Durbuy Reiseführer &amp; Geschichte | Wie die kleinste Stadt entstand</title>
       <link>https://wanderingcities.com/de/belgium/durbuy/</link>
