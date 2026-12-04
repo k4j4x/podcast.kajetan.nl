@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-es-3000.jpg"/>
-    <lastBuildDate>Fri, 04 Dec 2026 16:31:39 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 17:02:30 +0000</lastBuildDate>
+    <item>
+      <title>Durbuy: guía de viaje e historia | El truco tras la ciudad más pequeña</title>
+      <link>https://wanderingcities.com/es/belgium/durbuy/</link>
+      <description>Durbuy, en Bélgica, era una isla artificial en el río Ourthe, y hoy quien aparca junto al centro histórico deja el coche sobre el antiguo lecho del río, rellenado en el siglo XVII. En 1331, Juan de Bohemia otorgó a Durbuy el estatus de ciudad para que sus habitantes defendieran su frontera norte. Escucha el episodio completo para más historias y consejos sobre qué ver.
+
+Otros idiomas y más sobre Durbuy: https://wanderingcities.com/es/belgium/durbuy/
+
+Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de turismo, patrimonio y museos. La conversación y las voces están generadas por IA.</description>
+      <itunes:summary>Durbuy, en Bélgica, era una isla artificial en el río Ourthe, y hoy quien aparca junto al centro histórico deja el coche sobre el antiguo lecho del río, rellenado en el siglo XVII. En 1331, Juan de Bohemia otorgó a Durbuy el estatus de ciudad para que sus habitantes defendieran su frontera norte. Escucha el episodio completo para más historias y consejos sobre qué ver.
+
+Otros idiomas y más sobre Durbuy: https://wanderingcities.com/es/belgium/durbuy/
+
+Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de turismo, patrimonio y museos. La conversación y las voces están generadas por IA.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/es/es-durbuy-1056196256-v1.mp3" length="29544249" type="audio/mpeg"/>
+      <guid isPermaLink="false">5e810ee4-1ee2-524b-8c52-c79ec3f635e1</guid>
+      <pubDate>Fri, 04 Dec 2026 17:01:58 +0000</pubDate>
+      <itunes:duration>00:30:39</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>De Haan: guía de viaje e historia | Donde el hormigón quedó prohibido</title>
       <link>https://wanderingcities.com/es/belgium/de-haan/</link>
