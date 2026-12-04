@@ -14,7 +14,7 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-de-3000.jpg"/>
-    <lastBuildDate>Fri, 04 Dec 2026 01:41:39 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 04:03:05 +0000</lastBuildDate>
     <item>
       <title>De Haan Reiseführer &amp; Geschichte | Wo Einstein Schutz vor den Nazis fand</title>
       <link>https://wanderingcities.com/de/belgium/de-haan/</link>
@@ -111,10 +111,10 @@ Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites 
 Andere Sprachen und mehr über Tervuren: https://wanderingcities.com/de/belgium/tervuren/
 
 Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</itunes:summary>
-      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/de/de-tervuren-1056221910-v1.mp3" length="16560193" type="audio/mpeg"/>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/de/de-tervuren-1056221910-v2.mp3" length="22813699" type="audio/mpeg"/>
       <guid isPermaLink="false">d9b4b9fb-808e-5770-acf3-ab5819e623d4</guid>
       <pubDate>Wed, 02 Dec 2026 13:00:38 +0000</pubDate>
-      <itunes:duration>00:17:07</itunes:duration>
+      <itunes:duration>00:23:38</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
@@ -279,10 +279,10 @@ Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites 
 Andere Sprachen und mehr über Arlon: https://wanderingcities.com/de/belgium/arlon/
 
 Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</itunes:summary>
-      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/de/de-arlon-1056746428-v1.mp3" length="17781462" type="audio/mpeg"/>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/de/de-arlon-1056746428-v3.mp3" length="23699346" type="audio/mpeg"/>
       <guid isPermaLink="false">84160c95-80b6-5925-9468-f60389c9f685</guid>
       <pubDate>Tue, 01 Dec 2026 15:20:20 +0000</pubDate>
-      <itunes:duration>00:18:24</itunes:duration>
+      <itunes:duration>00:24:34</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>

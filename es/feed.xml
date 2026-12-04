@@ -14,7 +14,7 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-es-3000.jpg"/>
-    <lastBuildDate>Fri, 04 Dec 2026 01:41:39 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 04:03:06 +0000</lastBuildDate>
     <item>
       <title>Dinant: guía de viaje e historia | De las masacres al eco del saxofón</title>
       <link>https://wanderingcities.com/es/belgium/dinant/</link>
@@ -58,6 +58,7 @@ Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de 
     <item>
       <title>Bastoña: guía de viaje e historia | Entre la guerra y las nueces</title>
       <link>https://wanderingcities.com/es/belgium/bastogne/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/bastogne/transcript-es.txt" type="text/plain" language="es"/>
       <description>Bastoña, en Bélgica, celebra cada diciembre el Nuts Weekend, en el que las autoridades salen al balcón del ayuntamiento y arrojan puñados de nueces sobre la multitud. El 22 de diciembre de 1944, con la ciudad rodeada, un general estadounidense respondió al ultimátum alemán de rendición con un seco «Nuts», que significa nueces. Escucha el episodio completo para más historias y consejos sobre qué ver.
 
 Otros idiomas y más sobre Bastogne: https://wanderingcities.com/es/belgium/bastogne/

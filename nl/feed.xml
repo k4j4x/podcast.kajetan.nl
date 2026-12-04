@@ -14,7 +14,7 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-nl-3000.jpg"/>
-    <lastBuildDate>Fri, 04 Dec 2026 01:41:39 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 04:03:06 +0000</lastBuildDate>
     <item>
       <title>De Haan reisgids &amp; geschiedenis | Waar hoogbouw aan zee verboden werd</title>
       <link>https://wanderingcities.com/nl/belgium/de-haan/</link>
@@ -89,10 +89,10 @@ Bronnen o.a. Wikipedia en Wikivoyage (CC BY-SA 4.0) en officiële websites over 
 Andere talen en meer over Bastogne: https://wanderingcities.com/nl/belgium/bastogne/
 
 Bronnen o.a. Wikipedia en Wikivoyage (CC BY-SA 4.0) en officiële websites over toerisme, erfgoed en musea. Het gesprek en de stemmen zijn door AI gegenereerd.</itunes:summary>
-      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/nl/nl-bastogne-1056747497-v1.mp3" length="18593829" type="audio/mpeg"/>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/nl/nl-bastogne-1056747497-v2.mp3" length="15957760" type="audio/mpeg"/>
       <guid isPermaLink="false">0f8d432c-1dd5-50c5-8e94-d4fa9064132f</guid>
       <pubDate>Wed, 02 Dec 2026 17:00:42 +0000</pubDate>
-      <itunes:duration>00:19:15</itunes:duration>
+      <itunes:duration>00:16:30</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
@@ -1538,10 +1538,10 @@ Bronnen o.a. Wikipedia en Wikivoyage (CC BY-SA 4.0) en officiële websites over 
 Andere talen en meer over Enkhuizen: https://wanderingcities.com/nl/netherlands/enkhuizen/
 
 Bronnen o.a. Wikipedia en Wikivoyage (CC BY-SA 4.0) en officiële websites over toerisme, erfgoed en musea. Het gesprek en de stemmen zijn door AI gegenereerd.</itunes:summary>
-      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/nl/nl-enkhuizen-1528919863-v1.mp3" length="12741142" type="audio/mpeg"/>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/nl/nl-enkhuizen-1528919863-v3.mp3" length="22959408" type="audio/mpeg"/>
       <guid isPermaLink="false">1c6c5d49-2058-551e-b619-693e21a214e0</guid>
       <pubDate>Sun, 01 Nov 2026 10:03:03 +0000</pubDate>
-      <itunes:duration>00:13:09</itunes:duration>
+      <itunes:duration>00:23:47</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>

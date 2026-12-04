@@ -14,7 +14,7 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-it-3000.jpg"/>
-    <lastBuildDate>Fri, 04 Dec 2026 01:41:40 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 04:03:06 +0000</lastBuildDate>
     <item>
       <title>Dinant: guida di viaggio e storia | Tra la roccia e il sassofono</title>
       <link>https://wanderingcities.com/it/belgium/dinant/</link>
@@ -58,6 +58,7 @@ Fonti, tra le altre: Wikipedia e Wikivoyage (CC BY-SA 4.0) e siti ufficiali di t
     <item>
       <title>Bastogne: guida di viaggio e storia | L'assedio oltre la leggenda</title>
       <link>https://wanderingcities.com/it/belgium/bastogne/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/bastogne/transcript-it.txt" type="text/plain" language="it"/>
       <description>Bastogne, in Belgio, ha una porta medievale, la porta di Treviri, che la gente del posto chiamava la vecchia prigione: era la cella dove i clienti delle taverne smaltivano la sbornia. Nel dicembre 1944 Bastogne rimase circondata dal 20 al 26 dicembre, quando l'avanguardia dell'armata del generale Patton aprì un varco da sud. Ascolta l'episodio completo per altre storie e consigli su cosa vedere.
 
 Altre lingue e altro su Bastogne: https://wanderingcities.com/it/belgium/bastogne/
