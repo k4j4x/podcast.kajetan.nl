@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-de-3000.jpg"/>
-    <lastBuildDate>Fri, 04 Dec 2026 11:15:18 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 14:02:27 +0000</lastBuildDate>
+    <item>
+      <title>Verviers Reiseführer &amp; Geschichte | Aufstieg zur Welthauptstadt der Wolle</title>
+      <link>https://wanderingcities.com/de/belgium/verviers/</link>
+      <description>Verviers, in Belgien, ist die Stadt, in der ein etwa sechsjähriger Junge auf einer Türschwelle Pfeife rauchte und Victor Hugo auslachte. Von 1855 bis 1885 war der Färberei-Industrielle Ortmanns Bürgermeister und trieb den Bau der Gileppe-Talsperre voran, die der Wollindustrie das Wasser sicherte. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
+
+Andere Sprachen und mehr über Verviers: https://wanderingcities.com/de/belgium/verviers/
+
+Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</description>
+      <itunes:summary>Verviers, in Belgien, ist die Stadt, in der ein etwa sechsjähriger Junge auf einer Türschwelle Pfeife rauchte und Victor Hugo auslachte. Von 1855 bis 1885 war der Färberei-Industrielle Ortmanns Bürgermeister und trieb den Bau der Gileppe-Talsperre voran, die der Wollindustrie das Wasser sicherte. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
+
+Andere Sprachen und mehr über Verviers: https://wanderingcities.com/de/belgium/verviers/
+
+Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/de/de-verviers-1056464610-v1.mp3" length="24761814" type="audio/mpeg"/>
+      <guid isPermaLink="false">7d56c945-0d2b-5429-b51d-37ce2580487a</guid>
+      <pubDate>Fri, 04 Dec 2026 14:01:34 +0000</pubDate>
+      <itunes:duration>00:25:40</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>De Haan Reiseführer &amp; Geschichte | Wo Einstein Schutz vor den Nazis fand</title>
       <link>https://wanderingcities.com/de/belgium/de-haan/</link>

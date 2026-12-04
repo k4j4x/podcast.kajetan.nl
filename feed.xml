@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-3000.jpg"/>
-    <lastBuildDate>Fri, 04 Dec 2026 11:15:17 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 14:02:26 +0000</lastBuildDate>
+    <item>
+      <title>Verviers Travel Guide &amp; History | Rise of the Global Wool Capital</title>
+      <link>https://wanderingcities.com/belgium/verviers/?lang=en</link>
+      <description>Verviers, in Belgium, is where a new railway line was laid straight through a local notable's garden, cutting it in half, and the king made him a viscount to smooth things over. In 1799 an English industrialist brought Britain's closely guarded textile machines into the town's wool factories. Listen to the full episode for more stories and tips on what to see.
+
+Other languages and more about Verviers: https://wanderingcities.com/belgium/verviers/?lang=en
+
+Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, heritage and museum websites. The conversation and voices are AI-generated.</description>
+      <itunes:summary>Verviers, in Belgium, is where a new railway line was laid straight through a local notable's garden, cutting it in half, and the king made him a viscount to smooth things over. In 1799 an English industrialist brought Britain's closely guarded textile machines into the town's wool factories. Listen to the full episode for more stories and tips on what to see.
+
+Other languages and more about Verviers: https://wanderingcities.com/belgium/verviers/?lang=en
+
+Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, heritage and museum websites. The conversation and voices are AI-generated.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/wandering-cities-verviers-1056464610-v1.mp3" length="21825537" type="audio/mpeg"/>
+      <guid isPermaLink="false">8d90f89d-d547-5f63-a4c1-95b1ee3c587c</guid>
+      <pubDate>Fri, 04 Dec 2026 14:02:26 +0000</pubDate>
+      <itunes:duration>00:22:34</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>De Haan Travel Guide &amp; History | Where High-Rises Were Banned</title>
       <link>https://wanderingcities.com/belgium/de-haan/?lang=en</link>
