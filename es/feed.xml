@@ -14,10 +14,11 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-es-3000.jpg"/>
-    <lastBuildDate>Fri, 04 Dec 2026 04:03:06 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 04:48:42 +0000</lastBuildDate>
     <item>
       <title>Dinant: guía de viaje e historia | De las masacres al eco del saxofón</title>
       <link>https://wanderingcities.com/es/belgium/dinant/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/dinant/transcript-es.txt" type="text/plain" language="es"/>
       <description>Dinant, en Bélgica, tiene un campanario negro en forma de bulbo pensado para un pilar del puente; pesaba demasiado y acabó sobre la colegiata. En 1845, Adolf Sax ganó un duelo de bandas en el Campo de Marte de París tocando dos instrumentos a la vez, y el ejército francés adoptó sus instrumentos. Escucha el episodio completo para más historias y consejos sobre qué ver.
 
 Otros idiomas y más sobre Dinant: https://wanderingcities.com/es/belgium/dinant/
@@ -38,6 +39,7 @@ Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de 
     <item>
       <title>Thuin: guía de viaje e historia | Viñedos sobre murallas medievales</title>
       <link>https://wanderingcities.com/es/belgium/thuin/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/thuin/transcript-es.txt" type="text/plain" language="es"/>
       <description>Thuin, en Bélgica, tiene unas 200 terrazas de arenisca que se levantaron para poner cañones y que hoy, con el calor que guarda la piedra, dan huertos y viñedos. En 1654, sus ciudadanos resistieron 15 días de asedio de tropas españolas y, con una salida el 14 de enero, obligaron al ejército a retirarse. Escucha el episodio completo para más historias y consejos sobre qué ver.
 
 Otros idiomas y más sobre Thuin: https://wanderingcities.com/es/belgium/thuin/

@@ -14,10 +14,11 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-it-3000.jpg"/>
-    <lastBuildDate>Fri, 04 Dec 2026 04:03:06 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 04:48:43 +0000</lastBuildDate>
     <item>
       <title>Dinant: guida di viaggio e storia | Tra la roccia e il sassofono</title>
       <link>https://wanderingcities.com/it/belgium/dinant/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/dinant/transcript-it.txt" type="text/plain" language="it"/>
       <description>Dinant, in Belgio, ha sulla collegiata una cupola a bulbo pensata per il nuovo municipio: era troppo pesante per quell'edificio, così fu issata tra le due torri incompiute della chiesa. Nell'agosto del 1914 i soldati tedeschi, convinti senza motivo di essere colpiti da cecchini civili, radunarono e giustiziarono 674 civili e diedero alle fiamme la città. Ascolta l'episodio completo per altre storie e consigli su cosa vedere.
 
 Altre lingue e altro su Dinant: https://wanderingcities.com/it/belgium/dinant/
@@ -38,6 +39,7 @@ Fonti, tra le altre: Wikipedia e Wikivoyage (CC BY-SA 4.0) e siti ufficiali di t
     <item>
       <title>Thuin: guida di viaggio e storia | Oro celtico e vigneti sulle mura</title>
       <link>https://wanderingcities.com/it/belgium/thuin/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/thuin/transcript-it.txt" type="text/plain" language="it"/>
       <description>Thuin, in Belgio, ha un vigneto in attività sui vecchi bastioni militari: le mura di arenaria esposte a sud assorbono calore di giorno e lo rilasciano di notte. Nel 1654, assediati dalle truppe francesi del principe di Condé, gli abitanti fecero una sortita a sorpresa il 14 gennaio e l'esercito scappò dopo 15 giorni. Ascolta l'episodio completo per altre storie e consigli su cosa vedere.
 
 Altre lingue e altro su Thuin: https://wanderingcities.com/it/belgium/thuin/

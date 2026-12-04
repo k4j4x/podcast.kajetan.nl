@@ -14,10 +14,11 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-3000.jpg"/>
-    <lastBuildDate>Fri, 04 Dec 2026 04:03:05 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 04:48:41 +0000</lastBuildDate>
     <item>
       <title>De Haan Travel Guide &amp; History | Where High-Rises Were Banned</title>
       <link>https://wanderingcities.com/belgium/de-haan/?lang=en</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/de-haan/transcript-en.txt" type="text/plain" language="en"/>
       <description>De Haan, in Belgium, is where Albert Einstein hid from the Nazis in 1933, in the Villa Savoyard, guarded discreetly by two local gendarmes so tourists wouldn't panic. In 1910 a master planner laid out winding streets to break the sea wind and let builders use only one sixth of each plot. Listen to the full episode for more stories and tips on what to see.
 
 Other languages and more about De Haan: https://wanderingcities.com/belgium/de-haan/?lang=en
@@ -38,6 +39,7 @@ Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, he
     <item>
       <title>Thuin Travel Guide &amp; History | Vineyards on Medieval Ramparts</title>
       <link>https://wanderingcities.com/belgium/thuin/?lang=en</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/thuin/transcript-en.txt" type="text/plain" language="en"/>
       <description>Thuin, in Belgium, grows grapes on its old military terraces, where about 200 sandstone-walled gardens soak up the sun by day and give the heat back to the soil at night. In 1654 the outnumbered town broke a Spanish siege in 15 days and credited Saint Rock. Listen to the full episode for more stories and tips on what to see.
 
 Other languages and more about Thuin: https://wanderingcities.com/belgium/thuin/?lang=en

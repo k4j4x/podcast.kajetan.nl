@@ -14,10 +14,11 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-de-3000.jpg"/>
-    <lastBuildDate>Fri, 04 Dec 2026 04:03:05 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 04:48:42 +0000</lastBuildDate>
     <item>
       <title>De Haan Reiseführer &amp; Geschichte | Wo Einstein Schutz vor den Nazis fand</title>
       <link>https://wanderingcities.com/de/belgium/de-haan/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/de-haan/transcript-de.txt" type="text/plain" language="de"/>
       <description>De Haan, in Belgien, hat eine Tramstation von 1902, in der das Ofenrohr des Bahnhofsvorstehers mitten durch den Wassertank auf dem Dachboden lief, damit das Wasser für die Dampfstraßenbahnen im Winter nicht gefror. 1933 fand Albert Einstein hier sechs Monate Zuflucht in der Villa Savoyard, bewacht von zwei Dorfpolizisten. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
 
 Andere Sprachen und mehr über De Haan: https://wanderingcities.com/de/belgium/de-haan/
@@ -38,6 +39,7 @@ Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites 
     <item>
       <title>Thuin Reiseführer &amp; Geschichte | Weinbau auf alten Festungsmauern</title>
       <link>https://wanderingcities.com/de/belgium/thuin/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/thuin/transcript-de.txt" type="text/plain" language="de"/>
       <description>Thuin, in Belgien, hat rund 200 Gärten in Terrassen an einen steilen Südhang gebaut, und ihre dicken Sandsteinmauern speichern tagsüber die Sonnenwärme und geben sie nachts wieder ab, sodass dort Wein wächst. 1811 wurde die Stiftskirche abgerissen, doch ihr Turm blieb stehen, weil die Stadtverwaltung ihn als städtisches Eigentum verteidigte. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
 
 Andere Sprachen und mehr über Thuin: https://wanderingcities.com/de/belgium/thuin/
