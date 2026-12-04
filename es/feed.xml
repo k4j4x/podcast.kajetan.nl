@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-es-3000.jpg"/>
-    <lastBuildDate>Fri, 04 Dec 2026 15:01:35 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 15:31:20 +0000</lastBuildDate>
+    <item>
+      <title>De Haan: guía de viaje e historia | Donde el hormigón quedó prohibido</title>
+      <link>https://wanderingcities.com/es/belgium/de-haan/</link>
+      <description>De Haan, en Bélgica, conserva una estación de tranvía de 1902 cuyo conducto de humo de la estufa pasaba por el depósito de agua del ático para que no se congelara. En 1933, Albert Einstein se refugió allí en la Villa Sabollarde, vigilado día y noche por la gendarmería. Escucha el episodio completo para más historias y consejos sobre qué ver.
+
+Otros idiomas y más sobre De Haan: https://wanderingcities.com/es/belgium/de-haan/
+
+Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de turismo, patrimonio y museos. La conversación y las voces están generadas por IA.</description>
+      <itunes:summary>De Haan, en Bélgica, conserva una estación de tranvía de 1902 cuyo conducto de humo de la estufa pasaba por el depósito de agua del ático para que no se congelara. En 1933, Albert Einstein se refugió allí en la Villa Sabollarde, vigilado día y noche por la gendarmería. Escucha el episodio completo para más historias y consejos sobre qué ver.
+
+Otros idiomas y más sobre De Haan: https://wanderingcities.com/es/belgium/de-haan/
+
+Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de turismo, patrimonio y museos. La conversación y las voces están generadas por IA.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/es/es-de-haan-1056930293-v1.mp3" length="22787937" type="audio/mpeg"/>
+      <guid isPermaLink="false">72592714-4674-5ade-9f1b-4ea84a4e6928</guid>
+      <pubDate>Fri, 04 Dec 2026 15:30:50 +0000</pubDate>
+      <itunes:duration>00:23:36</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Verviers: guía de viaje e historia | El secreto del agua ácida de la Vesdre</title>
       <link>https://wanderingcities.com/es/belgium/verviers/</link>
