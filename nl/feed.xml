@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-nl-3000.jpg"/>
-    <lastBuildDate>Sat, 05 Dec 2026 16:39:07 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 17:01:42 +0000</lastBuildDate>
+    <item>
+      <title>Knokke-Heist reisgids &amp; geschiedenis | Waar Magritte en oermodder samenkomen</title>
+      <link>https://wanderingcities.com/nl/belgium/knokke-heist/</link>
+      <description>Knokke-Heist, in België, had een Duitse bunker met een houten nepkanon in de glazen gevel, en daarbinnen een luxe casino met een schilderij van René Magritte aan de muur. In 1868 moest de politie van Heist de ezelverhuur regelen: de eerste toeristen reden op gehuurde ezels naar Knokke, want er waren geen wegen. Luister de hele aflevering voor meer verhalen en tips over wat je moet zien.
+
+Andere talen en meer over Knokke-Heist: https://wanderingcities.com/nl/belgium/knokke-heist/
+
+Bronnen o.a. Wikipedia en Wikivoyage (CC BY-SA 4.0) en officiële websites over toerisme, erfgoed en musea. Het gesprek en de stemmen zijn door AI gegenereerd.</description>
+      <itunes:summary>Knokke-Heist, in België, had een Duitse bunker met een houten nepkanon in de glazen gevel, en daarbinnen een luxe casino met een schilderij van René Magritte aan de muur. In 1868 moest de politie van Heist de ezelverhuur regelen: de eerste toeristen reden op gehuurde ezels naar Knokke, want er waren geen wegen. Luister de hele aflevering voor meer verhalen en tips over wat je moet zien.
+
+Andere talen en meer over Knokke-Heist: https://wanderingcities.com/nl/belgium/knokke-heist/
+
+Bronnen o.a. Wikipedia en Wikivoyage (CC BY-SA 4.0) en officiële websites over toerisme, erfgoed en musea. Het gesprek en de stemmen zijn door AI gegenereerd.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/nl/nl-knokke-heist-1056022450-v1.mp3" length="24556856" type="audio/mpeg"/>
+      <guid isPermaLink="false">a84b4e01-ef80-5911-aa5e-8ead64df0cac</guid>
+      <pubDate>Sat, 05 Dec 2026 17:01:41 +0000</pubDate>
+      <itunes:duration>00:25:27</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Grimbergen reisgids &amp; geschiedenis | Drie keer verwoest, steeds herrezen</title>
       <link>https://wanderingcities.com/nl/belgium/grimbergen/</link>
