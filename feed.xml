@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-3000.jpg"/>
-    <lastBuildDate>Sat, 05 Dec 2026 16:01:26 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 16:31:34 +0000</lastBuildDate>
+    <item>
+      <title>Knokke-Heist Travel Guide &amp; History | A Wooden Cannon at the Casino</title>
+      <link>https://wanderingcities.com/belgium/knokke-heist/?lang=en</link>
+      <description>Knokke-Heist, in Belgium, once had its brand-new casino disguised as a bunker by Nazi Germany, with a fake giant wooden cannon sticking out of its big glass front window. In 1883, the village was so underdeveloped that it had to rent its very first beach bathing cart from neighbouring Heist. Listen to the full episode for more stories and tips on what to see.
+
+Other languages and more about Knokke-Heist: https://wanderingcities.com/belgium/knokke-heist/?lang=en
+
+Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, heritage and museum websites. The conversation and voices are AI-generated.</description>
+      <itunes:summary>Knokke-Heist, in Belgium, once had its brand-new casino disguised as a bunker by Nazi Germany, with a fake giant wooden cannon sticking out of its big glass front window. In 1883, the village was so underdeveloped that it had to rent its very first beach bathing cart from neighbouring Heist. Listen to the full episode for more stories and tips on what to see.
+
+Other languages and more about Knokke-Heist: https://wanderingcities.com/belgium/knokke-heist/?lang=en
+
+Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, heritage and museum websites. The conversation and voices are AI-generated.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/wandering-cities-knokke-heist-1056022450-v1.mp3" length="21990215" type="audio/mpeg"/>
+      <guid isPermaLink="false">6a33468c-6066-59ae-aaef-a8627e7176e8</guid>
+      <pubDate>Sat, 05 Dec 2026 16:31:34 +0000</pubDate>
+      <itunes:duration>00:22:45</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Grimbergen Travel Guide &amp; History | Burned Three Times, Still Standing</title>
       <link>https://wanderingcities.com/belgium/grimbergen/?lang=en</link>
