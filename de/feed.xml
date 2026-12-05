@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-de-3000.jpg"/>
-    <lastBuildDate>Sat, 05 Dec 2026 11:15:10 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 13:31:41 +0000</lastBuildDate>
+    <item>
+      <title>Deinze Reiseführer &amp; Geschichte | Von Kinderwagen, Malern und Radprofis</title>
+      <link>https://wanderingcities.com/de/belgium/deinze/</link>
+      <description>Deinze, in Belgien, hat ein weißes Museum am Flussufer, in dem man nach flämischen Gemälden plötzlich in einer riesigen Ausstellung historischer Kinderwagen steht. Weil sich die Stadt mit Brügge gegen Gent verbündet hatte, zerstörte Gent Deinze dreimal fast vollständig: 1327, 1380 und noch einmal 1452. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
+
+Andere Sprachen und mehr über Deinze: https://wanderingcities.com/de/belgium/deinze/
+
+Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</description>
+      <itunes:summary>Deinze, in Belgien, hat ein weißes Museum am Flussufer, in dem man nach flämischen Gemälden plötzlich in einer riesigen Ausstellung historischer Kinderwagen steht. Weil sich die Stadt mit Brügge gegen Gent verbündet hatte, zerstörte Gent Deinze dreimal fast vollständig: 1327, 1380 und noch einmal 1452. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
+
+Andere Sprachen und mehr über Deinze: https://wanderingcities.com/de/belgium/deinze/
+
+Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/de/de-deinze-1056715271-v1.mp3" length="24619704" type="audio/mpeg"/>
+      <guid isPermaLink="false">8b8ef21b-76b9-5879-a158-22f3f76b5bd7</guid>
+      <pubDate>Sat, 05 Dec 2026 13:30:56 +0000</pubDate>
+      <itunes:duration>00:25:31</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Nieuwpoort Reiseführer &amp; Geschichte | Wie Meerwasser ein Land rettete</title>
       <link>https://wanderingcities.com/de/belgium/nieuwpoort/</link>
