@@ -14,7 +14,7 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-nl-3000.jpg"/>
-    <lastBuildDate>Sat, 05 Dec 2026 03:34:17 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 03:56:10 +0000</lastBuildDate>
     <item>
       <title>Durbuy reisgids &amp; geschiedenis | Hoe de kleinste stad ontstond</title>
       <link>https://wanderingcities.com/nl/belgium/durbuy/</link>
@@ -38,6 +38,7 @@ Bronnen o.a. Wikipedia en Wikivoyage (CC BY-SA 4.0) en officiële websites over 
     <item>
       <title>Verviers reisgids &amp; geschiedenis | De vergeten hoofdstad van de wol</title>
       <link>https://wanderingcities.com/nl/belgium/verviers/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/verviers/transcript-nl.txt" type="text/plain" language="nl"/>
       <description>Verviers, in België, zet de roestbruine textielmachines uit zijn verlaten wolfabrieken gewoon op straat en pleinen, waaronder een oorverdovende wolwasmachine die de makers de Leviathan noemden. Sinds 1982 is metrostation Liège aan lijn 13 in Parijs versierd met tegeltableaus van monumenten uit de provincie Luik, waaronder de klokkentoren van het stadhuis van Verviers. Luister de hele aflevering voor meer verhalen en tips over wat je moet zien.
 
 Andere talen en meer over Verviers: https://wanderingcities.com/nl/belgium/verviers/

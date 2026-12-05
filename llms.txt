@@ -4,7 +4,7 @@
 
 Episodes, texts and transcripts are made with AI from cited sources (Wikipedia, Wikivoyage and official tourism, heritage and museum websites) and checked against those sources. The conversation and voices are AI-generated.
 
-Currently 127 cities, 753 episodes, 104 city maps. Each city has:
+Currently 127 cities, 753 episodes, 105 city maps. Each city has:
 - a start screen (the guide): /<country>/<city>/
 - a map of its highlights with photos and directions (most cities): /<country>/<city>/map/
 - phrases, customs and food for visitors, per country: /<country>/phrases/, /<country>/customs/, /<country>/food/
@@ -14,7 +14,7 @@ Currently 127 cities, 753 episodes, 104 city maps. Each city has:
 ## Key pages
 
 - [All cities](https://wanderingcities.com/): home page with search
-- [Example city: Alkmaar](https://wanderingcities.com/netherlands/alkmaar/): [podcast](https://wanderingcities.com/netherlands/alkmaar/podcast/), [map](https://wanderingcities.com/netherlands/alkmaar/map/)
+- [Example city: Aalst](https://wanderingcities.com/belgium/aalst/): [podcast](https://wanderingcities.com/belgium/aalst/podcast/), [map](https://wanderingcities.com/belgium/aalst/map/)
 - [Sitemap](https://wanderingcities.com/sitemap.xml)
 
 ## Country pages

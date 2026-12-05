@@ -14,7 +14,7 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-fr-3000.jpg"/>
-    <lastBuildDate>Sat, 05 Dec 2026 03:34:17 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 03:56:10 +0000</lastBuildDate>
     <item>
       <title>Durbuy : guide de voyage et histoire | Comment est née la plus petite ville</title>
       <link>https://wanderingcities.com/fr/belgium/durbuy/</link>
@@ -58,6 +58,7 @@ Sources, entre autres : Wikipédia et Wikivoyage (CC BY-SA 4.0) ainsi que les si
     <item>
       <title>Verviers : guide de voyage et histoire | L'empire oublié de la laine</title>
       <link>https://wanderingcities.com/fr/belgium/verviers/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/verviers/transcript-fr.txt" type="text/plain" language="fr"/>
       <description>Verviers, en Belgique : Victor Hugo y croise un gamin de six ans qui fume la pipe sur un pas de porte et éclate de rire en le voyant. En 1860, la famille de Violet ajoute à son hôtel, place Somville, une immense tribune en pierre pour regarder les défilés sans se mêler à la foule. Écoutez l'épisode complet pour plus d'histoires et de conseils sur ce qu'il faut voir.
 
 Autres langues et plus sur Verviers : https://wanderingcities.com/fr/belgium/verviers/
