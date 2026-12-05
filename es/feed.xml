@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-es-3000.jpg"/>
-    <lastBuildDate>Sat, 05 Dec 2026 14:01:22 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 14:31:28 +0000</lastBuildDate>
+    <item>
+      <title>Deinze: guía de viaje e historia | La ciudad flamenca que siempre renace</title>
+      <link>https://wanderingcities.com/es/belgium/deinze/</link>
+      <description>Deinze, en Bélgica, tiene un transbordador de cable sin operario sobre el viejo brazo del Leye: cada uno tira de la cuerda a pulso, y los locales paran a medio río para un picnic flotante. En 1861 excavaron un canal recto para ahorrar 5 km de meandros, y su esclusa aún se opera a mano. Escucha el episodio completo para más historias y consejos sobre qué ver.
+
+Otros idiomas y más sobre Deinze: https://wanderingcities.com/es/belgium/deinze/
+
+Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de turismo, patrimonio y museos. La conversación y las voces están generadas por IA.</description>
+      <itunes:summary>Deinze, en Bélgica, tiene un transbordador de cable sin operario sobre el viejo brazo del Leye: cada uno tira de la cuerda a pulso, y los locales paran a medio río para un picnic flotante. En 1861 excavaron un canal recto para ahorrar 5 km de meandros, y su esclusa aún se opera a mano. Escucha el episodio completo para más historias y consejos sobre qué ver.
+
+Otros idiomas y más sobre Deinze: https://wanderingcities.com/es/belgium/deinze/
+
+Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de turismo, patrimonio y museos. La conversación y las voces están generadas por IA.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/es/es-deinze-1056715271-v1.mp3" length="23244772" type="audio/mpeg"/>
+      <guid isPermaLink="false">5bb347e5-f9b4-53d2-9ce1-74bed7bd871b</guid>
+      <pubDate>Sat, 05 Dec 2026 14:30:50 +0000</pubDate>
+      <itunes:duration>00:24:05</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Durbuy: guía de viaje e historia | El truco tras la ciudad más pequeña</title>
       <link>https://wanderingcities.com/es/belgium/durbuy/</link>
