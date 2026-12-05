@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-de-3000.jpg"/>
-    <lastBuildDate>Sat, 05 Dec 2026 14:31:27 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 15:01:34 +0000</lastBuildDate>
+    <item>
+      <title>Grimbergen Reiseführer &amp; Geschichte | Dreimal zerstört, dreimal auferstanden</title>
+      <link>https://wanderingcities.com/de/belgium/grimbergen/</link>
+      <description>Grimbergen, in Belgien, trägt einen brennenden Phönix im Wappen, der nicht zu Asche zerfällt – derselbe Vogel steht heute als Logo auf dem Grimbergen-Abteibier im Supermarktregal. Seit 2021 wird in der Abtei wieder selbst Bier gebraut, in einer neuen Mikrobrauerei – zum ersten Mal seit über 200 Jahren. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
+
+Andere Sprachen und mehr über Grimbergen: https://wanderingcities.com/de/belgium/grimbergen/
+
+Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</description>
+      <itunes:summary>Grimbergen, in Belgien, trägt einen brennenden Phönix im Wappen, der nicht zu Asche zerfällt – derselbe Vogel steht heute als Logo auf dem Grimbergen-Abteibier im Supermarktregal. Seit 2021 wird in der Abtei wieder selbst Bier gebraut, in einer neuen Mikrobrauerei – zum ersten Mal seit über 200 Jahren. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
+
+Andere Sprachen und mehr über Grimbergen: https://wanderingcities.com/de/belgium/grimbergen/
+
+Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/de/de-grimbergen-1056864579-v1.mp3" length="23003884" type="audio/mpeg"/>
+      <guid isPermaLink="false">72433e5a-5cc2-53eb-8e8c-019e6cde11ef</guid>
+      <pubDate>Sat, 05 Dec 2026 15:00:51 +0000</pubDate>
+      <itunes:duration>00:23:50</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Deinze Reiseführer &amp; Geschichte | Von Kinderwagen, Malern und Radprofis</title>
       <link>https://wanderingcities.com/de/belgium/deinze/</link>
