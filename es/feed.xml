@@ -14,7 +14,7 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-es-3000.jpg"/>
-    <lastBuildDate>Sat, 05 Dec 2026 03:56:10 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 04:02:32 +0000</lastBuildDate>
     <item>
       <title>Durbuy: guía de viaje e historia | El truco tras la ciudad más pequeña</title>
       <link>https://wanderingcities.com/es/belgium/durbuy/</link>
@@ -58,6 +58,7 @@ Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de 
     <item>
       <title>Verviers: guía de viaje e historia | El secreto del agua ácida de la Vesdre</title>
       <link>https://wanderingcities.com/es/belgium/verviers/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/verviers/transcript-es.txt" type="text/plain" language="es"/>
       <description>Verviers, en Bélgica, levantó una enorme fuente con un león y conchas esculpidas para honrar al alcalde que trajo agua potable a una ciudad atravesada por el río Vesdre. Jean François Ortmans fue alcalde desde 1855 hasta 1885, y su red de agua potable salvó a la ciudad de las epidemias de cólera. Escucha el episodio completo para más historias y consejos sobre qué ver.
 
 Otros idiomas y más sobre Verviers: https://wanderingcities.com/es/belgium/verviers/

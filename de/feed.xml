@@ -14,7 +14,7 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-de-3000.jpg"/>
-    <lastBuildDate>Sat, 05 Dec 2026 03:56:09 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 04:02:30 +0000</lastBuildDate>
     <item>
       <title>Nieuwpoort Reiseführer &amp; Geschichte | Wie Meerwasser ein Land rettete</title>
       <link>https://wanderingcities.com/de/belgium/nieuwpoort/</link>
@@ -90,10 +90,10 @@ Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites 
 Andere Sprachen und mehr über De Haan: https://wanderingcities.com/de/belgium/de-haan/
 
 Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</itunes:summary>
-      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/de/de-de-haan-1056930293-v1.mp3" length="19397724" type="audio/mpeg"/>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/de/de-de-haan-1056930293-v2.mp3" length="16074113" type="audio/mpeg"/>
       <guid isPermaLink="false">c54721b6-de1a-58ac-a87d-e491c46f4225</guid>
       <pubDate>Thu, 03 Dec 2026 17:30:42 +0000</pubDate>
-      <itunes:duration>00:20:05</itunes:duration>
+      <itunes:duration>00:16:37</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
