@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-fr-3000.jpg"/>
-    <lastBuildDate>Sat, 05 Dec 2026 17:54:36 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 18:01:16 +0000</lastBuildDate>
+    <item>
+      <title>Nieuport : guide de voyage et histoire | Quand l'eau de mer a noyé la guerre</title>
+      <link>https://wanderingcities.com/fr/belgium/nieuwpoort/</link>
+      <description>Nieuport, en Belgique, c'est là qu'en octobre 1914, un batelier et un surveillant des eaux ont ouvert les écluses de nuit pour noyer la plaine sous l'eau de mer et stopper l'armée allemande. Le 16 mai 1650, Jeanne de Dayer, femme d'un boulanger, y fut brûlée vive pour sorcellerie sur la Grand Place. Écoutez l'épisode complet pour plus d'histoires et de conseils sur ce qu'il faut voir.
+
+Autres langues et plus sur Nieuwpoort : https://wanderingcities.com/fr/belgium/nieuwpoort/
+
+Sources, entre autres : Wikipédia et Wikivoyage (CC BY-SA 4.0) ainsi que les sites officiels du tourisme, du patrimoine et des musées. La conversation et les voix sont générées par IA.</description>
+      <itunes:summary>Nieuport, en Belgique, c'est là qu'en octobre 1914, un batelier et un surveillant des eaux ont ouvert les écluses de nuit pour noyer la plaine sous l'eau de mer et stopper l'armée allemande. Le 16 mai 1650, Jeanne de Dayer, femme d'un boulanger, y fut brûlée vive pour sorcellerie sur la Grand Place. Écoutez l'épisode complet pour plus d'histoires et de conseils sur ce qu'il faut voir.
+
+Autres langues et plus sur Nieuwpoort : https://wanderingcities.com/fr/belgium/nieuwpoort/
+
+Sources, entre autres : Wikipédia et Wikivoyage (CC BY-SA 4.0) ainsi que les sites officiels du tourisme, du patrimoine et des musées. La conversation et les voix sont générées par IA.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/fr/fr-nieuwpoort-1056198212-v1.mp3" length="14419037" type="audio/mpeg"/>
+      <guid isPermaLink="false">19b41c4a-bfa1-5cf6-8ea3-79464bac216e</guid>
+      <pubDate>Sat, 05 Dec 2026 18:00:33 +0000</pubDate>
+      <itunes:duration>00:14:53</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Knocke-Heyst : guide de voyage et histoire | Quand le luxe côtoie les marais du Zwin</title>
       <link>https://wanderingcities.com/fr/belgium/knokke-heist/</link>
