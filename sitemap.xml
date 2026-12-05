@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://wanderingcities.com/</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://wanderingcities.com/de/</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://wanderingcities.com/nl/</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://wanderingcities.com/fr/</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://wanderingcities.com/es/</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://wanderingcities.com/it/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://wanderingcities.com/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://wanderingcities.com/de/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://wanderingcities.com/nl/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://wanderingcities.com/fr/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://wanderingcities.com/es/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://wanderingcities.com/it/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://wanderingcities.com/about/</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://wanderingcities.com/de/about/</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://wanderingcities.com/nl/about/</loc><lastmod>2026-11-29</lastmod></url>
@@ -954,18 +954,24 @@
   <url><loc>https://wanderingcities.com/fr/netherlands/brielle/story/</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://wanderingcities.com/es/netherlands/brielle/story/</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://wanderingcities.com/it/netherlands/brielle/story/</loc><lastmod>2026-11-29</lastmod></url>
-  <url><loc>https://wanderingcities.com/belgium/bruges/</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://wanderingcities.com/de/belgium/bruges/</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://wanderingcities.com/nl/belgium/bruges/</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://wanderingcities.com/fr/belgium/bruges/</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://wanderingcities.com/es/belgium/bruges/</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://wanderingcities.com/it/belgium/bruges/</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://wanderingcities.com/belgium/bruges/podcast/</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://wanderingcities.com/de/belgium/bruges/podcast/</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://wanderingcities.com/nl/belgium/bruges/podcast/</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://wanderingcities.com/fr/belgium/bruges/podcast/</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://wanderingcities.com/es/belgium/bruges/podcast/</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://wanderingcities.com/it/belgium/bruges/podcast/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://wanderingcities.com/belgium/bruges/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://wanderingcities.com/de/belgium/bruges/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://wanderingcities.com/nl/belgium/bruges/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://wanderingcities.com/fr/belgium/bruges/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://wanderingcities.com/es/belgium/bruges/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://wanderingcities.com/it/belgium/bruges/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://wanderingcities.com/belgium/bruges/podcast/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://wanderingcities.com/de/belgium/bruges/podcast/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://wanderingcities.com/nl/belgium/bruges/podcast/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://wanderingcities.com/fr/belgium/bruges/podcast/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://wanderingcities.com/es/belgium/bruges/podcast/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://wanderingcities.com/it/belgium/bruges/podcast/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://wanderingcities.com/belgium/bruges/map/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://wanderingcities.com/de/belgium/bruges/map/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://wanderingcities.com/nl/belgium/bruges/map/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://wanderingcities.com/fr/belgium/bruges/map/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://wanderingcities.com/es/belgium/bruges/map/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://wanderingcities.com/it/belgium/bruges/map/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://wanderingcities.com/belgium/brussels/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://wanderingcities.com/de/belgium/brussels/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://wanderingcities.com/nl/belgium/brussels/</loc><lastmod>2026-12-02</lastmod></url>
