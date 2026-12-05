@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-it-3000.jpg"/>
-    <lastBuildDate>Sat, 05 Dec 2026 15:40:35 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 16:01:27 +0000</lastBuildDate>
+    <item>
+      <title>Grimbergen: guida di viaggio e storia | Bruciata tre volte, sempre risorta</title>
+      <link>https://wanderingcities.com/it/belgium/grimbergen/</link>
+      <description>Grimbergen, in Belgio, ha nella torre della basilica un carillon di 49 campane che non di rado suona brani pop, persino quelli di Avicii. Nel 1967 padre Pierarz, monaco norbertino dell'abbazia, fondò all'ombra delle sue mura l'osservatorio Mira, il primo osservatorio astronomico pubblico del paese. Ascolta l'episodio completo per altre storie e consigli su cosa vedere.
+
+Altre lingue e altro su Grimbergen: https://wanderingcities.com/it/belgium/grimbergen/
+
+Fonti, tra le altre: Wikipedia e Wikivoyage (CC BY-SA 4.0) e siti ufficiali di turismo, patrimonio e musei. La conversazione e le voci sono generate dall'IA.</description>
+      <itunes:summary>Grimbergen, in Belgio, ha nella torre della basilica un carillon di 49 campane che non di rado suona brani pop, persino quelli di Avicii. Nel 1967 padre Pierarz, monaco norbertino dell'abbazia, fondò all'ombra delle sue mura l'osservatorio Mira, il primo osservatorio astronomico pubblico del paese. Ascolta l'episodio completo per altre storie e consigli su cosa vedere.
+
+Altre lingue e altro su Grimbergen: https://wanderingcities.com/it/belgium/grimbergen/
+
+Fonti, tra le altre: Wikipedia e Wikivoyage (CC BY-SA 4.0) e siti ufficiali di turismo, patrimonio e musei. La conversazione e le voci sono generate dall'IA.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/it/it-grimbergen-1056864579-v1.mp3" length="22868004" type="audio/mpeg"/>
+      <guid isPermaLink="false">6f6cfb70-ed96-5952-a4f7-4ca62a9350ca</guid>
+      <pubDate>Sat, 05 Dec 2026 16:01:26 +0000</pubDate>
+      <itunes:duration>00:23:42</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Deinze: guida di viaggio e storia | Passeggini e arte lungo il fiume Leie</title>
       <link>https://wanderingcities.com/it/belgium/deinze/</link>
