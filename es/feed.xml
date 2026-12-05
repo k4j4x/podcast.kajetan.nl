@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-es-3000.jpg"/>
-    <lastBuildDate>Sat, 05 Dec 2026 17:01:42 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 17:31:48 +0000</lastBuildDate>
+    <item>
+      <title>Knokke-Heist: guía de viaje e historia | El Saint-Tropez del mar del Norte</title>
+      <link>https://wanderingcities.com/es/belgium/knokke-heist/</link>
+      <description>Knokke-Heist, en Bélgica, tiene un casino que los alemanes pintaron de camuflaje militar en la Segunda Guerra Mundial, con redes y un cañón falso de madera en el tejado. En 1953, Gustave Nellens encargó a René Magritte ocho lienzos que se convirtieron en un mural circular de 72 metros, El Reino Encantado. Escucha el episodio completo para más historias y consejos sobre qué ver.
+
+Otros idiomas y más sobre Knokke-Heist: https://wanderingcities.com/es/belgium/knokke-heist/
+
+Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de turismo, patrimonio y museos. La conversación y las voces están generadas por IA.</description>
+      <itunes:summary>Knokke-Heist, en Bélgica, tiene un casino que los alemanes pintaron de camuflaje militar en la Segunda Guerra Mundial, con redes y un cañón falso de madera en el tejado. En 1953, Gustave Nellens encargó a René Magritte ocho lienzos que se convirtieron en un mural circular de 72 metros, El Reino Encantado. Escucha el episodio completo para más historias y consejos sobre qué ver.
+
+Otros idiomas y más sobre Knokke-Heist: https://wanderingcities.com/es/belgium/knokke-heist/
+
+Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de turismo, patrimonio y museos. La conversación y las voces están generadas por IA.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/es/es-knokke-heist-1056022450-v1.mp3" length="25640518" type="audio/mpeg"/>
+      <guid isPermaLink="false">8e27fee0-1bd3-5c2f-b1b8-cda70f1eeacb</guid>
+      <pubDate>Sat, 05 Dec 2026 17:31:03 +0000</pubDate>
+      <itunes:duration>00:26:35</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Grimbergen: guía de viaje e historia | Ardió tres veces y siempre renació</title>
       <link>https://wanderingcities.com/es/belgium/grimbergen/</link>
