@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-de-3000.jpg"/>
-    <lastBuildDate>Sun, 06 Dec 2026 11:15:18 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 16:01:27 +0000</lastBuildDate>
+    <item>
+      <title>Eupen Reiseführer &amp; Geschichte | Eine deutsche Hauptstadt in Belgien</title>
+      <link>https://wanderingcities.com/de/belgium/eupen/</link>
+      <description>Eupen, in Belgien: Am rechten Seitenaltar der Klosterkirche ließen die Tuchscherer das Relief einer riesigen Tuchschere in den Stein meißeln, ihr schweres Arbeitswerkzeug direkt auf einem geweihten Altar. Nach einem verheerenden Brand wurde die Klosterkirche 1776 neu erbaut, unter anderem nach den Plänen des Barockarchitekten Josef Moretti. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
+
+Andere Sprachen und mehr über Eupen: https://wanderingcities.com/de/belgium/eupen/
+
+Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</description>
+      <itunes:summary>Eupen, in Belgien: Am rechten Seitenaltar der Klosterkirche ließen die Tuchscherer das Relief einer riesigen Tuchschere in den Stein meißeln, ihr schweres Arbeitswerkzeug direkt auf einem geweihten Altar. Nach einem verheerenden Brand wurde die Klosterkirche 1776 neu erbaut, unter anderem nach den Plänen des Barockarchitekten Josef Moretti. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
+
+Andere Sprachen und mehr über Eupen: https://wanderingcities.com/de/belgium/eupen/
+
+Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/de/de-eupen-1056584006-v1.mp3" length="21543937" type="audio/mpeg"/>
+      <guid isPermaLink="false">64145aaf-482f-53af-a2af-06aa0b5e841c</guid>
+      <pubDate>Sun, 06 Dec 2026 16:00:48 +0000</pubDate>
+      <itunes:duration>00:22:19</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Knokke-Heist Reiseführer &amp; Geschichte | Als das Casino eine Holzkanone trug</title>
       <link>https://wanderingcities.com/de/belgium/knokke-heist/</link>
