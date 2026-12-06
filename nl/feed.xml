@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-nl-3000.jpg"/>
-    <lastBuildDate>Sun, 06 Dec 2026 18:01:31 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 18:31:30 +0000</lastBuildDate>
+    <item>
+      <title>Spa reisgids &amp; geschiedenis | Het Ardense dorp dat wellness bedacht</title>
+      <link>https://wanderingcities.com/nl/belgium/spa/</link>
+      <description>Spa, in België, is de stad waar toeristen in witte hotelbadjassen en op slippers een glazen lift instappen en zo over de weg naar de warmwaterbaden op de heuvel zweven. Het Waux-Hall uit 1763 was het allereerste casino van Europa, en de croupiers daar trainden ruim een eeuw later het personeel van Monte Carlo. Luister de hele aflevering voor meer verhalen en tips over wat je moet zien.
+
+Andere talen en meer over Spa: https://wanderingcities.com/nl/belgium/spa/
+
+Bronnen o.a. Wikipedia en Wikivoyage (CC BY-SA 4.0) en officiële websites over toerisme, erfgoed en musea. Het gesprek en de stemmen zijn door AI gegenereerd.</description>
+      <itunes:summary>Spa, in België, is de stad waar toeristen in witte hotelbadjassen en op slippers een glazen lift instappen en zo over de weg naar de warmwaterbaden op de heuvel zweven. Het Waux-Hall uit 1763 was het allereerste casino van Europa, en de croupiers daar trainden ruim een eeuw later het personeel van Monte Carlo. Luister de hele aflevering voor meer verhalen en tips over wat je moet zien.
+
+Andere talen en meer over Spa: https://wanderingcities.com/nl/belgium/spa/
+
+Bronnen o.a. Wikipedia en Wikivoyage (CC BY-SA 4.0) en officiële websites over toerisme, erfgoed en musea. Het gesprek en de stemmen zijn door AI gegenereerd.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/nl/nl-spa-1056521041-v1.mp3" length="24312759" type="audio/mpeg"/>
+      <guid isPermaLink="false">3ac459ff-669d-5f70-a327-0aa750312009</guid>
+      <pubDate>Sun, 06 Dec 2026 18:31:29 +0000</pubDate>
+      <itunes:duration>00:25:12</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Eupen reisgids &amp; geschiedenis | Een Duitstalig stadje in België</title>
       <link>https://wanderingcities.com/nl/belgium/eupen/</link>
