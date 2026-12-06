@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-de-3000.jpg"/>
-    <lastBuildDate>Sun, 06 Dec 2026 17:31:17 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 18:01:30 +0000</lastBuildDate>
+    <item>
+      <title>Spa Reiseführer &amp; Geschichte | Als ein Ardennendorf Wellness erfand</title>
+      <link>https://wanderingcities.com/de/belgium/spa/</link>
+      <description>Spa, in Belgien, hat eine Standseilbahn, in der Gäste des Radisson Blu Hotels im weißen Bademantel zu den Thermen fahren, während neben ihnen Leute im Wintermantel zur Arbeit fahren. 1717 kam Zar Peter der Große, trank das Eisenwasser gegen seine Leberbeschwerden und stiftete das Gebäude über der Hauptquelle, heute Pouhon Pierre le Grand. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
+
+Andere Sprachen und mehr über Spa: https://wanderingcities.com/de/belgium/spa/
+
+Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</description>
+      <itunes:summary>Spa, in Belgien, hat eine Standseilbahn, in der Gäste des Radisson Blu Hotels im weißen Bademantel zu den Thermen fahren, während neben ihnen Leute im Wintermantel zur Arbeit fahren. 1717 kam Zar Peter der Große, trank das Eisenwasser gegen seine Leberbeschwerden und stiftete das Gebäude über der Hauptquelle, heute Pouhon Pierre le Grand. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
+
+Andere Sprachen und mehr über Spa: https://wanderingcities.com/de/belgium/spa/
+
+Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/de/de-spa-1056521041-v1.mp3" length="20758171" type="audio/mpeg"/>
+      <guid isPermaLink="false">dbaa4001-8cb8-53fa-b4e5-701647bd01c8</guid>
+      <pubDate>Sun, 06 Dec 2026 18:00:46 +0000</pubDate>
+      <itunes:duration>00:21:30</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Eupen Reiseführer &amp; Geschichte | Eine deutsche Hauptstadt in Belgien</title>
       <link>https://wanderingcities.com/de/belgium/eupen/</link>
