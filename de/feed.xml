@@ -14,7 +14,7 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-de-3000.jpg"/>
-    <lastBuildDate>Sun, 06 Dec 2026 03:45:35 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 04:10:20 +0000</lastBuildDate>
     <item>
       <title>Knokke-Heist Reiseführer &amp; Geschichte | Als das Casino eine Holzkanone trug</title>
       <link>https://wanderingcities.com/de/belgium/knokke-heist/</link>
@@ -98,6 +98,7 @@ Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites 
     <item>
       <title>Durbuy Reiseführer &amp; Geschichte | Wie die kleinste Stadt entstand</title>
       <link>https://wanderingcities.com/de/belgium/durbuy/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/durbuy/transcript-de.txt" type="text/plain" language="de"/>
       <description>Durbuy, in Belgien: Wer im Zentrum parkt, steht mit den Reifen auf dem Grund eines alten Flussarms, der die Stadt einst zur Inselfestung machte und später zugeschüttet wurde. 1331 verlieh Johann der Blinde dem Dorf die Stadtrechte, verbunden mit der Pflicht, eine Armee aufzustellen und eine Stadtmauer gegen Lüttich zu errichten. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
 
 Andere Sprachen und mehr über Durbuy: https://wanderingcities.com/de/belgium/durbuy/

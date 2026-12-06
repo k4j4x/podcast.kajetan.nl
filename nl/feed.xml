@@ -14,7 +14,7 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-nl-3000.jpg"/>
-    <lastBuildDate>Sun, 06 Dec 2026 03:45:35 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 04:10:20 +0000</lastBuildDate>
     <item>
       <title>Nieuwpoort reisgids &amp; geschiedenis | Hoe zeewater een leger tegenhield</title>
       <link>https://wanderingcities.com/nl/belgium/nieuwpoort/</link>
@@ -98,6 +98,7 @@ Bronnen o.a. Wikipedia en Wikivoyage (CC BY-SA 4.0) en officiële websites over 
     <item>
       <title>Durbuy reisgids &amp; geschiedenis | Hoe de kleinste stad ontstond</title>
       <link>https://wanderingcities.com/nl/belgium/durbuy/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/durbuy/transcript-nl.txt" type="text/plain" language="nl"/>
       <description>Durbuy, in België, parkeert zijn bezoekers op de bodem van de oude rivier: de afgesneden rivierbocht rond het middeleeuwse forteiland werd in de 18e eeuw gedempt met aarde en puin. In 1331 gaf Jan de Blinde het dorp stadsrechten, op voorwaarde dat de bewoners zelf een stadsmuur bouwden en een burgermilitie vormden. Luister de hele aflevering voor meer verhalen en tips over wat je moet zien.
 
 Andere talen en meer over Durbuy: https://wanderingcities.com/nl/belgium/durbuy/

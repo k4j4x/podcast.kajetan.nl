@@ -14,7 +14,7 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-es-3000.jpg"/>
-    <lastBuildDate>Sun, 06 Dec 2026 03:45:36 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 04:10:20 +0000</lastBuildDate>
     <item>
       <title>Knokke-Heist: guía de viaje e historia | El Saint-Tropez del mar del Norte</title>
       <link>https://wanderingcities.com/es/belgium/knokke-heist/</link>
@@ -78,6 +78,7 @@ Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de 
     <item>
       <title>Durbuy: guía de viaje e historia | El truco tras la ciudad más pequeña</title>
       <link>https://wanderingcities.com/es/belgium/durbuy/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/durbuy/transcript-es.txt" type="text/plain" language="es"/>
       <description>Durbuy, en Bélgica, era una isla artificial en el río Ourthe, y hoy quien aparca junto al centro histórico deja el coche sobre el antiguo lecho del río, rellenado en el siglo XVII. En 1331, Juan de Bohemia otorgó a Durbuy el estatus de ciudad para que sus habitantes defendieran su frontera norte. Escucha el episodio completo para más historias y consejos sobre qué ver.
 
 Otros idiomas y más sobre Durbuy: https://wanderingcities.com/es/belgium/durbuy/

@@ -14,7 +14,7 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-it-3000.jpg"/>
-    <lastBuildDate>Sun, 06 Dec 2026 03:45:36 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 04:10:20 +0000</lastBuildDate>
     <item>
       <title>Knokke-Heist: guida di viaggio e storia | Quando il casinò sembrava un bunker</title>
       <link>https://wanderingcities.com/it/belgium/knokke-heist/</link>
@@ -78,6 +78,7 @@ Fonti, tra le altre: Wikipedia e Wikivoyage (CC BY-SA 4.0) e siti ufficiali di t
     <item>
       <title>Durbuy: guida di viaggio e storia | La nascita della città più piccola</title>
       <link>https://wanderingcities.com/it/belgium/durbuy/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/durbuy/transcript-it.txt" type="text/plain" language="it"/>
       <description>Durbuy, in Belgio, ha un grande parcheggio ai margini del centro storico che poggia sull'antico letto del fiume Urt, deviato a mano dagli abitanti. Nel 1331 Giovanni il Cieco firmò una carta di franchigia che elevò a città il piccolo insediamento agricolo, in cambio dell'obbligo di costruire mura e formare un esercito cittadino. Ascolta l'episodio completo per altre storie e consigli su cosa vedere.
 
 Altre lingue e altro su Durbuy: https://wanderingcities.com/it/belgium/durbuy/
@@ -98,6 +99,7 @@ Fonti, tra le altre: Wikipedia e Wikivoyage (CC BY-SA 4.0) e siti ufficiali di t
     <item>
       <title>De Haan: guida di viaggio e storia | Dove Einstein trovò rifugio dai nazisti</title>
       <link>https://wanderingcities.com/it/belgium/de-haan/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/de-haan/transcript-it.txt" type="text/plain" language="it"/>
       <description>De Haan, in Belgio, è il paesino dove nel 1933 Albert Einstein, in fuga dai nazisti, affittò Villa Savoyard e suonava il violino, sorvegliato da due gendarmi locali. Nel 1889 lo Stato belga diede in affitto le dune a due investitori, vietando di costruire su più di un sesto di ogni lotto. Ascolta l'episodio completo per altre storie e consigli su cosa vedere.
 
 Altre lingue e altro su De Haan: https://wanderingcities.com/it/belgium/de-haan/

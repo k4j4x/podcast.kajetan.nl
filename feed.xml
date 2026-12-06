@@ -14,7 +14,7 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-3000.jpg"/>
-    <lastBuildDate>Sun, 06 Dec 2026 03:45:35 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 04:10:19 +0000</lastBuildDate>
     <item>
       <title>Knokke-Heist Travel Guide &amp; History | A Wooden Cannon at the Casino</title>
       <link>https://wanderingcities.com/belgium/knokke-heist/?lang=en</link>
@@ -78,6 +78,7 @@ Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, he
     <item>
       <title>Nieuwpoort Travel Guide &amp; History | How Seawater Drowned an Army</title>
       <link>https://wanderingcities.com/belgium/nieuwpoort/?lang=en</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/nieuwpoort/transcript-en.txt" type="text/plain" language="en"/>
       <description>Nieuwpoort, in Belgium, has a giant bronze sea turtle on its beach, with a bronze man riding on its shell looking out to sea. In October 1914, a local boatman helped Belgian army engineers open the sluice gates at high tide, flooding the low-lying land and stopping the German army. Listen to the full episode for more stories and tips on what to see.
 
 Other languages and more about Nieuwpoort: https://wanderingcities.com/belgium/nieuwpoort/?lang=en
