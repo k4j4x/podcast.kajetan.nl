@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-nl-3000.jpg"/>
-    <lastBuildDate>Sun, 06 Dec 2026 16:01:27 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 16:31:14 +0000</lastBuildDate>
+    <item>
+      <title>Eupen reisgids &amp; geschiedenis | Een Duitstalig stadje in België</title>
+      <link>https://wanderingcities.com/nl/belgium/eupen/</link>
+      <description>Eupen, in België, werd rijk dankzij het zachte, kalkarme water van de Wezer uit de Hoge Venen: perfect om wol te wassen voor de lakenindustrie, want hard water ruïneert de vezels. In 2010 promoveerde de voetbalclub uit Eupen als allereerste Duitstalige club ooit naar de Pro League, de hoogste Belgische voetbaldivisie. Luister de hele aflevering voor meer verhalen en tips over wat je moet zien.
+
+Andere talen en meer over Eupen: https://wanderingcities.com/nl/belgium/eupen/
+
+Bronnen o.a. Wikipedia en Wikivoyage (CC BY-SA 4.0) en officiële websites over toerisme, erfgoed en musea. Het gesprek en de stemmen zijn door AI gegenereerd.</description>
+      <itunes:summary>Eupen, in België, werd rijk dankzij het zachte, kalkarme water van de Wezer uit de Hoge Venen: perfect om wol te wassen voor de lakenindustrie, want hard water ruïneert de vezels. In 2010 promoveerde de voetbalclub uit Eupen als allereerste Duitstalige club ooit naar de Pro League, de hoogste Belgische voetbaldivisie. Luister de hele aflevering voor meer verhalen en tips over wat je moet zien.
+
+Andere talen en meer over Eupen: https://wanderingcities.com/nl/belgium/eupen/
+
+Bronnen o.a. Wikipedia en Wikivoyage (CC BY-SA 4.0) en officiële websites over toerisme, erfgoed en musea. Het gesprek en de stemmen zijn door AI gegenereerd.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/nl/nl-eupen-1056584006-v1.mp3" length="19394277" type="audio/mpeg"/>
+      <guid isPermaLink="false">fa4754b3-2666-5480-a602-a216c0ee38e5</guid>
+      <pubDate>Sun, 06 Dec 2026 16:31:13 +0000</pubDate>
+      <itunes:duration>00:20:05</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Nieuwpoort reisgids &amp; geschiedenis | Hoe zeewater een leger tegenhield</title>
       <link>https://wanderingcities.com/nl/belgium/nieuwpoort/</link>

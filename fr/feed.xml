@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-fr-3000.jpg"/>
-    <lastBuildDate>Sun, 06 Dec 2026 16:01:27 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 16:31:14 +0000</lastBuildDate>
+    <item>
+      <title>Eupen : guide de voyage et histoire | Une capitale germanophone en Belgique</title>
+      <link>https://wanderingcities.com/fr/belgium/eupen/</link>
+      <description>Eupen, en Belgique, a sur sa place du marché une église Saint-Nicolas dont la tour gauche a pris feu en 1949 et n'a jamais été reconstruite à l'identique. Après avoir changé de mains entre de nombreux empires, la ville a été rattachée à la Belgique en 1919, par le traité de Versailles. Écoutez l'épisode complet pour plus d'histoires et de conseils sur ce qu'il faut voir.
+
+Autres langues et plus sur Eupen : https://wanderingcities.com/fr/belgium/eupen/
+
+Sources, entre autres : Wikipédia et Wikivoyage (CC BY-SA 4.0) ainsi que les sites officiels du tourisme, du patrimoine et des musées. La conversation et les voix sont générées par IA.</description>
+      <itunes:summary>Eupen, en Belgique, a sur sa place du marché une église Saint-Nicolas dont la tour gauche a pris feu en 1949 et n'a jamais été reconstruite à l'identique. Après avoir changé de mains entre de nombreux empires, la ville a été rattachée à la Belgique en 1919, par le traité de Versailles. Écoutez l'épisode complet pour plus d'histoires et de conseils sur ce qu'il faut voir.
+
+Autres langues et plus sur Eupen : https://wanderingcities.com/fr/belgium/eupen/
+
+Sources, entre autres : Wikipédia et Wikivoyage (CC BY-SA 4.0) ainsi que les sites officiels du tourisme, du patrimoine et des musées. La conversation et les voix sont générées par IA.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/fr/fr-eupen-1056584006-v1.mp3" length="13633193" type="audio/mpeg"/>
+      <guid isPermaLink="false">5c37d535-e4c8-5fdf-b79b-aa924df10341</guid>
+      <pubDate>Sun, 06 Dec 2026 16:30:31 +0000</pubDate>
+      <itunes:duration>00:14:04</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Nieuport : guide de voyage et histoire | Quand l'eau de mer a noyé la guerre</title>
       <link>https://wanderingcities.com/fr/belgium/nieuwpoort/</link>
