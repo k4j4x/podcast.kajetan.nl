@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://wanderingcities.com/</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://wanderingcities.com/de/</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://wanderingcities.com/nl/</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://wanderingcities.com/fr/</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://wanderingcities.com/es/</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://wanderingcities.com/it/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://wanderingcities.com/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://wanderingcities.com/de/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://wanderingcities.com/nl/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://wanderingcities.com/fr/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://wanderingcities.com/es/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://wanderingcities.com/it/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://wanderingcities.com/about/</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://wanderingcities.com/de/about/</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://wanderingcities.com/nl/about/</loc><lastmod>2026-11-29</lastmod></url>
@@ -2240,18 +2240,24 @@
   <url><loc>https://wanderingcities.com/fr/netherlands/marken/story/</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://wanderingcities.com/es/netherlands/marken/story/</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://wanderingcities.com/it/netherlands/marken/story/</loc><lastmod>2026-11-29</lastmod></url>
-  <url><loc>https://wanderingcities.com/belgium/mechelen/</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://wanderingcities.com/de/belgium/mechelen/</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://wanderingcities.com/nl/belgium/mechelen/</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://wanderingcities.com/fr/belgium/mechelen/</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://wanderingcities.com/es/belgium/mechelen/</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://wanderingcities.com/it/belgium/mechelen/</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://wanderingcities.com/belgium/mechelen/podcast/</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://wanderingcities.com/de/belgium/mechelen/podcast/</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://wanderingcities.com/nl/belgium/mechelen/podcast/</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://wanderingcities.com/fr/belgium/mechelen/podcast/</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://wanderingcities.com/es/belgium/mechelen/podcast/</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://wanderingcities.com/it/belgium/mechelen/podcast/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://wanderingcities.com/belgium/mechelen/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://wanderingcities.com/de/belgium/mechelen/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://wanderingcities.com/nl/belgium/mechelen/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://wanderingcities.com/fr/belgium/mechelen/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://wanderingcities.com/es/belgium/mechelen/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://wanderingcities.com/it/belgium/mechelen/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://wanderingcities.com/belgium/mechelen/podcast/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://wanderingcities.com/de/belgium/mechelen/podcast/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://wanderingcities.com/nl/belgium/mechelen/podcast/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://wanderingcities.com/fr/belgium/mechelen/podcast/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://wanderingcities.com/es/belgium/mechelen/podcast/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://wanderingcities.com/it/belgium/mechelen/podcast/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://wanderingcities.com/belgium/mechelen/map/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://wanderingcities.com/de/belgium/mechelen/map/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://wanderingcities.com/nl/belgium/mechelen/map/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://wanderingcities.com/fr/belgium/mechelen/map/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://wanderingcities.com/es/belgium/mechelen/map/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://wanderingcities.com/it/belgium/mechelen/map/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://wanderingcities.com/netherlands/middelburg/</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://wanderingcities.com/de/netherlands/middelburg/</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://wanderingcities.com/nl/netherlands/middelburg/</loc><lastmod>2026-11-29</lastmod></url>
