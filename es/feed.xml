@@ -14,7 +14,7 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-es-3000.jpg"/>
-    <lastBuildDate>Sun, 06 Dec 2026 03:14:15 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 03:45:36 +0000</lastBuildDate>
     <item>
       <title>Knokke-Heist: guía de viaje e historia | El Saint-Tropez del mar del Norte</title>
       <link>https://wanderingcities.com/es/belgium/knokke-heist/</link>
@@ -98,6 +98,7 @@ Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de 
     <item>
       <title>De Haan: guía de viaje e historia | Donde el hormigón quedó prohibido</title>
       <link>https://wanderingcities.com/es/belgium/de-haan/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/de-haan/transcript-es.txt" type="text/plain" language="es"/>
       <description>De Haan, en Bélgica, conserva una estación de tranvía de 1902 cuyo conducto de humo de la estufa pasaba por el depósito de agua del ático para que no se congelara. En 1933, Albert Einstein se refugió allí en la Villa Sabollarde, vigilado día y noche por la gendarmería. Escucha el episodio completo para más historias y consejos sobre qué ver.
 
 Otros idiomas y más sobre De Haan: https://wanderingcities.com/es/belgium/de-haan/

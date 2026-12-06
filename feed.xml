@@ -14,7 +14,7 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-3000.jpg"/>
-    <lastBuildDate>Sun, 06 Dec 2026 03:14:14 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 03:45:35 +0000</lastBuildDate>
     <item>
       <title>Knokke-Heist Travel Guide &amp; History | A Wooden Cannon at the Casino</title>
       <link>https://wanderingcities.com/belgium/knokke-heist/?lang=en</link>
@@ -98,6 +98,7 @@ Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, he
     <item>
       <title>Durbuy Travel Guide &amp; History | How the Smallest City Was Born</title>
       <link>https://wanderingcities.com/belgium/durbuy/?lang=en</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/durbuy/transcript-en.txt" type="text/plain" language="en"/>
       <description>Durbuy, in Belgium, was once a man-made island: residents dug a canal across the river's horseshoe bend, and visitors now park on the old riverbed filled in during the 18th century. In 1331, King John of Bohemia signed a charter granting the settlement city status in exchange for stone ramparts and an army. Listen to the full episode for more stories and tips on what to see.
 
 Other languages and more about Durbuy: https://wanderingcities.com/belgium/durbuy/?lang=en

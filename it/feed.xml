@@ -14,7 +14,7 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-it-3000.jpg"/>
-    <lastBuildDate>Sun, 06 Dec 2026 03:14:15 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 03:45:36 +0000</lastBuildDate>
     <item>
       <title>Knokke-Heist: guida di viaggio e storia | Quando il casinò sembrava un bunker</title>
       <link>https://wanderingcities.com/it/belgium/knokke-heist/</link>
@@ -118,6 +118,7 @@ Fonti, tra le altre: Wikipedia e Wikivoyage (CC BY-SA 4.0) e siti ufficiali di t
     <item>
       <title>Verviers: guida di viaggio e storia | Il segreto dell'acqua senza calcare</title>
       <link>https://wanderingcities.com/it/belgium/verviers/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/verviers/transcript-it.txt" type="text/plain" language="it"/>
       <description>Verviers, in Belgio, espone sui marciapiedi del centro enormi macchinari tessili originali in ghisa e acciaio arrugginito, tra cui una follatrice, parcheggiati sotto palazzi neoclassici come opere d'arte. Dal 1982 la stazione Liège della linea 13 della metropolitana di Parigi mostra l'Hôtel de Ville di Verviers riprodotto a grandezza naturale con migliaia di piastrelle. Ascolta l'episodio completo per altre storie e consigli su cosa vedere.
 
 Altre lingue e altro su Verviers: https://wanderingcities.com/it/belgium/verviers/
