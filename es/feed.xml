@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-es-3000.jpg"/>
-    <lastBuildDate>Sun, 06 Dec 2026 16:31:15 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 17:01:32 +0000</lastBuildDate>
+    <item>
+      <title>Eupen: guía de viaje e historia | Una capital germanófona en Bélgica</title>
+      <link>https://wanderingcities.com/es/belgium/eupen/</link>
+      <description>Eupen, en Bélgica, tiene una mansión de un fabricante de telas con un gran relieve de la diosa Fortuna en la fachada, en lugar del escudo de un rey. En 1919, el tratado de Versalles decidió que Eupen dejara de ser de Alemania y pasara a ser de Bélgica. Escucha el episodio completo para más historias y consejos sobre qué ver.
+
+Otros idiomas y más sobre Eupen: https://wanderingcities.com/es/belgium/eupen/
+
+Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de turismo, patrimonio y museos. La conversación y las voces están generadas por IA.</description>
+      <itunes:summary>Eupen, en Bélgica, tiene una mansión de un fabricante de telas con un gran relieve de la diosa Fortuna en la fachada, en lugar del escudo de un rey. En 1919, el tratado de Versalles decidió que Eupen dejara de ser de Alemania y pasara a ser de Bélgica. Escucha el episodio completo para más historias y consejos sobre qué ver.
+
+Otros idiomas y más sobre Eupen: https://wanderingcities.com/es/belgium/eupen/
+
+Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de turismo, patrimonio y museos. La conversación y las voces están generadas por IA.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/es/es-eupen-1056584006-v1.mp3" length="18866224" type="audio/mpeg"/>
+      <guid isPermaLink="false">b3d0b09b-d688-5bd2-91b9-c2c30cf512dc</guid>
+      <pubDate>Sun, 06 Dec 2026 17:00:41 +0000</pubDate>
+      <itunes:duration>00:19:31</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Knokke-Heist: guía de viaje e historia | El Saint-Tropez del mar del Norte</title>
       <link>https://wanderingcities.com/es/belgium/knokke-heist/</link>
