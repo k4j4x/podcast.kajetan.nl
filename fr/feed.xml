@@ -14,10 +14,11 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-fr-3000.jpg"/>
-    <lastBuildDate>Mon, 07 Dec 2026 04:36:05 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 04:49:11 +0000</lastBuildDate>
     <item>
       <title>Spa : guide de voyage et histoire | Du hameau ardennais au mot mondial</title>
       <link>https://wanderingcities.com/fr/belgium/spa/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/spa/transcript-fr.txt" type="text/plain" language="fr"/>
       <description>Spa, en Belgique, a ouvert la Redoute en 1763 pour occuper les aristocrates qui s'ennuyaient après leur cure du matin, et Monte Carlo a fait venir ses croupiers pour former les siens. En 1717, le tsar Pierre le Grand a bu les eaux de Spa et déclaré qu'il était guéri. Écoutez l'épisode complet pour plus d'histoires et de conseils sur ce qu'il faut voir.
 
 Autres langues et plus sur Spa : https://wanderingcities.com/fr/belgium/spa/
