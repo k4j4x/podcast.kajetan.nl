@@ -14,10 +14,11 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-3000.jpg"/>
-    <lastBuildDate>Mon, 07 Dec 2026 04:13:08 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 04:36:04 +0000</lastBuildDate>
     <item>
       <title>Spa Travel Guide &amp; History | The Town That Invented Wellness</title>
       <link>https://wanderingcities.com/belgium/spa/?lang=en</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/spa/transcript-en.txt" type="text/plain" language="en"/>
       <description>Spa, in Belgium, has a funicular that runs from the town center up a forested hill to the modern baths, and guests of one hotel can ride it wearing nothing but their bathrobe. In 1717, Tsar Peter the Great came to Spa, drank the water and was healed of his liver ailments. Listen to the full episode for more stories and tips on what to see.
 
 Other languages and more about Spa: https://wanderingcities.com/belgium/spa/?lang=en

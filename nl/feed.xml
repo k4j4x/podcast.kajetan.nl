@@ -14,7 +14,7 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-nl-3000.jpg"/>
-    <lastBuildDate>Mon, 07 Dec 2026 04:13:09 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 04:36:05 +0000</lastBuildDate>
     <item>
       <title>Spa reisgids &amp; geschiedenis | Het Ardense dorp dat wellness bedacht</title>
       <link>https://wanderingcities.com/nl/belgium/spa/</link>
@@ -38,6 +38,7 @@ Bronnen o.a. Wikipedia en Wikivoyage (CC BY-SA 4.0) en officiële websites over 
     <item>
       <title>Eupen reisgids &amp; geschiedenis | Een Duitstalig stadje in België</title>
       <link>https://wanderingcities.com/nl/belgium/eupen/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/eupen/transcript-nl.txt" type="text/plain" language="nl"/>
       <description>Eupen, in België, werd rijk dankzij het zachte, kalkarme water van de Wezer uit de Hoge Venen: perfect om wol te wassen voor de lakenindustrie, want hard water ruïneert de vezels. In 2010 promoveerde de voetbalclub uit Eupen als allereerste Duitstalige club ooit naar de Pro League, de hoogste Belgische voetbaldivisie. Luister de hele aflevering voor meer verhalen en tips over wat je moet zien.
 
 Andere talen en meer over Eupen: https://wanderingcities.com/nl/belgium/eupen/

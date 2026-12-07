@@ -14,10 +14,11 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-de-3000.jpg"/>
-    <lastBuildDate>Mon, 07 Dec 2026 04:13:08 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 04:36:04 +0000</lastBuildDate>
     <item>
       <title>Spa Reiseführer &amp; Geschichte | Als ein Ardennendorf Wellness erfand</title>
       <link>https://wanderingcities.com/de/belgium/spa/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/spa/transcript-de.txt" type="text/plain" language="de"/>
       <description>Spa, in Belgien, hat eine Standseilbahn, in der Gäste des Radisson Blu Hotels im weißen Bademantel zu den Thermen fahren, während neben ihnen Leute im Wintermantel zur Arbeit fahren. 1717 kam Zar Peter der Große, trank das Eisenwasser gegen seine Leberbeschwerden und stiftete das Gebäude über der Hauptquelle, heute Pouhon Pierre le Grand. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
 
 Andere Sprachen und mehr über Spa: https://wanderingcities.com/de/belgium/spa/

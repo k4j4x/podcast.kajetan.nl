@@ -14,10 +14,11 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-it-3000.jpg"/>
-    <lastBuildDate>Mon, 07 Dec 2026 04:13:09 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 04:36:05 +0000</lastBuildDate>
     <item>
       <title>Nieuwpoort: guida di viaggio e storia | Quando il mare fermò un esercito</title>
       <link>https://wanderingcities.com/it/belgium/nieuwpoort/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/nieuwpoort/transcript-it.txt" type="text/plain" language="it"/>
       <description>Nieuwpoort, in Belgio, porta in parata Jan Turpan, un gigante alto oltre 11 metri e pesante 700 kg, sollevato a spalla da 24 persone. Nell'ottobre del 1914 i belgi aprirono di notte le chiuse del Ganzeput con l'alta marea, allagando i propri polder per fermare l'avanzata tedesca. Ascolta l'episodio completo per altre storie e consigli su cosa vedere.
 
 Altre lingue e altro su Nieuwpoort: https://wanderingcities.com/it/belgium/nieuwpoort/
@@ -38,6 +39,7 @@ Fonti, tra le altre: Wikipedia e Wikivoyage (CC BY-SA 4.0) e siti ufficiali di t
     <item>
       <title>Eupen: guida di viaggio e storia | Una città belga dall'anima tedesca</title>
       <link>https://wanderingcities.com/it/belgium/eupen/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/eupen/transcript-it.txt" type="text/plain" language="it"/>
       <description>Eupen, in Belgio, ha un monumento ai caduti del 1912 con San Giorgio che uccide il drago, dedicato ai soldati morti in uniforme tedesca nel 1866 e nel 1870, ancora intatto. Nel 1919, con il trattato di Versailles, Eupen fu staccata dalla Germania e ceduta al Belgio come compensazione di guerra. Ascolta l'episodio completo per altre storie e consigli su cosa vedere.
 
 Altre lingue e altro su Eupen: https://wanderingcities.com/it/belgium/eupen/
