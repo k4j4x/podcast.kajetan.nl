@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-fr-3000.jpg"/>
-    <lastBuildDate>Mon, 07 Dec 2026 16:31:33 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 17:01:28 +0000</lastBuildDate>
+    <item>
+      <title>Turnhout : guide de voyage et histoire | D'où viennent Monopoly et Uno</title>
+      <link>https://wanderingcities.com/fr/belgium/turnhout/</link>
+      <description>Turnhout, en Belgique, compte 42 géants de procession, dont 12 inspirés des cartes à jouer : un valet de pique ou une reine de cœur de 4 mètres qui dansent sur la grand-place. En 1826, Brepols, ancien apprenti d'un imprimeur exécuté pour ses pamphlets, y lance l'impression des premières cartes à jouer. Écoutez l'épisode complet pour plus d'histoires et de conseils sur ce qu'il faut voir.
+
+Autres langues et plus sur Turnhout : https://wanderingcities.com/fr/belgium/turnhout/
+
+Sources, entre autres : Wikipédia et Wikivoyage (CC BY-SA 4.0) ainsi que les sites officiels du tourisme, du patrimoine et des musées. La conversation et les voix sont générées par IA.</description>
+      <itunes:summary>Turnhout, en Belgique, compte 42 géants de procession, dont 12 inspirés des cartes à jouer : un valet de pique ou une reine de cœur de 4 mètres qui dansent sur la grand-place. En 1826, Brepols, ancien apprenti d'un imprimeur exécuté pour ses pamphlets, y lance l'impression des premières cartes à jouer. Écoutez l'épisode complet pour plus d'histoires et de conseils sur ce qu'il faut voir.
+
+Autres langues et plus sur Turnhout : https://wanderingcities.com/fr/belgium/turnhout/
+
+Sources, entre autres : Wikipédia et Wikivoyage (CC BY-SA 4.0) ainsi que les sites officiels du tourisme, du patrimoine et des musées. La conversation et les voix sont générées par IA.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/fr/fr-turnhout-1056378407-v1.mp3" length="18444807" type="audio/mpeg"/>
+      <guid isPermaLink="false">982a2776-fd2a-573d-89cb-dd05f9d67007</guid>
+      <pubDate>Mon, 07 Dec 2026 17:00:40 +0000</pubDate>
+      <itunes:duration>00:19:05</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Spa : guide de voyage et histoire | Du hameau ardennais au mot mondial</title>
       <link>https://wanderingcities.com/fr/belgium/spa/</link>
