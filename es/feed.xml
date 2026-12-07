@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-es-3000.jpg"/>
-    <lastBuildDate>Mon, 07 Dec 2026 18:31:14 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 19:01:21 +0000</lastBuildDate>
+    <item>
+      <title>Diksmuide: guía de viaje e historia | La ciudad borrada que volvió a nacer</title>
+      <link>https://wanderingcities.com/es/belgium/diksmuide/</link>
+      <description>Diksmuide, en Bélgica, quedó arrasada: al volver en 1918, sus habitantes vivieron en búnkeres alemanes abandonados y chabolas de madera carbonizada llamadas driedusters. En octubre de 1914, el rey Alberto I abrió de noche las esclusas de Newport y llenó los pólderes de agua de mar para frenar al ejército alemán. Escucha el episodio completo para más historias y consejos sobre qué ver.
+
+Otros idiomas y más sobre Diksmuide: https://wanderingcities.com/es/belgium/diksmuide/
+
+Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de turismo, patrimonio y museos. La conversación y las voces están generadas por IA.</description>
+      <itunes:summary>Diksmuide, en Bélgica, quedó arrasada: al volver en 1918, sus habitantes vivieron en búnkeres alemanes abandonados y chabolas de madera carbonizada llamadas driedusters. En octubre de 1914, el rey Alberto I abrió de noche las esclusas de Newport y llenó los pólderes de agua de mar para frenar al ejército alemán. Escucha el episodio completo para más historias y consejos sobre qué ver.
+
+Otros idiomas y más sobre Diksmuide: https://wanderingcities.com/es/belgium/diksmuide/
+
+Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de turismo, patrimonio y museos. La conversación y las voces están generadas por IA.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/es/es-diksmuide-1056661894-v1.mp3" length="24641596" type="audio/mpeg"/>
+      <guid isPermaLink="false">7f5811b0-35d4-53ac-89a5-c8a351c2e9e7</guid>
+      <pubDate>Mon, 07 Dec 2026 19:00:53 +0000</pubDate>
+      <itunes:duration>00:25:32</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Turnhout: guía de viaje e historia | De dónde vienen Monopoly y Uno</title>
       <link>https://wanderingcities.com/es/belgium/turnhout/</link>
