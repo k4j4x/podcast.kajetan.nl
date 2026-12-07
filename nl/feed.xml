@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-nl-3000.jpg"/>
-    <lastBuildDate>Mon, 07 Dec 2026 18:01:40 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 18:31:14 +0000</lastBuildDate>
+    <item>
+      <title>Diksmuide reisgids &amp; geschiedenis | Een middeleeuwse stad uit de jaren 1920</title>
+      <link>https://wanderingcities.com/nl/belgium/diksmuide/</link>
+      <description>Diksmuide, in België, heeft een IJzertoren waar je binnenloopt door een poort van de brokstukken van de eerste toren, die in 1946 met dynamiet werd opgeblazen. Op 27 oktober 1914 liet koning Albert I de sluizen in Nieuwpoort openzetten, zodat zeewater de polders tot Diksmuide overspoelde en de Duitse opmars stopte. Luister de hele aflevering voor meer verhalen en tips over wat je moet zien.
+
+Andere talen en meer over Diksmuide: https://wanderingcities.com/nl/belgium/diksmuide/
+
+Bronnen o.a. Wikipedia en Wikivoyage (CC BY-SA 4.0) en officiële websites over toerisme, erfgoed en musea. Het gesprek en de stemmen zijn door AI gegenereerd.</description>
+      <itunes:summary>Diksmuide, in België, heeft een IJzertoren waar je binnenloopt door een poort van de brokstukken van de eerste toren, die in 1946 met dynamiet werd opgeblazen. Op 27 oktober 1914 liet koning Albert I de sluizen in Nieuwpoort openzetten, zodat zeewater de polders tot Diksmuide overspoelde en de Duitse opmars stopte. Luister de hele aflevering voor meer verhalen en tips over wat je moet zien.
+
+Andere talen en meer over Diksmuide: https://wanderingcities.com/nl/belgium/diksmuide/
+
+Bronnen o.a. Wikipedia en Wikivoyage (CC BY-SA 4.0) en officiële websites over toerisme, erfgoed en musea. Het gesprek en de stemmen zijn door AI gegenereerd.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/nl/nl-diksmuide-1056661894-v1.mp3" length="17040277" type="audio/mpeg"/>
+      <guid isPermaLink="false">5c1f3a16-bb87-5cd0-87fb-d95cf42490eb</guid>
+      <pubDate>Mon, 07 Dec 2026 18:31:13 +0000</pubDate>
+      <itunes:duration>00:17:37</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Turnhout reisgids &amp; geschiedenis | Waar Monopoly en Uno vandaan komen</title>
       <link>https://wanderingcities.com/nl/belgium/turnhout/</link>
