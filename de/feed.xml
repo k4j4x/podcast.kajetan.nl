@@ -14,7 +14,7 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-de-3000.jpg"/>
-    <lastBuildDate>Mon, 07 Dec 2026 04:59:30 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 05:31:09 +0000</lastBuildDate>
     <item>
       <title>Spa Reiseführer &amp; Geschichte | Als ein Ardennendorf Wellness erfand</title>
       <link>https://wanderingcities.com/de/belgium/spa/</link>
@@ -155,10 +155,10 @@ Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites 
 Andere Sprachen und mehr über Durbuy: https://wanderingcities.com/de/belgium/durbuy/
 
 Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</itunes:summary>
-      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/de/de-durbuy-1056196256-v1.mp3" length="22902716" type="audio/mpeg"/>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/de/de-durbuy-1056196256-v2.mp3" length="22075157" type="audio/mpeg"/>
       <guid isPermaLink="false">e2c69fe3-a4fc-5313-a4c3-0731a78f00ab</guid>
       <pubDate>Fri, 04 Dec 2026 16:30:53 +0000</pubDate>
-      <itunes:duration>00:23:44</itunes:duration>
+      <itunes:duration>00:22:52</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
