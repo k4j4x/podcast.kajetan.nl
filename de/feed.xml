@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-de-3000.jpg"/>
-    <lastBuildDate>Mon, 07 Dec 2026 11:15:10 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 16:31:32 +0000</lastBuildDate>
+    <item>
+      <title>Turnhout Reiseführer &amp; Geschichte | Wo Monopoly und Uno herkommen</title>
+      <link>https://wanderingcities.com/de/belgium/turnhout/</link>
+      <description>Turnhout, in Belgien, erleuchtet an Heiligabend den ganzen historischen Beginenhof nicht mit elektrischen Laternen, sondern mit Tausenden echter Kerzen. 1826 druckte Peter Josef Brepols hier die allerersten Spielkarten, und heute gilt die Stadt als Welthauptstadt der Spielkarten. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
+
+Andere Sprachen und mehr über Turnhout: https://wanderingcities.com/de/belgium/turnhout/
+
+Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</description>
+      <itunes:summary>Turnhout, in Belgien, erleuchtet an Heiligabend den ganzen historischen Beginenhof nicht mit elektrischen Laternen, sondern mit Tausenden echter Kerzen. 1826 druckte Peter Josef Brepols hier die allerersten Spielkarten, und heute gilt die Stadt als Welthauptstadt der Spielkarten. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
+
+Andere Sprachen und mehr über Turnhout: https://wanderingcities.com/de/belgium/turnhout/
+
+Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/de/de-turnhout-1056378407-v1.mp3" length="19086331" type="audio/mpeg"/>
+      <guid isPermaLink="false">989adbed-33ea-57cb-a35b-47b87f1224aa</guid>
+      <pubDate>Mon, 07 Dec 2026 16:30:42 +0000</pubDate>
+      <itunes:duration>00:19:45</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Spa Reiseführer &amp; Geschichte | Als ein Ardennendorf Wellness erfand</title>
       <link>https://wanderingcities.com/de/belgium/spa/</link>
