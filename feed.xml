@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-3000.jpg"/>
-    <lastBuildDate>Mon, 07 Dec 2026 17:58:51 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 18:01:40 +0000</lastBuildDate>
+    <item>
+      <title>Diksmuide Travel Guide &amp; History | Reborn from Flooded Polders</title>
+      <link>https://wanderingcities.com/belgium/diksmuide/?lang=en</link>
+      <description>Diksmuide, in Belgium, earned the nickname the butter city, but its defenders later opened the coastal floodgates at high tide and let the North Sea flood their own land to stop the German army. In 1327, the Russian city of Novgorod fined merchants for faking Diksmuide cloth. Listen to the full episode for more stories and tips on what to see.
+
+Other languages and more about Diksmuide: https://wanderingcities.com/belgium/diksmuide/?lang=en
+
+Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, heritage and museum websites. The conversation and voices are AI-generated.</description>
+      <itunes:summary>Diksmuide, in Belgium, earned the nickname the butter city, but its defenders later opened the coastal floodgates at high tide and let the North Sea flood their own land to stop the German army. In 1327, the Russian city of Novgorod fined merchants for faking Diksmuide cloth. Listen to the full episode for more stories and tips on what to see.
+
+Other languages and more about Diksmuide: https://wanderingcities.com/belgium/diksmuide/?lang=en
+
+Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, heritage and museum websites. The conversation and voices are AI-generated.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/wandering-cities-diksmuide-1056661894-v1.mp3" length="20433730" type="audio/mpeg"/>
+      <guid isPermaLink="false">a8bf78f1-2f2a-569c-9b9a-2ace38d0ace0</guid>
+      <pubDate>Mon, 07 Dec 2026 18:01:40 +0000</pubDate>
+      <itunes:duration>00:21:07</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Turnhout Travel Guide &amp; History | Where Monopoly and Uno Come from</title>
       <link>https://wanderingcities.com/belgium/turnhout/?lang=en</link>
