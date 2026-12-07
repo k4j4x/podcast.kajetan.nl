@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-3000.jpg"/>
-    <lastBuildDate>Mon, 07 Dec 2026 19:01:20 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 19:30:45 +0000</lastBuildDate>
+    <item>
+      <title>Heuvelland Travel Guide &amp; History | Nineteen Mines Under Quiet Hills</title>
+      <link>https://wanderingcities.com/belgium/heuvelland/?lang=en</link>
+      <description>Heuvelland, in Belgium, has a quiet tree-lined pond called the Pool of Peace that is really a crater, 129 metres wide, left by an underground mine. On 7 June 1917 the British set off 19 mines at once, and a curate said it felt like a real earthquake lasting more than a minute. Listen to the full episode for more stories and tips on what to see.
+
+Other languages and more about Heuvelland: https://wanderingcities.com/belgium/heuvelland/?lang=en
+
+Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, heritage and museum websites. The conversation and voices are AI-generated.</description>
+      <itunes:summary>Heuvelland, in Belgium, has a quiet tree-lined pond called the Pool of Peace that is really a crater, 129 metres wide, left by an underground mine. On 7 June 1917 the British set off 19 mines at once, and a curate said it felt like a real earthquake lasting more than a minute. Listen to the full episode for more stories and tips on what to see.
+
+Other languages and more about Heuvelland: https://wanderingcities.com/belgium/heuvelland/?lang=en
+
+Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, heritage and museum websites. The conversation and voices are AI-generated.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/wandering-cities-heuvelland-1528999918-v1.mp3" length="20279091" type="audio/mpeg"/>
+      <guid isPermaLink="false">21c23bab-f284-5846-961d-01eafabaa58e</guid>
+      <pubDate>Mon, 07 Dec 2026 19:30:45 +0000</pubDate>
+      <itunes:duration>00:20:58</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Diksmuide Travel Guide &amp; History | Reborn from Flooded Polders</title>
       <link>https://wanderingcities.com/belgium/diksmuide/?lang=en</link>
