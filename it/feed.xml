@@ -14,7 +14,7 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-it-3000.jpg"/>
-    <lastBuildDate>Mon, 07 Dec 2026 05:31:10 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 05:35:24 +0000</lastBuildDate>
     <item>
       <title>Nieuwpoort: guida di viaggio e storia | Quando il mare fermò un esercito</title>
       <link>https://wanderingcities.com/it/belgium/nieuwpoort/</link>
@@ -134,10 +134,10 @@ Fonti, tra le altre: Wikipedia e Wikivoyage (CC BY-SA 4.0) e siti ufficiali di t
 Altre lingue e altro su Durbuy: https://wanderingcities.com/it/belgium/durbuy/
 
 Fonti, tra le altre: Wikipedia e Wikivoyage (CC BY-SA 4.0) e siti ufficiali di turismo, patrimonio e musei. La conversazione e le voci sono generate dall'IA.</itunes:summary>
-      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/it/it-durbuy-1056196256-v1.mp3" length="23319051" type="audio/mpeg"/>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/it/it-durbuy-1056196256-v2.mp3" length="27336057" type="audio/mpeg"/>
       <guid isPermaLink="false">7494cabf-a652-50ef-a549-577c5df5c958</guid>
       <pubDate>Fri, 04 Dec 2026 17:30:51 +0000</pubDate>
-      <itunes:duration>00:24:10</itunes:duration>
+      <itunes:duration>00:28:21</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>

@@ -14,7 +14,7 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-3000.jpg"/>
-    <lastBuildDate>Mon, 07 Dec 2026 05:31:08 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 05:35:22 +0000</lastBuildDate>
     <item>
       <title>Spa Travel Guide &amp; History | The Town That Invented Wellness</title>
       <link>https://wanderingcities.com/belgium/spa/?lang=en</link>
@@ -155,10 +155,10 @@ Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, he
 Other languages and more about Durbuy: https://wanderingcities.com/belgium/durbuy/?lang=en
 
 Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, heritage and museum websites. The conversation and voices are AI-generated.</itunes:summary>
-      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/wandering-cities-durbuy-1056196256-v1.mp3" length="20483050" type="audio/mpeg"/>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/wandering-cities-durbuy-1056196256-v2.mp3" length="22497613" type="audio/mpeg"/>
       <guid isPermaLink="false">1423e135-9f31-5769-9d84-7b24c44dbe5d</guid>
       <pubDate>Fri, 04 Dec 2026 16:00:46 +0000</pubDate>
-      <itunes:duration>00:21:10</itunes:duration>
+      <itunes:duration>00:23:16</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>

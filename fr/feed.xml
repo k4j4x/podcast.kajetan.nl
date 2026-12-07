@@ -14,7 +14,7 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-fr-3000.jpg"/>
-    <lastBuildDate>Mon, 07 Dec 2026 05:31:09 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 05:35:23 +0000</lastBuildDate>
     <item>
       <title>Spa : guide de voyage et histoire | Du hameau ardennais au mot mondial</title>
       <link>https://wanderingcities.com/fr/belgium/spa/</link>
@@ -155,10 +155,10 @@ Sources, entre autres : Wikipédia et Wikivoyage (CC BY-SA 4.0) ainsi que les si
 Autres langues et plus sur Durbuy : https://wanderingcities.com/fr/belgium/durbuy/
 
 Sources, entre autres : Wikipédia et Wikivoyage (CC BY-SA 4.0) ainsi que les sites officiels du tourisme, du patrimoine et des musées. La conversation et les voix sont générées par IA.</itunes:summary>
-      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/fr/fr-durbuy-1056196256-v1.mp3" length="13614463" type="audio/mpeg"/>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/fr/fr-durbuy-1056196256-v2.mp3" length="17368155" type="audio/mpeg"/>
       <guid isPermaLink="false">2f831d1a-bbd0-556c-8f6e-c8b86a23ceae</guid>
       <pubDate>Fri, 04 Dec 2026 17:02:29 +0000</pubDate>
-      <itunes:duration>00:14:03</itunes:duration>
+      <itunes:duration>00:17:58</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
@@ -176,10 +176,10 @@ Sources, entre autres : Wikipédia et Wikivoyage (CC BY-SA 4.0) ainsi que les si
 Autres langues et plus sur De Haan : https://wanderingcities.com/fr/belgium/de-haan/
 
 Sources, entre autres : Wikipédia et Wikivoyage (CC BY-SA 4.0) ainsi que les sites officiels du tourisme, du patrimoine et des musées. La conversation et les voix sont générées par IA.</itunes:summary>
-      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/fr/fr-de-haan-1056930293-v1.mp3" length="12886788" type="audio/mpeg"/>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/fr/fr-de-haan-1056930293-v2.mp3" length="14839494" type="audio/mpeg"/>
       <guid isPermaLink="false">0d0af28e-3d45-5511-8c26-55b8df3c5da8</guid>
       <pubDate>Fri, 04 Dec 2026 15:31:18 +0000</pubDate>
-      <itunes:duration>00:13:18</itunes:duration>
+      <itunes:duration>00:15:20</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
