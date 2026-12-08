@@ -14,7 +14,7 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-de-3000.jpg"/>
-    <lastBuildDate>Tue, 08 Dec 2026 04:45:56 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 05:35:24 +0000</lastBuildDate>
     <item>
       <title>Diksmuide Reiseführer &amp; Geschichte | Aus gefluteten Poldern neu gebaut</title>
       <link>https://wanderingcities.com/de/belgium/diksmuide/</link>
@@ -71,10 +71,10 @@ Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites 
 Andere Sprachen und mehr über Spa: https://wanderingcities.com/de/belgium/spa/
 
 Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</itunes:summary>
-      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/de/de-spa-1056521041-v1.mp3" length="20758171" type="audio/mpeg"/>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/de/de-spa-1056521041-v2.mp3" length="21508408" type="audio/mpeg"/>
       <guid isPermaLink="false">dbaa4001-8cb8-53fa-b4e5-701647bd01c8</guid>
       <pubDate>Sun, 06 Dec 2026 18:00:46 +0000</pubDate>
-      <itunes:duration>00:21:30</itunes:duration>
+      <itunes:duration>00:22:17</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
@@ -92,10 +92,10 @@ Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites 
 Andere Sprachen und mehr über Eupen: https://wanderingcities.com/de/belgium/eupen/
 
 Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</itunes:summary>
-      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/de/de-eupen-1056584006-v1.mp3" length="21543937" type="audio/mpeg"/>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/de/de-eupen-1056584006-v2.mp3" length="22995091" type="audio/mpeg"/>
       <guid isPermaLink="false">64145aaf-482f-53af-a2af-06aa0b5e841c</guid>
       <pubDate>Sun, 06 Dec 2026 16:00:48 +0000</pubDate>
-      <itunes:duration>00:22:19</itunes:duration>
+      <itunes:duration>00:23:50</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
