@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-es-3000.jpg"/>
-    <lastBuildDate>Tue, 08 Dec 2026 19:01:16 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 19:31:39 +0000</lastBuildDate>
+    <item>
+      <title>Bouillon: guía de viaje e historia | Un castillo empeñado por Jerusalén</title>
+      <link>https://wanderingcities.com/es/belgium/bouillon/</link>
+      <description>Bouillon, en Bélgica, vio en mayo de 1940 a la caballería francesa cargar a caballo por un bosque denso contra los tanques de Guderian. En 1095, Godofredo empeñó su castillo y su ducado al príncipe obispo de Lieja por tres marcos de oro y 13 de plata para la cruzada, y nunca volvió. Escucha el episodio completo para más historias y consejos sobre qué ver.
+
+Otros idiomas y más sobre Bouillon: https://wanderingcities.com/es/belgium/bouillon/
+
+Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de turismo, patrimonio y museos. La conversación y las voces están generadas por IA.</description>
+      <itunes:summary>Bouillon, en Bélgica, vio en mayo de 1940 a la caballería francesa cargar a caballo por un bosque denso contra los tanques de Guderian. En 1095, Godofredo empeñó su castillo y su ducado al príncipe obispo de Lieja por tres marcos de oro y 13 de plata para la cruzada, y nunca volvió. Escucha el episodio completo para más historias y consejos sobre qué ver.
+
+Otros idiomas y más sobre Bouillon: https://wanderingcities.com/es/belgium/bouillon/
+
+Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de turismo, patrimonio y museos. La conversación y las voces están generadas por IA.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/es/es-bouillon-1528999916-v1.mp3" length="22346576" type="audio/mpeg"/>
+      <guid isPermaLink="false">287ab378-1247-5947-af71-d2941976afca</guid>
+      <pubDate>Tue, 08 Dec 2026 19:30:48 +0000</pubDate>
+      <itunes:duration>00:23:09</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Heuvelland: guía de viaje e historia | De trincheras alemanas a viñedos</title>
       <link>https://wanderingcities.com/es/belgium/heuvelland/</link>
