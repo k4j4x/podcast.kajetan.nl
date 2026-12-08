@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-de-3000.jpg"/>
-    <lastBuildDate>Tue, 08 Dec 2026 16:31:44 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 17:00:51 +0000</lastBuildDate>
+    <item>
+      <title>Heuvelland Reiseführer &amp; Geschichte | Sprengstoff tief unter den Reben</title>
+      <link>https://wanderingcities.com/de/belgium/heuvelland/</link>
+      <description>Heuvelland, in Belgien, birgt im Kemmelberg unter einem Kriegsdenkmal einen geheimen Bunker aus dem Kalten Krieg, heute ein Museum mit Lagekarten und Uniformen. Am 17. Juli 1955 zündete ein Blitz über alte Zünderkabel eine britische Mine aus dem Ersten Weltkrieg – zurück blieben ein Krater und ein paar tote Kühe. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
+
+Andere Sprachen und mehr über Heuvelland: https://wanderingcities.com/de/belgium/heuvelland/
+
+Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</description>
+      <itunes:summary>Heuvelland, in Belgien, birgt im Kemmelberg unter einem Kriegsdenkmal einen geheimen Bunker aus dem Kalten Krieg, heute ein Museum mit Lagekarten und Uniformen. Am 17. Juli 1955 zündete ein Blitz über alte Zünderkabel eine britische Mine aus dem Ersten Weltkrieg – zurück blieben ein Krater und ein paar tote Kühe. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
+
+Andere Sprachen und mehr über Heuvelland: https://wanderingcities.com/de/belgium/heuvelland/
+
+Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/de/de-heuvelland-1528999918-v1.mp3" length="22614334" type="audio/mpeg"/>
+      <guid isPermaLink="false">125a521d-21c0-50ce-919e-cf8f7b7a3a38</guid>
+      <pubDate>Tue, 08 Dec 2026 17:00:50 +0000</pubDate>
+      <itunes:duration>00:23:26</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Damme Reiseführer &amp; Geschichte | Als der Welthafen im Sand versank</title>
       <link>https://wanderingcities.com/de/belgium/damme/</link>
