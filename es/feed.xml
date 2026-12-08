@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-es-3000.jpg"/>
-    <lastBuildDate>Tue, 08 Dec 2026 17:30:53 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 18:03:07 +0000</lastBuildDate>
+    <item>
+      <title>Heuvelland: guía de viaje e historia | De trincheras alemanas a viñedos</title>
+      <link>https://wanderingcities.com/es/belgium/heuvelland/</link>
+      <description>Heuvelland, en Bélgica, guarda túneles que mineros británicos excavaron tumbados boca arriba sobre una tabla inclinada, clavando con las piernas una especie de pala en la arcilla azul para no hacer ruido. En julio de 1955, un rayo detonó una de las minas del grupo Bird Cage que los británicos habían dejado sin explotar. Escucha el episodio completo para más historias y consejos sobre qué ver.
+
+Otros idiomas y más sobre Heuvelland: https://wanderingcities.com/es/belgium/heuvelland/
+
+Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de turismo, patrimonio y museos. La conversación y las voces están generadas por IA.</description>
+      <itunes:summary>Heuvelland, en Bélgica, guarda túneles que mineros británicos excavaron tumbados boca arriba sobre una tabla inclinada, clavando con las piernas una especie de pala en la arcilla azul para no hacer ruido. En julio de 1955, un rayo detonó una de las minas del grupo Bird Cage que los británicos habían dejado sin explotar. Escucha el episodio completo para más historias y consejos sobre qué ver.
+
+Otros idiomas y más sobre Heuvelland: https://wanderingcities.com/es/belgium/heuvelland/
+
+Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de turismo, patrimonio y museos. La conversación y las voces están generadas por IA.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/es/es-heuvelland-1528999918-v1.mp3" length="23207572" type="audio/mpeg"/>
+      <guid isPermaLink="false">aa0eb804-57d1-5b9a-aca9-6b8452fa3c28</guid>
+      <pubDate>Tue, 08 Dec 2026 18:01:47 +0000</pubDate>
+      <itunes:duration>00:24:03</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Damme: guía de viaje e historia | El puerto que cambió barcos por libros</title>
       <link>https://wanderingcities.com/es/belgium/damme/</link>
