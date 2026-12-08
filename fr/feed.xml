@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-fr-3000.jpg"/>
-    <lastBuildDate>Tue, 08 Dec 2026 15:31:35 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 16:01:19 +0000</lastBuildDate>
+    <item>
+      <title>Damme : guide de voyage et histoire | Quand Bruges a perdu son avant-port</title>
+      <link>https://wanderingcities.com/fr/belgium/damme/</link>
+      <description>Damme, en Belgique, garde sur son blason rouge et blanc un chien noir : selon la légende, les habitants l'auraient abattu puis utilisé pour colmater une brèche dans la digue. En 1213, une flotte anglaise y a capturé des navires français et emporté de l'or, de l'argent, des tonneaux de vin et du bacon. Écoutez l'épisode complet pour plus d'histoires et de conseils sur ce qu'il faut voir.
+
+Autres langues et plus sur Damme : https://wanderingcities.com/fr/belgium/damme/
+
+Sources, entre autres : Wikipédia et Wikivoyage (CC BY-SA 4.0) ainsi que les sites officiels du tourisme, du patrimoine et des musées. La conversation et les voix sont générées par IA.</description>
+      <itunes:summary>Damme, en Belgique, garde sur son blason rouge et blanc un chien noir : selon la légende, les habitants l'auraient abattu puis utilisé pour colmater une brèche dans la digue. En 1213, une flotte anglaise y a capturé des navires français et emporté de l'or, de l'argent, des tonneaux de vin et du bacon. Écoutez l'épisode complet pour plus d'histoires et de conseils sur ce qu'il faut voir.
+
+Autres langues et plus sur Damme : https://wanderingcities.com/fr/belgium/damme/
+
+Sources, entre autres : Wikipédia et Wikivoyage (CC BY-SA 4.0) ainsi que les sites officiels du tourisme, du patrimoine et des musées. La conversation et les voix sont générées par IA.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/fr/fr-damme-1056742472-v1.mp3" length="15323000" type="audio/mpeg"/>
+      <guid isPermaLink="false">d7bb8981-0acf-50bc-806a-a5a9db7f359d</guid>
+      <pubDate>Tue, 08 Dec 2026 16:00:35 +0000</pubDate>
+      <itunes:duration>00:15:50</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Dixmude : guide de voyage et histoire | Une cité médiévale née des ruines</title>
       <link>https://wanderingcities.com/fr/belgium/diksmuide/</link>
