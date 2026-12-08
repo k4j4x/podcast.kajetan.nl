@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-es-3000.jpg"/>
-    <lastBuildDate>Tue, 08 Dec 2026 16:01:20 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 16:31:45 +0000</lastBuildDate>
+    <item>
+      <title>Damme: guía de viaje e historia | El puerto que cambió barcos por libros</title>
+      <link>https://wanderingcities.com/es/belgium/damme/</link>
+      <description>Damme, en Bélgica, tiene la leyenda de un perro diabólico que, en una noche de tormenta, los vecinos mataron para taponar con su cadáver una brecha del dique. En 1134, una tormenta rompió las dunas de la costa flamenca y abrió el Zwin, un canal que dio a Brujas salida casi directa al mar. Escucha el episodio completo para más historias y consejos sobre qué ver.
+
+Otros idiomas y más sobre Damme: https://wanderingcities.com/es/belgium/damme/
+
+Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de turismo, patrimonio y museos. La conversación y las voces están generadas por IA.</description>
+      <itunes:summary>Damme, en Bélgica, tiene la leyenda de un perro diabólico que, en una noche de tormenta, los vecinos mataron para taponar con su cadáver una brecha del dique. En 1134, una tormenta rompió las dunas de la costa flamenca y abrió el Zwin, un canal que dio a Brujas salida casi directa al mar. Escucha el episodio completo para más historias y consejos sobre qué ver.
+
+Otros idiomas y más sobre Damme: https://wanderingcities.com/es/belgium/damme/
+
+Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de turismo, patrimonio y museos. La conversación y las voces están generadas por IA.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/es/es-damme-1056742472-v1.mp3" length="24354454" type="audio/mpeg"/>
+      <guid isPermaLink="false">c8990152-e189-5638-aca0-fe3df6d5bb47</guid>
+      <pubDate>Tue, 08 Dec 2026 16:30:58 +0000</pubDate>
+      <itunes:duration>00:25:14</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Diksmuide: guía de viaje e historia | La ciudad borrada que volvió a nacer</title>
       <link>https://wanderingcities.com/es/belgium/diksmuide/</link>
