@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-de-3000.jpg"/>
-    <lastBuildDate>Tue, 08 Dec 2026 18:03:06 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 18:31:35 +0000</lastBuildDate>
+    <item>
+      <title>Bouillon Reiseführer &amp; Geschichte | Achtzehn Monate eigene Republik</title>
+      <link>https://wanderingcities.com/de/belgium/bouillon/</link>
+      <description>Bouillon, in Belgien: Gottfried von Bouillon verkaufte seine Burg für 3 Mark Gold und 1300 Mark Silber, um seinen ersten Kreuzzug zu bezahlen, mit dem Recht, sie zum selben Preis zurückzukaufen. 1794 riefen die Bürger von Bouillon im Chaos der Französischen Revolution eine eigene Republik aus, die nach 18 Monaten von Frankreich annektiert wurde. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
+
+Andere Sprachen und mehr über Bouillon: https://wanderingcities.com/de/belgium/bouillon/
+
+Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</description>
+      <itunes:summary>Bouillon, in Belgien: Gottfried von Bouillon verkaufte seine Burg für 3 Mark Gold und 1300 Mark Silber, um seinen ersten Kreuzzug zu bezahlen, mit dem Recht, sie zum selben Preis zurückzukaufen. 1794 riefen die Bürger von Bouillon im Chaos der Französischen Revolution eine eigene Republik aus, die nach 18 Monaten von Frankreich annektiert wurde. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
+
+Andere Sprachen und mehr über Bouillon: https://wanderingcities.com/de/belgium/bouillon/
+
+Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/de/de-bouillon-1528999916-v1.mp3" length="22921946" type="audio/mpeg"/>
+      <guid isPermaLink="false">8e8d3e87-504e-5fb4-9c37-33a4f41a5856</guid>
+      <pubDate>Tue, 08 Dec 2026 18:30:49 +0000</pubDate>
+      <itunes:duration>00:23:45</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Heuvelland Reiseführer &amp; Geschichte | Sprengstoff tief unter den Reben</title>
       <link>https://wanderingcities.com/de/belgium/heuvelland/</link>
