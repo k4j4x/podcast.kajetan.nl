@@ -4,7 +4,7 @@
 
 Episodes, texts and transcripts are made with AI from cited sources (Wikipedia, Wikivoyage and official tourism, heritage and museum websites) and checked against those sources. The conversation and voices are AI-generated.
 
-Currently 137 cities, 813 episodes, 129 city maps. Each city has:
+Currently 137 cities, 815 episodes, 129 city maps. Each city has:
 - a start screen (the guide): /<country>/<city>/
 - a map of its highlights with photos and directions (most cities): /<country>/<city>/map/
 - phrases, customs and food for visitors, per country: /<country>/phrases/, /<country>/customs/, /<country>/food/

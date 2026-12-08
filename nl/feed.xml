@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-nl-3000.jpg"/>
-    <lastBuildDate>Tue, 08 Dec 2026 18:31:35 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 19:01:16 +0000</lastBuildDate>
+    <item>
+      <title>Bouillon reisgids &amp; geschiedenis | Verpand voor de Eerste Kruistocht</title>
+      <link>https://wanderingcities.com/nl/belgium/bouillon/</link>
+      <description>Bouillon, in België, is waar Godfried van Bouillon in 1096 zijn kasteel als onderpand naar de prins-bisschop van Luik bracht, voor zo'n 300 kilo zilver en een handvol goudstaven. In mei 1940 trok de Duitse generaal Heinz Guderian met zijn tanks door Bouillon en maakte hij hotel Panorama tot zijn hoofdkwartier. Luister de hele aflevering voor meer verhalen en tips over wat je moet zien.
+
+Andere talen en meer over Bouillon: https://wanderingcities.com/nl/belgium/bouillon/
+
+Bronnen o.a. Wikipedia en Wikivoyage (CC BY-SA 4.0) en officiële websites over toerisme, erfgoed en musea. Het gesprek en de stemmen zijn door AI gegenereerd.</description>
+      <itunes:summary>Bouillon, in België, is waar Godfried van Bouillon in 1096 zijn kasteel als onderpand naar de prins-bisschop van Luik bracht, voor zo'n 300 kilo zilver en een handvol goudstaven. In mei 1940 trok de Duitse generaal Heinz Guderian met zijn tanks door Bouillon en maakte hij hotel Panorama tot zijn hoofdkwartier. Luister de hele aflevering voor meer verhalen en tips over wat je moet zien.
+
+Andere talen en meer over Bouillon: https://wanderingcities.com/nl/belgium/bouillon/
+
+Bronnen o.a. Wikipedia en Wikivoyage (CC BY-SA 4.0) en officiële websites over toerisme, erfgoed en musea. Het gesprek en de stemmen zijn door AI gegenereerd.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/nl/nl-bouillon-1528999916-v1.mp3" length="18395294" type="audio/mpeg"/>
+      <guid isPermaLink="false">353beed4-7a03-54bd-b717-3d536d5ee6a0</guid>
+      <pubDate>Tue, 08 Dec 2026 19:01:15 +0000</pubDate>
+      <itunes:duration>00:19:02</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Heuvelland reisgids &amp; geschiedenis | Ondergrondse mijnen en massagraven</title>
       <link>https://wanderingcities.com/nl/belgium/heuvelland/</link>

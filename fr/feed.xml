@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-fr-3000.jpg"/>
-    <lastBuildDate>Tue, 08 Dec 2026 18:31:35 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 19:01:16 +0000</lastBuildDate>
+    <item>
+      <title>Bouillon : guide de voyage et histoire | Un château vendu pour la croisade</title>
+      <link>https://wanderingcities.com/fr/belgium/bouillon/</link>
+      <description>Bouillon, en Belgique, a été vendue par son seigneur pour environ 300 kg d'argent et un lingot d'or d'un demi-kilo, afin de financer la première croisade. En 1794, l'assemblée du peuple du petit duché proclame la république : pendant 18 mois, Bouillon est indépendante, avant l'annexion par la France. Écoutez l'épisode complet pour plus d'histoires et de conseils sur ce qu'il faut voir.
+
+Autres langues et plus sur Bouillon : https://wanderingcities.com/fr/belgium/bouillon/
+
+Sources, entre autres : Wikipédia et Wikivoyage (CC BY-SA 4.0) ainsi que les sites officiels du tourisme, du patrimoine et des musées. La conversation et les voix sont générées par IA.</description>
+      <itunes:summary>Bouillon, en Belgique, a été vendue par son seigneur pour environ 300 kg d'argent et un lingot d'or d'un demi-kilo, afin de financer la première croisade. En 1794, l'assemblée du peuple du petit duché proclame la république : pendant 18 mois, Bouillon est indépendante, avant l'annexion par la France. Écoutez l'épisode complet pour plus d'histoires et de conseils sur ce qu'il faut voir.
+
+Autres langues et plus sur Bouillon : https://wanderingcities.com/fr/belgium/bouillon/
+
+Sources, entre autres : Wikipédia et Wikivoyage (CC BY-SA 4.0) ainsi que les sites officiels du tourisme, du patrimoine et des musées. La conversation et les voix sont générées par IA.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/fr/fr-bouillon-1528999916-v1.mp3" length="15415029" type="audio/mpeg"/>
+      <guid isPermaLink="false">adc70e28-c58a-5f0e-9c40-af02798a4f37</guid>
+      <pubDate>Tue, 08 Dec 2026 19:00:35 +0000</pubDate>
+      <itunes:duration>00:15:56</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Heuvelland : guide de voyage et histoire | Des tranchées aux vignobles flamands</title>
       <link>https://wanderingcities.com/fr/belgium/heuvelland/</link>
