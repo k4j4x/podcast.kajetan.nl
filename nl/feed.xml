@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-nl-3000.jpg"/>
-    <lastBuildDate>Tue, 08 Dec 2026 17:00:51 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 17:30:52 +0000</lastBuildDate>
+    <item>
+      <title>Heuvelland reisgids &amp; geschiedenis | Ondergrondse mijnen en massagraven</title>
+      <link>https://wanderingcities.com/nl/belgium/heuvelland/</link>
+      <description>Heuvelland, in België, verstopt een commandobunker uit de Koude Oorlog in de flank van de Kemmelberg, achter een onopvallend plattelandshuisje waar fietsers zo voorbijrijden. In juli 1955 sloeg de bliksem in op een elektriciteitspaal, waardoor een van de Britse mijnen bij Ploegsteert, in 1917 bewust niet opgeblazen, alsnog ontplofte. Luister de hele aflevering voor meer verhalen en tips over wat je moet zien.
+
+Andere talen en meer over Heuvelland: https://wanderingcities.com/nl/belgium/heuvelland/
+
+Bronnen o.a. Wikipedia en Wikivoyage (CC BY-SA 4.0) en officiële websites over toerisme, erfgoed en musea. Het gesprek en de stemmen zijn door AI gegenereerd.</description>
+      <itunes:summary>Heuvelland, in België, verstopt een commandobunker uit de Koude Oorlog in de flank van de Kemmelberg, achter een onopvallend plattelandshuisje waar fietsers zo voorbijrijden. In juli 1955 sloeg de bliksem in op een elektriciteitspaal, waardoor een van de Britse mijnen bij Ploegsteert, in 1917 bewust niet opgeblazen, alsnog ontplofte. Luister de hele aflevering voor meer verhalen en tips over wat je moet zien.
+
+Andere talen en meer over Heuvelland: https://wanderingcities.com/nl/belgium/heuvelland/
+
+Bronnen o.a. Wikipedia en Wikivoyage (CC BY-SA 4.0) en officiële websites over toerisme, erfgoed en musea. Het gesprek en de stemmen zijn door AI gegenereerd.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/nl/nl-heuvelland-1528999918-v1.mp3" length="24213707" type="audio/mpeg"/>
+      <guid isPermaLink="false">b39693d4-1a71-5349-a640-94162e59cc47</guid>
+      <pubDate>Tue, 08 Dec 2026 17:30:51 +0000</pubDate>
+      <itunes:duration>00:25:06</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Damme reisgids &amp; geschiedenis | Toen een wereldhaven verzandde</title>
       <link>https://wanderingcities.com/nl/belgium/damme/</link>
