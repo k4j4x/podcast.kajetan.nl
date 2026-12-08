@@ -14,10 +14,11 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-fr-3000.jpg"/>
-    <lastBuildDate>Tue, 08 Dec 2026 03:04:18 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 04:45:57 +0000</lastBuildDate>
     <item>
       <title>Dixmude : guide de voyage et histoire | Une cité médiévale née des ruines</title>
       <link>https://wanderingcities.com/fr/belgium/diksmuide/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/diksmuide/transcript-fr.txt" type="text/plain" language="fr"/>
       <description>Dixmude, en Belgique : on passe sous la Paxport, la porte de la paix, bâtie avec les blocs de béton brisés de la première tour de l'Iser, dynamitée. En octobre 1914, les écluses de Newport sont ouvertes à marée haute : l'eau de mer remonte l'Iser, inonde les polders et bloque le front pendant quatre ans. Écoutez l'épisode complet pour plus d'histoires et de conseils sur ce qu'il faut voir.
 
 Autres langues et plus sur Diksmuide : https://wanderingcities.com/fr/belgium/diksmuide/
@@ -38,6 +39,7 @@ Sources, entre autres : Wikipédia et Wikivoyage (CC BY-SA 4.0) ainsi que les si
     <item>
       <title>Turnhout : guide de voyage et histoire | D'où viennent Monopoly et Uno</title>
       <link>https://wanderingcities.com/fr/belgium/turnhout/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/turnhout/transcript-fr.txt" type="text/plain" language="fr"/>
       <description>Turnhout, en Belgique, compte 42 géants de procession, dont 12 inspirés des cartes à jouer : un valet de pique ou une reine de cœur de 4 mètres qui dansent sur la grand-place. En 1826, Brepols, ancien apprenti d'un imprimeur exécuté pour ses pamphlets, y lance l'impression des premières cartes à jouer. Écoutez l'épisode complet pour plus d'histoires et de conseils sur ce qu'il faut voir.
 
 Autres langues et plus sur Turnhout : https://wanderingcities.com/fr/belgium/turnhout/

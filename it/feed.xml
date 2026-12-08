@@ -14,10 +14,11 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-it-3000.jpg"/>
-    <lastBuildDate>Tue, 08 Dec 2026 03:04:19 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 04:45:57 +0000</lastBuildDate>
     <item>
       <title>Diksmuide: guida di viaggio e storia | Dalle trincee alla Città del Burro</title>
       <link>https://wanderingcities.com/it/belgium/diksmuide/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/diksmuide/transcript-it.txt" type="text/plain" language="it"/>
       <description>Diksmuide, in Belgio, oggi chiamata Butterstad, la città del burro, nel 1914 allagò di proposito le proprie case e i propri campi per fermare l'avanzata tedesca. Nel 1946 la torre dell'Iser, monumento alla pace, fu fatta saltare con la dinamite; negli anni 50 le sue macerie entrarono nella nuova Porta della Pace. Ascolta l'episodio completo per altre storie e consigli su cosa vedere.
 
 Altre lingue e altro su Diksmuide: https://wanderingcities.com/it/belgium/diksmuide/
@@ -38,6 +39,7 @@ Fonti, tra le altre: Wikipedia e Wikivoyage (CC BY-SA 4.0) e siti ufficiali di t
     <item>
       <title>Turnhout: guida di viaggio e storia | Da dove vengono Monopoly e Uno</title>
       <link>https://wanderingcities.com/it/belgium/turnhout/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/turnhout/transcript-it.txt" type="text/plain" language="it"/>
       <description>Turnhout, in Belgio, deve il soprannome di "estintori di zanzare" a una sera in cui i cittadini videro una nuvola scura sulla torre della St Peters Kerk, corsero con i secchi d'acqua e capirono che era uno sciame di zanzare. Il mercato del sabato mattina sulla Grote Markt si tiene ininterrottamente dal 1338. Ascolta l'episodio completo per altre storie e consigli su cosa vedere.
 
 Altre lingue e altro su Turnhout: https://wanderingcities.com/it/belgium/turnhout/

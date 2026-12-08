@@ -14,10 +14,11 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-de-3000.jpg"/>
-    <lastBuildDate>Tue, 08 Dec 2026 03:04:18 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 04:45:56 +0000</lastBuildDate>
     <item>
       <title>Diksmuide Reiseführer &amp; Geschichte | Aus gefluteten Poldern neu gebaut</title>
       <link>https://wanderingcities.com/de/belgium/diksmuide/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/diksmuide/transcript-de.txt" type="text/plain" language="de"/>
       <description>Diksmuide, in Belgien, hat am Eiserkanal den Todesgang: Weil die Soldaten dort sofort auf Wasser stießen, bauten sie ihre Schützengräben oberirdisch aus Tausenden Sandsäcken. 1946 sprengten Unbekannte den ersten Eisertoren, nachdem er im Zweiten Weltkrieg für nationalsozialistische Aufmärsche genutzt worden war; aus seinen Trümmern entstand das Paxtor. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
 
 Andere Sprachen und mehr über Diksmuide: https://wanderingcities.com/de/belgium/diksmuide/
@@ -38,6 +39,7 @@ Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites 
     <item>
       <title>Turnhout Reiseführer &amp; Geschichte | Wo Monopoly und Uno herkommen</title>
       <link>https://wanderingcities.com/de/belgium/turnhout/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/turnhout/transcript-de.txt" type="text/plain" language="de"/>
       <description>Turnhout, in Belgien, erleuchtet an Heiligabend den ganzen historischen Beginenhof nicht mit elektrischen Laternen, sondern mit Tausenden echter Kerzen. 1826 druckte Peter Josef Brepols hier die allerersten Spielkarten, und heute gilt die Stadt als Welthauptstadt der Spielkarten. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
 
 Andere Sprachen und mehr über Turnhout: https://wanderingcities.com/de/belgium/turnhout/
