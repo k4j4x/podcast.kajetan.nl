@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-de-3000.jpg"/>
-    <lastBuildDate>Tue, 08 Dec 2026 11:15:11 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 15:31:35 +0000</lastBuildDate>
+    <item>
+      <title>Damme Reiseführer &amp; Geschichte | Als der Welthafen im Sand versank</title>
+      <link>https://wanderingcities.com/de/belgium/damme/</link>
+      <description>Damme, in Belgien, hat eine Liebfrauenkirche mit flachem Turm: Anfang des 18. Jahrhunderts ließ die verarmte Gemeinde die Turmspitze und große Teile des Kirchenschiffs abreißen. Im Jahr 1134 fräste eine Sturmflut die Fahrrinne des Zwin ins flämische Festland, und am Damm, der sie abriegelte, entstand Damme. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
+
+Andere Sprachen und mehr über Damme: https://wanderingcities.com/de/belgium/damme/
+
+Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</description>
+      <itunes:summary>Damme, in Belgien, hat eine Liebfrauenkirche mit flachem Turm: Anfang des 18. Jahrhunderts ließ die verarmte Gemeinde die Turmspitze und große Teile des Kirchenschiffs abreißen. Im Jahr 1134 fräste eine Sturmflut die Fahrrinne des Zwin ins flämische Festland, und am Damm, der sie abriegelte, entstand Damme. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
+
+Andere Sprachen und mehr über Damme: https://wanderingcities.com/de/belgium/damme/
+
+Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/de/de-damme-1056742472-v1.mp3" length="22547035" type="audio/mpeg"/>
+      <guid isPermaLink="false">2bd7ec8b-5f19-5149-8e0e-40e30507499c</guid>
+      <pubDate>Tue, 08 Dec 2026 15:30:49 +0000</pubDate>
+      <itunes:duration>00:23:22</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Diksmuide Reiseführer &amp; Geschichte | Aus gefluteten Poldern neu gebaut</title>
       <link>https://wanderingcities.com/de/belgium/diksmuide/</link>
