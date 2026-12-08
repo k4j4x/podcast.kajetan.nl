@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-fr-3000.jpg"/>
-    <lastBuildDate>Tue, 08 Dec 2026 19:31:39 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 20:00:33 +0000</lastBuildDate>
+    <item>
+      <title>Westerbork : guide de voyage et histoire | Au-delà du camp, un village vivant</title>
+      <link>https://wanderingcities.com/fr/netherlands/westerbork/</link>
+      <description>Westerbork, aux Pays-Bas, c'est un terrain d'ancien camp où 14 immenses radiotélescopes se dressent à côté de rails tordus qui pointent vers le ciel. En 1939, le gouvernement néerlandais construit ce camp pour les réfugiés juifs allemands, puis en 1942, les nazis le transforment en camp de transit. Écoutez l'épisode complet pour plus d'histoires et de conseils sur ce qu'il faut voir.
+
+Autres langues et plus sur Westerbork : https://wanderingcities.com/fr/netherlands/westerbork/
+
+Sources, entre autres : Wikipédia et Wikivoyage (CC BY-SA 4.0) ainsi que les sites officiels du tourisme, du patrimoine et des musées. La conversation et les voix sont générées par IA.</description>
+      <itunes:summary>Westerbork, aux Pays-Bas, c'est un terrain d'ancien camp où 14 immenses radiotélescopes se dressent à côté de rails tordus qui pointent vers le ciel. En 1939, le gouvernement néerlandais construit ce camp pour les réfugiés juifs allemands, puis en 1942, les nazis le transforment en camp de transit. Écoutez l'épisode complet pour plus d'histoires et de conseils sur ce qu'il faut voir.
+
+Autres langues et plus sur Westerbork : https://wanderingcities.com/fr/netherlands/westerbork/
+
+Sources, entre autres : Wikipédia et Wikivoyage (CC BY-SA 4.0) ainsi que les sites officiels du tourisme, du patrimoine et des musées. La conversation et les voix sont générées par IA.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/fr/fr-westerbork-1528999914-v1.mp3" length="14070879" type="audio/mpeg"/>
+      <guid isPermaLink="false">af5853ef-0b17-5286-8df5-916bee6de521</guid>
+      <pubDate>Tue, 08 Dec 2026 20:00:32 +0000</pubDate>
+      <itunes:duration>00:14:32</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Bouillon : guide de voyage et histoire | Un château vendu pour la croisade</title>
       <link>https://wanderingcities.com/fr/belgium/bouillon/</link>
