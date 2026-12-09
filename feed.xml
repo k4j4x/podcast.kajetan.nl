@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-3000.jpg"/>
-    <lastBuildDate>Wed, 09 Dec 2026 22:59:26 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 23:31:28 +0000</lastBuildDate>
+    <item>
+      <title>Binche Travel Guide &amp; History | Why This Wax Mask Is Patented</title>
+      <link>https://wanderingcities.com/belgium/binche/?lang=en</link>
+      <description>Binche, in Belgium, is where local men in straw-stuffed suits and wooden clogs, under towering ostrich-feather hats, pelt the crowd with blood oranges on Shrove Tuesday. In 1549, Mary of Hungary unveiled her new palace with a six-day party, including a mock siege by a thousand men before 20,000 spectators. Listen to the full episode for more stories and tips on what to see.
+
+Other languages and more about Binche: https://wanderingcities.com/belgium/binche/?lang=en
+
+Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, heritage and museum websites. The conversation and voices are AI-generated.</description>
+      <itunes:summary>Binche, in Belgium, is where local men in straw-stuffed suits and wooden clogs, under towering ostrich-feather hats, pelt the crowd with blood oranges on Shrove Tuesday. In 1549, Mary of Hungary unveiled her new palace with a six-day party, including a mock siege by a thousand men before 20,000 spectators. Listen to the full episode for more stories and tips on what to see.
+
+Other languages and more about Binche: https://wanderingcities.com/belgium/binche/?lang=en
+
+Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, heritage and museum websites. The conversation and voices are AI-generated.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/wandering-cities-binche-1056520553-v1.mp3" length="19877844" type="audio/mpeg"/>
+      <guid isPermaLink="false">64585651-0073-5ce1-903d-8a89da7ef3ec</guid>
+      <pubDate>Wed, 09 Dec 2026 23:31:28 +0000</pubDate>
+      <itunes:duration>00:20:33</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Bouillon Travel Guide &amp; History | Eighteen Months as a Mini-Republic</title>
       <link>https://wanderingcities.com/belgium/bouillon/?lang=en</link>
