@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://wanderingcities.com/</loc><lastmod>2026-12-08</lastmod></url>
-  <url><loc>https://wanderingcities.com/de/</loc><lastmod>2026-12-08</lastmod></url>
-  <url><loc>https://wanderingcities.com/nl/</loc><lastmod>2026-12-08</lastmod></url>
-  <url><loc>https://wanderingcities.com/fr/</loc><lastmod>2026-12-08</lastmod></url>
-  <url><loc>https://wanderingcities.com/es/</loc><lastmod>2026-12-08</lastmod></url>
-  <url><loc>https://wanderingcities.com/it/</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://wanderingcities.com/</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://wanderingcities.com/de/</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://wanderingcities.com/nl/</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://wanderingcities.com/fr/</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://wanderingcities.com/es/</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://wanderingcities.com/it/</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://wanderingcities.com/about/</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://wanderingcities.com/de/about/</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://wanderingcities.com/nl/about/</loc><lastmod>2026-11-29</lastmod></url>
@@ -3116,18 +3116,24 @@
   <url><loc>https://wanderingcities.com/fr/belgium/tournai/story/</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://wanderingcities.com/es/belgium/tournai/story/</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://wanderingcities.com/it/belgium/tournai/story/</loc><lastmod>2026-11-29</lastmod></url>
-  <url><loc>https://wanderingcities.com/belgium/turnhout/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://wanderingcities.com/de/belgium/turnhout/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://wanderingcities.com/nl/belgium/turnhout/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://wanderingcities.com/fr/belgium/turnhout/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://wanderingcities.com/es/belgium/turnhout/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://wanderingcities.com/it/belgium/turnhout/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://wanderingcities.com/belgium/turnhout/podcast/</loc><lastmod>2026-12-08</lastmod></url>
-  <url><loc>https://wanderingcities.com/de/belgium/turnhout/podcast/</loc><lastmod>2026-12-08</lastmod></url>
-  <url><loc>https://wanderingcities.com/nl/belgium/turnhout/podcast/</loc><lastmod>2026-12-08</lastmod></url>
-  <url><loc>https://wanderingcities.com/fr/belgium/turnhout/podcast/</loc><lastmod>2026-12-08</lastmod></url>
-  <url><loc>https://wanderingcities.com/es/belgium/turnhout/podcast/</loc><lastmod>2026-12-08</lastmod></url>
-  <url><loc>https://wanderingcities.com/it/belgium/turnhout/podcast/</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://wanderingcities.com/belgium/turnhout/</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://wanderingcities.com/de/belgium/turnhout/</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://wanderingcities.com/nl/belgium/turnhout/</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://wanderingcities.com/fr/belgium/turnhout/</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://wanderingcities.com/es/belgium/turnhout/</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://wanderingcities.com/it/belgium/turnhout/</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://wanderingcities.com/belgium/turnhout/podcast/</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://wanderingcities.com/de/belgium/turnhout/podcast/</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://wanderingcities.com/nl/belgium/turnhout/podcast/</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://wanderingcities.com/fr/belgium/turnhout/podcast/</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://wanderingcities.com/es/belgium/turnhout/podcast/</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://wanderingcities.com/it/belgium/turnhout/podcast/</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://wanderingcities.com/belgium/turnhout/map/</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://wanderingcities.com/de/belgium/turnhout/map/</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://wanderingcities.com/nl/belgium/turnhout/map/</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://wanderingcities.com/fr/belgium/turnhout/map/</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://wanderingcities.com/es/belgium/turnhout/map/</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://wanderingcities.com/it/belgium/turnhout/map/</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://wanderingcities.com/netherlands/urk/</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://wanderingcities.com/de/netherlands/urk/</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://wanderingcities.com/nl/netherlands/urk/</loc><lastmod>2026-11-29</lastmod></url>
