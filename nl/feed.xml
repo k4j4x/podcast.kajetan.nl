@@ -14,10 +14,11 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-nl-3000.jpg"/>
-    <lastBuildDate>Wed, 09 Dec 2026 02:09:28 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 04:50:21 +0000</lastBuildDate>
     <item>
       <title>Bouillon reisgids &amp; geschiedenis | Verpand voor de Eerste Kruistocht</title>
       <link>https://wanderingcities.com/nl/belgium/bouillon/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/bouillon/transcript-nl.txt" type="text/plain" language="nl"/>
       <description>Bouillon, in België, is waar Godfried van Bouillon in 1096 zijn kasteel als onderpand naar de prins-bisschop van Luik bracht, voor zo'n 300 kilo zilver en een handvol goudstaven. In mei 1940 trok de Duitse generaal Heinz Guderian met zijn tanks door Bouillon en maakte hij hotel Panorama tot zijn hoofdkwartier. Luister de hele aflevering voor meer verhalen en tips over wat je moet zien.
 
 Andere talen en meer over Bouillon: https://wanderingcities.com/nl/belgium/bouillon/
@@ -38,6 +39,7 @@ Bronnen o.a. Wikipedia en Wikivoyage (CC BY-SA 4.0) en officiële websites over 
     <item>
       <title>Heuvelland reisgids &amp; geschiedenis | Ondergrondse mijnen en massagraven</title>
       <link>https://wanderingcities.com/nl/belgium/heuvelland/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/heuvelland/transcript-nl.txt" type="text/plain" language="nl"/>
       <description>Heuvelland, in België, verstopt een commandobunker uit de Koude Oorlog in de flank van de Kemmelberg, achter een onopvallend plattelandshuisje waar fietsers zo voorbijrijden. In juli 1955 sloeg de bliksem in op een elektriciteitspaal, waardoor een van de Britse mijnen bij Ploegsteert, in 1917 bewust niet opgeblazen, alsnog ontplofte. Luister de hele aflevering voor meer verhalen en tips over wat je moet zien.
 
 Andere talen en meer over Heuvelland: https://wanderingcities.com/nl/belgium/heuvelland/
@@ -58,6 +60,7 @@ Bronnen o.a. Wikipedia en Wikivoyage (CC BY-SA 4.0) en officiële websites over 
     <item>
       <title>Damme reisgids &amp; geschiedenis | Toen een wereldhaven verzandde</title>
       <link>https://wanderingcities.com/nl/belgium/damme/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/damme/transcript-nl.txt" type="text/plain" language="nl"/>
       <description>Damme, in België, voert een zwarte hond op het wapenschild: volgens de legende stopten dijkbouwers tijdens een storm het karkas van zo'n hond in een bres in de dijk. In 1213 voer een Engelse vloot het Zwin op, overviel een Franse vloot in de haven, plunderde de schepen en legde Damme in de as. Luister de hele aflevering voor meer verhalen en tips over wat je moet zien.
 
 Andere talen en meer over Damme: https://wanderingcities.com/nl/belgium/damme/

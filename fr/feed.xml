@@ -14,10 +14,11 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-fr-3000.jpg"/>
-    <lastBuildDate>Wed, 09 Dec 2026 02:09:29 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 04:50:21 +0000</lastBuildDate>
     <item>
       <title>Westerbork : guide de voyage et histoire | Au-delà du camp, un village vivant</title>
       <link>https://wanderingcities.com/fr/netherlands/westerbork/</link>
+      <podcast:transcript url="https://wanderingcities.com/netherlands/westerbork/transcript-fr.txt" type="text/plain" language="fr"/>
       <description>Westerbork, aux Pays-Bas, c'est un terrain d'ancien camp où 14 immenses radiotélescopes se dressent à côté de rails tordus qui pointent vers le ciel. En 1939, le gouvernement néerlandais construit ce camp pour les réfugiés juifs allemands, puis en 1942, les nazis le transforment en camp de transit. Écoutez l'épisode complet pour plus d'histoires et de conseils sur ce qu'il faut voir.
 
 Autres langues et plus sur Westerbork : https://wanderingcities.com/fr/netherlands/westerbork/
@@ -38,6 +39,7 @@ Sources, entre autres : Wikipédia et Wikivoyage (CC BY-SA 4.0) ainsi que les si
     <item>
       <title>Bouillon : guide de voyage et histoire | Un château vendu pour la croisade</title>
       <link>https://wanderingcities.com/fr/belgium/bouillon/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/bouillon/transcript-fr.txt" type="text/plain" language="fr"/>
       <description>Bouillon, en Belgique, a été vendue par son seigneur pour environ 300 kg d'argent et un lingot d'or d'un demi-kilo, afin de financer la première croisade. En 1794, l'assemblée du peuple du petit duché proclame la république : pendant 18 mois, Bouillon est indépendante, avant l'annexion par la France. Écoutez l'épisode complet pour plus d'histoires et de conseils sur ce qu'il faut voir.
 
 Autres langues et plus sur Bouillon : https://wanderingcities.com/fr/belgium/bouillon/
@@ -58,6 +60,7 @@ Sources, entre autres : Wikipédia et Wikivoyage (CC BY-SA 4.0) ainsi que les si
     <item>
       <title>Heuvelland : guide de voyage et histoire | Des tranchées aux vignobles flamands</title>
       <link>https://wanderingcities.com/fr/belgium/heuvelland/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/heuvelland/transcript-fr.txt" type="text/plain" language="fr"/>
       <description>Heuvelland, en Belgique, cache encore sous ses vignes et ses forêts trois mines britanniques géantes de 1917, jamais mises à feu et toujours enfouies. En 1955, une autre de ces mines abandonnées a explosé, déclenchée par la foudre tombée sur un pylône électrique relié au sol juste au-dessus. Écoutez l'épisode complet pour plus d'histoires et de conseils sur ce qu'il faut voir.
 
 Autres langues et plus sur Heuvelland : https://wanderingcities.com/fr/belgium/heuvelland/
@@ -78,6 +81,7 @@ Sources, entre autres : Wikipédia et Wikivoyage (CC BY-SA 4.0) ainsi que les si
     <item>
       <title>Damme : guide de voyage et histoire | Quand Bruges a perdu son avant-port</title>
       <link>https://wanderingcities.com/fr/belgium/damme/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/damme/transcript-fr.txt" type="text/plain" language="fr"/>
       <description>Damme, en Belgique, garde sur son blason rouge et blanc un chien noir : selon la légende, les habitants l'auraient abattu puis utilisé pour colmater une brèche dans la digue. En 1213, une flotte anglaise y a capturé des navires français et emporté de l'or, de l'argent, des tonneaux de vin et du bacon. Écoutez l'épisode complet pour plus d'histoires et de conseils sur ce qu'il faut voir.
 
 Autres langues et plus sur Damme : https://wanderingcities.com/fr/belgium/damme/

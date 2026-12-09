@@ -14,10 +14,11 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-it-3000.jpg"/>
-    <lastBuildDate>Wed, 09 Dec 2026 02:09:29 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 04:50:22 +0000</lastBuildDate>
     <item>
       <title>Buglione: guida di viaggio e storia | Un castello venduto per la crociata</title>
       <link>https://wanderingcities.com/it/belgium/bouillon/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/bouillon/transcript-it.txt" type="text/plain" language="it"/>
       <description>Buglione, in Belgio, è dove il duca Goffredo vendette il suo castello al principe vescovo di Liegi per circa 300 kg d'argento e mezzo kg d'oro, per partire per la prima crociata. Nel 1794, durante la Rivoluzione francese, Buglione diventò per 18 mesi una repubblica indipendente, prima di essere assorbita dalla Francia. Ascolta l'episodio completo per altre storie e consigli su cosa vedere.
 
 Altre lingue e altro su Bouillon: https://wanderingcities.com/it/belgium/bouillon/
@@ -38,6 +39,7 @@ Fonti, tra le altre: Wikipedia e Wikivoyage (CC BY-SA 4.0) e siti ufficiali di t
     <item>
       <title>Heuvelland: guida di viaggio e storia | Un bunker segreto sotto i vigneti</title>
       <link>https://wanderingcities.com/it/belgium/heuvelland/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/heuvelland/transcript-it.txt" type="text/plain" language="it"/>
       <description>Heuvelland, in Belgio, nasconde sotto il Kemmelberg un bunker NATO degli anni '50 senza mensa, dove i generali simulavano la terza guerra mondiale portandosi il pranzo al sacco. Il 7 giugno 1917 vi esplosero oltre 41 tonnellate di ammonal, lasciando un cratere profondo 12 m e largo 76, oggi chiamato Pool of Peace. Ascolta l'episodio completo per altre storie e consigli su cosa vedere.
 
 Altre lingue e altro su Heuvelland: https://wanderingcities.com/it/belgium/heuvelland/
@@ -58,6 +60,7 @@ Fonti, tra le altre: Wikipedia e Wikivoyage (CC BY-SA 4.0) e siti ufficiali di t
     <item>
       <title>Spa: guida di viaggio e storia | Non viene dal latino, ma dal Belgio</title>
       <link>https://wanderingcities.com/it/belgium/spa/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/spa/transcript-it.txt" type="text/plain" language="it"/>
       <description>Spa, in Belgio, ha una funicolare privata di vetro: gli ospiti dell'hotel Radisson Blu in centro salgono in accappatoio e ciabattine fino alle nuove terme in cima a una collina boscosa. Nel 1888 a Spa si tenne il primo concorso di bellezza documentato della storia, il concours de beauté. Ascolta l'episodio completo per altre storie e consigli su cosa vedere.
 
 Altre lingue e altro su Spa: https://wanderingcities.com/it/belgium/spa/
@@ -78,6 +81,7 @@ Fonti, tra le altre: Wikipedia e Wikivoyage (CC BY-SA 4.0) e siti ufficiali di t
     <item>
       <title>Damme: guida di viaggio e storia | Il porto che sopravvisse al fango</title>
       <link>https://wanderingcities.com/it/belgium/damme/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/damme/transcript-it.txt" type="text/plain" language="it"/>
       <description>Damme, in Belgio, secondo una leggenda locale prende il nome da un enorme cane nero, ucciso durante una tempesta e usato per tappare la falla di una diga. Nel 1213 la flotta inglese sorprese le navi francesi all'ancora nel porto di Damme e portò via oro, argento, vini e tonnellate di bacon. Ascolta l'episodio completo per altre storie e consigli su cosa vedere.
 
 Altre lingue e altro su Damme: https://wanderingcities.com/it/belgium/damme/
