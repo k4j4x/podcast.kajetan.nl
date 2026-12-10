@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-fr-3000.jpg"/>
-    <lastBuildDate>Thu, 10 Dec 2026 02:15:42 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 02:31:52 +0000</lastBuildDate>
+    <item>
+      <title>Grammont : guide de voyage et histoire | 160 ans avant celui de Bruxelles</title>
+      <link>https://wanderingcities.com/fr/belgium/geraardsbergen/</link>
+      <description>Grammont, en Belgique, a son propre Manneken-Pis : un petit bonhomme en bronze de 60 cm coulé en 1455, 160 ans plus vieux que celui de Bruxelles. En 1452, les milices de Gand avaient pris la ville, l'avaient presque entièrement brûlée et avaient détruit ses fontaines. Écoutez l'épisode complet pour plus d'histoires et de conseils sur ce qu'il faut voir.
+
+Autres langues et plus sur Geraardsbergen : https://wanderingcities.com/fr/belgium/geraardsbergen/
+
+Sources, entre autres : Wikipédia et Wikivoyage (CC BY-SA 4.0) ainsi que les sites officiels du tourisme, du patrimoine et des musées. La conversation et les voix sont générées par IA.</description>
+      <itunes:summary>Grammont, en Belgique, a son propre Manneken-Pis : un petit bonhomme en bronze de 60 cm coulé en 1455, 160 ans plus vieux que celui de Bruxelles. En 1452, les milices de Gand avaient pris la ville, l'avaient presque entièrement brûlée et avaient détruit ses fontaines. Écoutez l'épisode complet pour plus d'histoires et de conseils sur ce qu'il faut voir.
+
+Autres langues et plus sur Geraardsbergen : https://wanderingcities.com/fr/belgium/geraardsbergen/
+
+Sources, entre autres : Wikipédia et Wikivoyage (CC BY-SA 4.0) ainsi que les sites officiels du tourisme, du patrimoine et des musées. La conversation et les voix sont générées par IA.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/fr/fr-geraardsbergen-1056572611-v1.mp3" length="12452039" type="audio/mpeg"/>
+      <guid isPermaLink="false">a38b156f-ccc9-5046-83ae-9693f417b826</guid>
+      <pubDate>Thu, 10 Dec 2026 02:30:31 +0000</pubDate>
+      <itunes:duration>00:12:50</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Louvain-la-Neuve : guide de voyage et histoire | Piétons en haut, voitures en bas</title>
       <link>https://wanderingcities.com/fr/belgium/louvain-la-neuve/</link>

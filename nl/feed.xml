@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-nl-3000.jpg"/>
-    <lastBuildDate>Thu, 10 Dec 2026 02:15:42 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 02:31:51 +0000</lastBuildDate>
+    <item>
+      <title>Geraardsbergen reisgids &amp; geschiedenis | 160 jaar ouder dan in Brussel</title>
+      <link>https://wanderingcities.com/nl/belgium/geraardsbergen/</link>
+      <description>Geraardsbergen, in België, heeft een feest waarbij de burgemeester, de schepenen en de deken aan het eind van de winter drinken uit een 400 jaar oude zilveren kelk met wijn en kleine levende visjes. Het koperen mannetje werd in 1459 geplaatst, nadat het eerste exemplaar uit Brussel te groot bleek voor de sokkel. Luister de hele aflevering voor meer verhalen en tips over wat je moet zien.
+
+Andere talen en meer over Geraardsbergen: https://wanderingcities.com/nl/belgium/geraardsbergen/
+
+Bronnen o.a. Wikipedia en Wikivoyage (CC BY-SA 4.0) en officiële websites over toerisme, erfgoed en musea. Het gesprek en de stemmen zijn door AI gegenereerd.</description>
+      <itunes:summary>Geraardsbergen, in België, heeft een feest waarbij de burgemeester, de schepenen en de deken aan het eind van de winter drinken uit een 400 jaar oude zilveren kelk met wijn en kleine levende visjes. Het koperen mannetje werd in 1459 geplaatst, nadat het eerste exemplaar uit Brussel te groot bleek voor de sokkel. Luister de hele aflevering voor meer verhalen en tips over wat je moet zien.
+
+Andere talen en meer over Geraardsbergen: https://wanderingcities.com/nl/belgium/geraardsbergen/
+
+Bronnen o.a. Wikipedia en Wikivoyage (CC BY-SA 4.0) en officiële websites over toerisme, erfgoed en musea. Het gesprek en de stemmen zijn door AI gegenereerd.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/nl/nl-geraardsbergen-1056572611-v1.mp3" length="29674760" type="audio/mpeg"/>
+      <guid isPermaLink="false">7008e7ce-e17c-55df-b876-baea785a8d91</guid>
+      <pubDate>Thu, 10 Dec 2026 02:31:50 +0000</pubDate>
+      <itunes:duration>00:30:47</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Louvain-la-Neuve reisgids &amp; geschiedenis | Een stad op een betonnen plaat</title>
       <link>https://wanderingcities.com/nl/belgium/louvain-la-neuve/</link>
