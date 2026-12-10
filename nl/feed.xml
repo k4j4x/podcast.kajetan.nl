@@ -14,10 +14,11 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-nl-3000.jpg"/>
-    <lastBuildDate>Thu, 10 Dec 2026 03:08:32 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 04:56:53 +0000</lastBuildDate>
     <item>
       <title>Geraardsbergen reisgids &amp; geschiedenis | 160 jaar ouder dan in Brussel</title>
       <link>https://wanderingcities.com/nl/belgium/geraardsbergen/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/geraardsbergen/transcript-nl.txt" type="text/plain" language="nl"/>
       <description>Geraardsbergen, in België, heeft een feest waarbij de burgemeester, de schepenen en de deken aan het eind van de winter drinken uit een 400 jaar oude zilveren kelk met wijn en kleine levende visjes. Het koperen mannetje werd in 1459 geplaatst, nadat het eerste exemplaar uit Brussel te groot bleek voor de sokkel. Luister de hele aflevering voor meer verhalen en tips over wat je moet zien.
 
 Andere talen en meer over Geraardsbergen: https://wanderingcities.com/nl/belgium/geraardsbergen/
@@ -38,6 +39,7 @@ Bronnen o.a. Wikipedia en Wikivoyage (CC BY-SA 4.0) en officiële websites over 
     <item>
       <title>Louvain-la-Neuve reisgids &amp; geschiedenis | Een stad op een betonnen plaat</title>
       <link>https://wanderingcities.com/nl/belgium/louvain-la-neuve/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/louvain-la-neuve/transcript-nl.txt" type="text/plain" language="nl"/>
       <description>Louvain-la-Neuve, in België, staat op een enorme betonnen plaat: de bomen in het autovrije centrum wortelen via holle betonnen pilaren in de aarde eronder, terwijl onder de straten auto's en bussen rijden. In januari 1969 begonnen de eerste werkzaamheden op landbouwgrond, en in oktober 1972 werd de stad al officieel ingehuldigd. Luister de hele aflevering voor meer verhalen en tips over wat je moet zien.
 
 Andere talen en meer over Louvain-la-Neuve: https://wanderingcities.com/nl/belgium/louvain-la-neuve/
@@ -58,6 +60,7 @@ Bronnen o.a. Wikipedia en Wikivoyage (CC BY-SA 4.0) en officiële websites over 
     <item>
       <title>Binche reisgids &amp; geschiedenis | Van afgebrand paleis tot carnaval</title>
       <link>https://wanderingcities.com/nl/belgium/binche/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/binche/transcript-nl.txt" type="text/plain" language="nl"/>
       <description>Binche, in België, kleedt zijn mannen op carnavalsochtend om 5 uur aan: familieleden proppen hen strak vol met vers stro, waarna ze op houten klompen oesters met champagne ontbijten. In 1985 vroeg de stad in Den Haag een patent aan op de wassen maskers, zodat ze nergens anders gedragen of gemaakt mogen worden. Luister de hele aflevering voor meer verhalen en tips over wat je moet zien.
 
 Andere talen en meer over Binche: https://wanderingcities.com/nl/belgium/binche/

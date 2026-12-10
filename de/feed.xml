@@ -14,10 +14,11 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-de-3000.jpg"/>
-    <lastBuildDate>Thu, 10 Dec 2026 03:08:32 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 04:56:53 +0000</lastBuildDate>
     <item>
       <title>Geraardsbergen Reiseführer &amp; Geschichte | 160 Jahre älter als in Brüssel</title>
       <link>https://wanderingcities.com/de/belgium/geraardsbergen/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/geraardsbergen/transcript-de.txt" type="text/plain" language="de"/>
       <description>Geraardsbergen, in Belgien: Beim Krakelingen-Fest trinken der Bürgermeister und der Dekan oben auf dem Odenberg Wein aus einem über 400 Jahre alten Silberkelch, in dem lebende kleine Fische schwimmen. 1455 bestellte die Stadt beim Brüsseler Brunnenmeister Jan van Schelden ein kleines Messingmännchen für den Hauptbrunnen – das älteste noch existierende Manneken Pis. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
 
 Andere Sprachen und mehr über Geraardsbergen: https://wanderingcities.com/de/belgium/geraardsbergen/
@@ -38,6 +39,7 @@ Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites 
     <item>
       <title>Louvain-la-Neuve Reiseführer &amp; Geschichte | Oben Fußgänger, unten die Autos</title>
       <link>https://wanderingcities.com/de/belgium/louvain-la-neuve/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/louvain-la-neuve/transcript-de.txt" type="text/plain" language="de"/>
       <description>Louvain-la-Neuve, in Belgien, hat sein Zentrum auf einer dicken Betonplatte: Oben sitzen Studenten mit Laptops auf Treppenstufen zwischen Cafés, unten fahren Autos, Lastwagen und Züge durch Straßen, Parkhäuser und einen unterirdischen Bahnhof. 1968 beschloss die Regierung, die über 600 Jahre alte Universität Löwen zu teilen; der französischsprachige Teil musste auf einen Kartoffelacker in Wallonien umziehen. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
 
 Andere Sprachen und mehr über Louvain-la-Neuve: https://wanderingcities.com/de/belgium/louvain-la-neuve/
@@ -58,6 +60,7 @@ Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites 
     <item>
       <title>Binche Reiseführer &amp; Geschichte | Warum diese Wachsmaske patentiert ist</title>
       <link>https://wanderingcities.com/de/belgium/binche/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/binche/transcript-de.txt" type="text/plain" language="de"/>
       <description>Binche, in Belgien, hallt am Faschingsdienstag vom Stampfen der Holzschuhe: Männer in mit Stroh ausgestopften Kostümen werfen unter Hüten aus Straußenfedern Blutorangen in die Menge. Beim Triumph von Binche 1549 entführten als Wilde verkleidete Männer vier Hofdamen vom Maskenball, und am nächsten Tag befreiten 1000 Soldaten sie vor 20.000 Zuschauern in einer Scheinschlacht. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
 
 Andere Sprachen und mehr über Binche: https://wanderingcities.com/de/belgium/binche/
