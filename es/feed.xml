@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-es-3000.jpg"/>
-    <lastBuildDate>Thu, 10 Dec 2026 00:01:15 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 00:31:15 +0000</lastBuildDate>
+    <item>
+      <title>Binche: guía de viaje e historia | Del palacio en llamas al carnaval</title>
+      <link>https://wanderingcities.com/es/belgium/binche/</link>
+      <description>Binche, en Bélgica: en carnaval, vecinos con máscaras de cera idénticas, gafas verdes y plumas de avestruz lanzan naranjas a la multitud sobre los restos enterrados de un palacio renacentista. En 1549, María de Hungría montó un asedio simulado con 1000 hombres ante 20.000 espectadores para rescatar a cuatro damas raptadas en un baile. Escucha el episodio completo para más historias y consejos sobre qué ver.
+
+Otros idiomas y más sobre Binche: https://wanderingcities.com/es/belgium/binche/
+
+Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de turismo, patrimonio y museos. La conversación y las voces están generadas por IA.</description>
+      <itunes:summary>Binche, en Bélgica: en carnaval, vecinos con máscaras de cera idénticas, gafas verdes y plumas de avestruz lanzan naranjas a la multitud sobre los restos enterrados de un palacio renacentista. En 1549, María de Hungría montó un asedio simulado con 1000 hombres ante 20.000 espectadores para rescatar a cuatro damas raptadas en un baile. Escucha el episodio completo para más historias y consejos sobre qué ver.
+
+Otros idiomas y más sobre Binche: https://wanderingcities.com/es/belgium/binche/
+
+Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de turismo, patrimonio y museos. La conversación y las voces están generadas por IA.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/es/es-binche-1056520553-v1.mp3" length="14556646" type="audio/mpeg"/>
+      <guid isPermaLink="false">1d4ee491-d296-5f4b-80ec-2045a4219810</guid>
+      <pubDate>Thu, 10 Dec 2026 00:30:33 +0000</pubDate>
+      <itunes:duration>00:15:02</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Bouillon: guía de viaje e historia | Un castillo empeñado por Jerusalén</title>
       <link>https://wanderingcities.com/es/belgium/bouillon/</link>
