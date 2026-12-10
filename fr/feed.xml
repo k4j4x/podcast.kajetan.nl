@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-fr-3000.jpg"/>
-    <lastBuildDate>Wed, 09 Dec 2026 23:31:29 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 00:01:15 +0000</lastBuildDate>
+    <item>
+      <title>Binche : guide de voyage et histoire | Du palais incendié au carnaval</title>
+      <link>https://wanderingcities.com/fr/belgium/binche/</link>
+      <description>Binche, en Belgique, a vu en août 1549 des hommes déguisés en sauvages simuler l'enlèvement de quatre nobles dames lors d'un bal masqué, avant que 1000 soldats menés par un prince prennent le palais d'assaut devant 20000 spectateurs. En 1554, les troupes du roi de France Henri II ont brûlé la ville et ce palais. Écoutez l'épisode complet pour plus d'histoires et de conseils sur ce qu'il faut voir.
+
+Autres langues et plus sur Binche : https://wanderingcities.com/fr/belgium/binche/
+
+Sources, entre autres : Wikipédia et Wikivoyage (CC BY-SA 4.0) ainsi que les sites officiels du tourisme, du patrimoine et des musées. La conversation et les voix sont générées par IA.</description>
+      <itunes:summary>Binche, en Belgique, a vu en août 1549 des hommes déguisés en sauvages simuler l'enlèvement de quatre nobles dames lors d'un bal masqué, avant que 1000 soldats menés par un prince prennent le palais d'assaut devant 20000 spectateurs. En 1554, les troupes du roi de France Henri II ont brûlé la ville et ce palais. Écoutez l'épisode complet pour plus d'histoires et de conseils sur ce qu'il faut voir.
+
+Autres langues et plus sur Binche : https://wanderingcities.com/fr/belgium/binche/
+
+Sources, entre autres : Wikipédia et Wikivoyage (CC BY-SA 4.0) ainsi que les sites officiels du tourisme, du patrimoine et des musées. La conversation et les voix sont générées par IA.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/fr/fr-binche-1056520553-v1.mp3" length="20718085" type="audio/mpeg"/>
+      <guid isPermaLink="false">cb5aa5e7-364c-5de1-bcc9-d233d5be9153</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:44 +0000</pubDate>
+      <itunes:duration>00:21:27</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Westerbork : guide de voyage et histoire | Au-delà du camp, un village vivant</title>
       <link>https://wanderingcities.com/fr/netherlands/westerbork/</link>
