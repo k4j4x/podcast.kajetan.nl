@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-es-3000.jpg"/>
-    <lastBuildDate>Thu, 10 Dec 2026 05:34:45 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 07:01:39 +0000</lastBuildDate>
+    <item>
+      <title>Huy: guía de viaje e historia | La ciudad belga de los millonarios</title>
+      <link>https://wanderingcities.com/es/belgium/huy/</link>
+      <description>Huy, en Bélgica, tiene en la Grand Place una fuente de bronce de 1406 coronada por el cuerneu, el vigilante que tocaba el cuerno si se acercaban tropas enemigas. En 1066, los vecinos entregaron la mitad de sus bienes muebles al príncipe obispo Theoduin de Baviera y obtuvieron la primera carta de libertades de Europa occidental. Escucha el episodio completo para más historias y consejos sobre qué ver.
+
+Otros idiomas y más sobre Huy: https://wanderingcities.com/es/belgium/huy/
+
+Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de turismo, patrimonio y museos. La conversación y las voces están generadas por IA.</description>
+      <itunes:summary>Huy, en Bélgica, tiene en la Grand Place una fuente de bronce de 1406 coronada por el cuerneu, el vigilante que tocaba el cuerno si se acercaban tropas enemigas. En 1066, los vecinos entregaron la mitad de sus bienes muebles al príncipe obispo Theoduin de Baviera y obtuvieron la primera carta de libertades de Europa occidental. Escucha el episodio completo para más historias y consejos sobre qué ver.
+
+Otros idiomas y más sobre Huy: https://wanderingcities.com/es/belgium/huy/
+
+Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de turismo, patrimonio y museos. La conversación y las voces están generadas por IA.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/es/es-huy-1056597064-v1.mp3" length="23619669" type="audio/mpeg"/>
+      <guid isPermaLink="false">57a914c4-50aa-5a88-a717-7b325158d66e</guid>
+      <pubDate>Thu, 10 Dec 2026 07:00:51 +0000</pubDate>
+      <itunes:duration>00:24:28</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Geraardsbergen: guía de viaje e historia | 160 años mayor que el de Bruselas</title>
       <link>https://wanderingcities.com/es/belgium/geraardsbergen/</link>

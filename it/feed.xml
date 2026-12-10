@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-it-3000.jpg"/>
-    <lastBuildDate>Thu, 10 Dec 2026 05:34:45 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 07:01:40 +0000</lastBuildDate>
+    <item>
+      <title>Huy: guida di viaggio e storia | La città che comprò la sua libertà</title>
+      <link>https://wanderingcities.com/it/belgium/huy/</link>
+      <description>Huy, in Belgio, è la città i cui abitanti smantellarono mattone dopo mattone il proprio castello millenario per non essere più un bersaglio degli eserciti europei. Nel 1066 i borghesi cedettero metà dei loro beni mobili al principe vescovo in cambio di una carta che eliminava le tasse feudali arbitrarie. Ascolta l'episodio completo per altre storie e consigli su cosa vedere.
+
+Altre lingue e altro su Huy: https://wanderingcities.com/it/belgium/huy/
+
+Fonti, tra le altre: Wikipedia e Wikivoyage (CC BY-SA 4.0) e siti ufficiali di turismo, patrimonio e musei. La conversazione e le voci sono generate dall'IA.</description>
+      <itunes:summary>Huy, in Belgio, è la città i cui abitanti smantellarono mattone dopo mattone il proprio castello millenario per non essere più un bersaglio degli eserciti europei. Nel 1066 i borghesi cedettero metà dei loro beni mobili al principe vescovo in cambio di una carta che eliminava le tasse feudali arbitrarie. Ascolta l'episodio completo per altre storie e consigli su cosa vedere.
+
+Altre lingue e altro su Huy: https://wanderingcities.com/it/belgium/huy/
+
+Fonti, tra le altre: Wikipedia e Wikivoyage (CC BY-SA 4.0) e siti ufficiali di turismo, patrimonio e musei. La conversazione e le voci sono generate dall'IA.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/it/it-huy-1056597064-v1.mp3" length="22277073" type="audio/mpeg"/>
+      <guid isPermaLink="false">32f36607-c83c-5520-8d74-edcc978135f5</guid>
+      <pubDate>Thu, 10 Dec 2026 07:01:38 +0000</pubDate>
+      <itunes:duration>00:23:05</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Geraardsbergen: guida di viaggio e storia | 160 anni prima di quello di Bruxelles</title>
       <link>https://wanderingcities.com/it/belgium/geraardsbergen/</link>
