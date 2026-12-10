@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-nl-3000.jpg"/>
-    <lastBuildDate>Thu, 10 Dec 2026 04:56:53 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 05:34:44 +0000</lastBuildDate>
+    <item>
+      <title>Hoei reisgids &amp; geschiedenis | Waarom burgers hun burcht sloopten</title>
+      <link>https://wanderingcities.com/nl/belgium/huy/</link>
+      <description>Hoei, in België, is de stad waar de inwoners in 1717 met blote handen hun eigen kasteel op de rots afbraken, in de hoop dat buitenlandse legers hun voortuinen niet meer zouden platbranden. In 1066 kochten de burgers hun vrijheidsrechten af door mee te betalen aan een nieuwe collegiale kerk van de prins-bisschop. Luister de hele aflevering voor meer verhalen en tips over wat je moet zien.
+
+Andere talen en meer over Huy: https://wanderingcities.com/nl/belgium/huy/
+
+Bronnen o.a. Wikipedia en Wikivoyage (CC BY-SA 4.0) en officiële websites over toerisme, erfgoed en musea. Het gesprek en de stemmen zijn door AI gegenereerd.</description>
+      <itunes:summary>Hoei, in België, is de stad waar de inwoners in 1717 met blote handen hun eigen kasteel op de rots afbraken, in de hoop dat buitenlandse legers hun voortuinen niet meer zouden platbranden. In 1066 kochten de burgers hun vrijheidsrechten af door mee te betalen aan een nieuwe collegiale kerk van de prins-bisschop. Luister de hele aflevering voor meer verhalen en tips over wat je moet zien.
+
+Andere talen en meer over Huy: https://wanderingcities.com/nl/belgium/huy/
+
+Bronnen o.a. Wikipedia en Wikivoyage (CC BY-SA 4.0) en officiële websites over toerisme, erfgoed en musea. Het gesprek en de stemmen zijn door AI gegenereerd.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/nl/nl-huy-1056597064-v1.mp3" length="20712039" type="audio/mpeg"/>
+      <guid isPermaLink="false">7aab02cd-a636-50ce-a411-433025ce0bbf</guid>
+      <pubDate>Thu, 10 Dec 2026 05:34:05 +0000</pubDate>
+      <itunes:duration>00:21:27</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Geraardsbergen reisgids &amp; geschiedenis | 160 jaar ouder dan in Brussel</title>
       <link>https://wanderingcities.com/nl/belgium/geraardsbergen/</link>

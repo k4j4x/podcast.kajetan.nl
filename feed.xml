@@ -14,7 +14,28 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-3000.jpg"/>
-    <lastBuildDate>Thu, 10 Dec 2026 04:56:52 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 05:34:44 +0000</lastBuildDate>
+    <item>
+      <title>Huy Travel Guide &amp; History | Four Wonders on the Meuse</title>
+      <link>https://wanderingcities.com/belgium/huy/?lang=en</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/huy/transcript-en.txt" type="text/plain" language="en"/>
+      <description>Huy, in Belgium, is where exhausted locals climbed the hill with picks and shovels in 1717 and dismantled their own castle stone by stone, hoping armies would leave them alone. In 1656, a drought broke as locals carried a Virgin Mary statue back up the hill, and they promised to repeat the procession every seven years. Listen to the full episode for more stories and tips on what to see.
+
+Other languages and more about Huy: https://wanderingcities.com/belgium/huy/?lang=en
+
+Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, heritage and museum websites. The conversation and voices are AI-generated.</description>
+      <itunes:summary>Huy, in Belgium, is where exhausted locals climbed the hill with picks and shovels in 1717 and dismantled their own castle stone by stone, hoping armies would leave them alone. In 1656, a drought broke as locals carried a Virgin Mary statue back up the hill, and they promised to repeat the procession every seven years. Listen to the full episode for more stories and tips on what to see.
+
+Other languages and more about Huy: https://wanderingcities.com/belgium/huy/?lang=en
+
+Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, heritage and museum websites. The conversation and voices are AI-generated.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/wandering-cities-huy-1056597064-v1.mp3" length="24144364" type="audio/mpeg"/>
+      <guid isPermaLink="false">7bc87a67-91cd-5698-ab6b-a9b48863b0ac</guid>
+      <pubDate>Thu, 10 Dec 2026 05:32:49 +0000</pubDate>
+      <itunes:duration>00:24:59</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Geraardsbergen Travel Guide &amp; History | 160 Years Older Than Brussels</title>
       <link>https://wanderingcities.com/belgium/geraardsbergen/?lang=en</link>

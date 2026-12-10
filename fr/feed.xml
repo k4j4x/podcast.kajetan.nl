@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-fr-3000.jpg"/>
-    <lastBuildDate>Thu, 10 Dec 2026 04:56:53 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 05:34:45 +0000</lastBuildDate>
+    <item>
+      <title>Huy : guide de voyage et histoire | Quatre merveilles sur la Meuse</title>
+      <link>https://wanderingcities.com/fr/belgium/huy/</link>
+      <description>Huy, en Belgique, a sur sa grande place un carillon de 37 cloches qui joue la Brabançonne à chaque heure pile ; deux de ces cloches datent de 1406. En 1066, le prince-évêque de Liège Théodouin de Bavière accorde aux habitants une charte des franchises en échange de leur argent pour reconstruire l'église. Écoutez l'épisode complet pour plus d'histoires et de conseils sur ce qu'il faut voir.
+
+Autres langues et plus sur Huy : https://wanderingcities.com/fr/belgium/huy/
+
+Sources, entre autres : Wikipédia et Wikivoyage (CC BY-SA 4.0) ainsi que les sites officiels du tourisme, du patrimoine et des musées. La conversation et les voix sont générées par IA.</description>
+      <itunes:summary>Huy, en Belgique, a sur sa grande place un carillon de 37 cloches qui joue la Brabançonne à chaque heure pile ; deux de ces cloches datent de 1406. En 1066, le prince-évêque de Liège Théodouin de Bavière accorde aux habitants une charte des franchises en échange de leur argent pour reconstruire l'église. Écoutez l'épisode complet pour plus d'histoires et de conseils sur ce qu'il faut voir.
+
+Autres langues et plus sur Huy : https://wanderingcities.com/fr/belgium/huy/
+
+Sources, entre autres : Wikipédia et Wikivoyage (CC BY-SA 4.0) ainsi que les sites officiels du tourisme, du patrimoine et des musées. La conversation et les voix sont générées par IA.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/fr/fr-huy-1056597064-v1.mp3" length="14846938" type="audio/mpeg"/>
+      <guid isPermaLink="false">3dee3239-c341-5f63-a31c-708f525c7573</guid>
+      <pubDate>Thu, 10 Dec 2026 05:33:21 +0000</pubDate>
+      <itunes:duration>00:15:20</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Grammont : guide de voyage et histoire | 160 ans avant celui de Bruxelles</title>
       <link>https://wanderingcities.com/fr/belgium/geraardsbergen/</link>

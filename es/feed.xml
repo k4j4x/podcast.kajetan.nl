@@ -14,7 +14,28 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-es-3000.jpg"/>
-    <lastBuildDate>Thu, 10 Dec 2026 04:56:53 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 05:34:45 +0000</lastBuildDate>
+    <item>
+      <title>Geraardsbergen: guía de viaje e historia | 160 años mayor que el de Bruselas</title>
+      <link>https://wanderingcities.com/es/belgium/geraardsbergen/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/geraardsbergen/transcript-es.txt" type="text/plain" language="es"/>
+      <description>Geraardsbergen, en Bélgica, despide el invierno en la colina de Odenberg: el alcalde y los concejales beben, de un cáliz de plata de 400 años, vino con un pececito vivo dentro. En 1455, sin la cabeza de león que Gante les había robado, la ciudad encargó un niño de latón a Jan Vanderschelden. Escucha el episodio completo para más historias y consejos sobre qué ver.
+
+Otros idiomas y más sobre Geraardsbergen: https://wanderingcities.com/es/belgium/geraardsbergen/
+
+Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de turismo, patrimonio y museos. La conversación y las voces están generadas por IA.</description>
+      <itunes:summary>Geraardsbergen, en Bélgica, despide el invierno en la colina de Odenberg: el alcalde y los concejales beben, de un cáliz de plata de 400 años, vino con un pececito vivo dentro. En 1455, sin la cabeza de león que Gante les había robado, la ciudad encargó un niño de latón a Jan Vanderschelden. Escucha el episodio completo para más historias y consejos sobre qué ver.
+
+Otros idiomas y más sobre Geraardsbergen: https://wanderingcities.com/es/belgium/geraardsbergen/
+
+Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de turismo, patrimonio y museos. La conversación y las voces están generadas por IA.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/es/es-geraardsbergen-1056572611-v1.mp3" length="14950798" type="audio/mpeg"/>
+      <guid isPermaLink="false">f7f05bc3-214e-5524-a246-9c7125795970</guid>
+      <pubDate>Thu, 10 Dec 2026 05:30:33 +0000</pubDate>
+      <itunes:duration>00:15:26</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Binche: guía de viaje e historia | Del palacio en llamas al carnaval</title>
       <link>https://wanderingcities.com/es/belgium/binche/</link>
@@ -50,10 +71,10 @@ Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de 
 Otros idiomas y más sobre Bouillon: https://wanderingcities.com/es/belgium/bouillon/
 
 Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de turismo, patrimonio y museos. La conversación y las voces están generadas por IA.</itunes:summary>
-      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/es/es-bouillon-1528999916-v1.mp3" length="22346576" type="audio/mpeg"/>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/es/es-bouillon-1528999916-v2.mp3" length="17185616" type="audio/mpeg"/>
       <guid isPermaLink="false">287ab378-1247-5947-af71-d2941976afca</guid>
       <pubDate>Tue, 08 Dec 2026 19:30:48 +0000</pubDate>
-      <itunes:duration>00:23:09</itunes:duration>
+      <itunes:duration>00:17:46</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>

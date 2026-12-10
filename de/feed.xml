@@ -14,7 +14,28 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-de-3000.jpg"/>
-    <lastBuildDate>Thu, 10 Dec 2026 04:56:53 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 05:34:44 +0000</lastBuildDate>
+    <item>
+      <title>Huy Reiseführer &amp; Geschichte | Vier Wunder an der Meuse</title>
+      <link>https://wanderingcities.com/de/belgium/huy/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/huy/transcript-de.txt" type="text/plain" language="de"/>
+      <description>Huy, in Belgien, ist die Geburtsstadt von John Joseph Merler, der der Legende nach seine Rollschuhe auf einem Ball in London vorführte, dabei Geige spielte und ohne Bremsen in einen teuren Spiegel krachte. Im Jahr 1717 mussten die Einwohner wegen des Barrierevertrags ihre eigene Burg Stein für Stein selbst abbauen. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
+
+Andere Sprachen und mehr über Huy: https://wanderingcities.com/de/belgium/huy/
+
+Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</description>
+      <itunes:summary>Huy, in Belgien, ist die Geburtsstadt von John Joseph Merler, der der Legende nach seine Rollschuhe auf einem Ball in London vorführte, dabei Geige spielte und ohne Bremsen in einen teuren Spiegel krachte. Im Jahr 1717 mussten die Einwohner wegen des Barrierevertrags ihre eigene Burg Stein für Stein selbst abbauen. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
+
+Andere Sprachen und mehr über Huy: https://wanderingcities.com/de/belgium/huy/
+
+Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/de/de-huy-1056597064-v1.mp3" length="24362627" type="audio/mpeg"/>
+      <guid isPermaLink="false">50589611-bc72-52d2-9da9-4ab96fa276bb</guid>
+      <pubDate>Thu, 10 Dec 2026 05:31:57 +0000</pubDate>
+      <itunes:duration>00:25:15</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Geraardsbergen Reiseführer &amp; Geschichte | 160 Jahre älter als in Brüssel</title>
       <link>https://wanderingcities.com/de/belgium/geraardsbergen/</link>
