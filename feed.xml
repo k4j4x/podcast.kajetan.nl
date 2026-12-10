@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-3000.jpg"/>
-    <lastBuildDate>Thu, 10 Dec 2026 00:31:14 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 01:01:52 +0000</lastBuildDate>
+    <item>
+      <title>Louvain-la-Neuve Travel Guide &amp; History | The Town Above the Cars</title>
+      <link>https://wanderingcities.com/belgium/louvain-la-neuve/?lang=en</link>
+      <description>Louvain-la-Neuve, in Belgium, keeps a cobblestone that French-speaking students pried out of the old market square in Leuven and carried to empty farm fields when their university split in the late 1960s. Its 24-hour bicycle race began in 1976 and always starts on a Wednesday in October at exactly 1:53 p.m. Listen to the full episode for more stories and tips on what to see.
+
+Other languages and more about Louvain-la-Neuve: https://wanderingcities.com/belgium/louvain-la-neuve/?lang=en
+
+Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, heritage and museum websites. The conversation and voices are AI-generated.</description>
+      <itunes:summary>Louvain-la-Neuve, in Belgium, keeps a cobblestone that French-speaking students pried out of the old market square in Leuven and carried to empty farm fields when their university split in the late 1960s. Its 24-hour bicycle race began in 1976 and always starts on a Wednesday in October at exactly 1:53 p.m. Listen to the full episode for more stories and tips on what to see.
+
+Other languages and more about Louvain-la-Neuve: https://wanderingcities.com/belgium/louvain-la-neuve/?lang=en
+
+Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, heritage and museum websites. The conversation and voices are AI-generated.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/wandering-cities-louvain-la-neuve-1056082103-v1.mp3" length="21880708" type="audio/mpeg"/>
+      <guid isPermaLink="false">c902eac6-4a4f-563b-aacc-ec6e55588181</guid>
+      <pubDate>Thu, 10 Dec 2026 01:01:51 +0000</pubDate>
+      <itunes:duration>00:22:38</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Binche Travel Guide &amp; History | Why This Wax Mask Is Patented</title>
       <link>https://wanderingcities.com/belgium/binche/?lang=en</link>

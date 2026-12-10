@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-de-3000.jpg"/>
-    <lastBuildDate>Thu, 10 Dec 2026 00:31:14 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 01:01:52 +0000</lastBuildDate>
+    <item>
+      <title>Louvain-la-Neuve Reiseführer &amp; Geschichte | Oben Fußgänger, unten die Autos</title>
+      <link>https://wanderingcities.com/de/belgium/louvain-la-neuve/</link>
+      <description>Louvain-la-Neuve, in Belgien, hat sein Zentrum auf einer dicken Betonplatte: Oben sitzen Studenten mit Laptops auf Treppenstufen zwischen Cafés, unten fahren Autos, Lastwagen und Züge durch Straßen, Parkhäuser und einen unterirdischen Bahnhof. 1968 beschloss die Regierung, die über 600 Jahre alte Universität Löwen zu teilen; der französischsprachige Teil musste auf einen Kartoffelacker in Wallonien umziehen. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
+
+Andere Sprachen und mehr über Louvain-la-Neuve: https://wanderingcities.com/de/belgium/louvain-la-neuve/
+
+Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</description>
+      <itunes:summary>Louvain-la-Neuve, in Belgien, hat sein Zentrum auf einer dicken Betonplatte: Oben sitzen Studenten mit Laptops auf Treppenstufen zwischen Cafés, unten fahren Autos, Lastwagen und Züge durch Straßen, Parkhäuser und einen unterirdischen Bahnhof. 1968 beschloss die Regierung, die über 600 Jahre alte Universität Löwen zu teilen; der französischsprachige Teil musste auf einen Kartoffelacker in Wallonien umziehen. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
+
+Andere Sprachen und mehr über Louvain-la-Neuve: https://wanderingcities.com/de/belgium/louvain-la-neuve/
+
+Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/de/de-louvain-la-neuve-1056082103-v1.mp3" length="27715536" type="audio/mpeg"/>
+      <guid isPermaLink="false">cdb4e6ce-e368-5a84-a100-0ce0b0fffeb7</guid>
+      <pubDate>Thu, 10 Dec 2026 01:01:04 +0000</pubDate>
+      <itunes:duration>00:28:45</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Binche Reiseführer &amp; Geschichte | Warum diese Wachsmaske patentiert ist</title>
       <link>https://wanderingcities.com/de/belgium/binche/</link>
