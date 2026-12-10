@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-nl-3000.jpg"/>
-    <lastBuildDate>Thu, 10 Dec 2026 07:31:29 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 08:00:46 +0000</lastBuildDate>
+    <item>
+      <title>Veurne reisgids &amp; geschiedenis | Hoe armoede een stad bewaarde</title>
+      <link>https://wanderingcities.com/nl/belgium/veurne/</link>
+      <description>Veurne, in België, heeft een citerne in het stadspark: de fundering van een kerktoren die nooit gebouwd werd, waar inwoners in mei 1940 dagenlang schuilden voor de bommen. In 1270 stelde de Engelse koning een totaal embargo in na een handelsconflict met gravin Margareta van Constantinopel, en viel de wolhandel van de stad stil. Luister de hele aflevering voor meer verhalen en tips over wat je moet zien.
+
+Andere talen en meer over Veurne: https://wanderingcities.com/nl/belgium/veurne/
+
+Bronnen o.a. Wikipedia en Wikivoyage (CC BY-SA 4.0) en officiële websites over toerisme, erfgoed en musea. Het gesprek en de stemmen zijn door AI gegenereerd.</description>
+      <itunes:summary>Veurne, in België, heeft een citerne in het stadspark: de fundering van een kerktoren die nooit gebouwd werd, waar inwoners in mei 1940 dagenlang schuilden voor de bommen. In 1270 stelde de Engelse koning een totaal embargo in na een handelsconflict met gravin Margareta van Constantinopel, en viel de wolhandel van de stad stil. Luister de hele aflevering voor meer verhalen en tips over wat je moet zien.
+
+Andere talen en meer over Veurne: https://wanderingcities.com/nl/belgium/veurne/
+
+Bronnen o.a. Wikipedia en Wikivoyage (CC BY-SA 4.0) en officiële websites over toerisme, erfgoed en musea. Het gesprek en de stemmen zijn door AI gegenereerd.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/nl/nl-veurne-1056727573-v1.mp3" length="20763445" type="audio/mpeg"/>
+      <guid isPermaLink="false">551ada9d-048d-586a-aefa-2540c4acc6ef</guid>
+      <pubDate>Thu, 10 Dec 2026 08:00:45 +0000</pubDate>
+      <itunes:duration>00:21:30</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Hoei reisgids &amp; geschiedenis | Waarom burgers hun burcht sloopten</title>
       <link>https://wanderingcities.com/nl/belgium/huy/</link>
