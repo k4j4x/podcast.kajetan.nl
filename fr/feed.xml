@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-fr-3000.jpg"/>
-    <lastBuildDate>Thu, 10 Dec 2026 01:01:52 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 01:31:13 +0000</lastBuildDate>
+    <item>
+      <title>Louvain-la-Neuve : guide de voyage et histoire | Piétons en haut, voitures en bas</title>
+      <link>https://wanderingcities.com/fr/belgium/louvain-la-neuve/</link>
+      <description>Louvain-la-Neuve, en Belgique, garde sur la place Sainte-Barbe un pavé que des étudiants ont descellé sur l'ancienne place du marché de Louvain, puis porté de main en main jusqu'au nouveau chantier boueux. En 1968, la scission est actée : la section néerlandophone garde les bâtiments historiques de Louvain et la section francophone doit partir. Écoutez l'épisode complet pour plus d'histoires et de conseils sur ce qu'il faut voir.
+
+Autres langues et plus sur Louvain-la-Neuve : https://wanderingcities.com/fr/belgium/louvain-la-neuve/
+
+Sources, entre autres : Wikipédia et Wikivoyage (CC BY-SA 4.0) ainsi que les sites officiels du tourisme, du patrimoine et des musées. La conversation et les voix sont générées par IA.</description>
+      <itunes:summary>Louvain-la-Neuve, en Belgique, garde sur la place Sainte-Barbe un pavé que des étudiants ont descellé sur l'ancienne place du marché de Louvain, puis porté de main en main jusqu'au nouveau chantier boueux. En 1968, la scission est actée : la section néerlandophone garde les bâtiments historiques de Louvain et la section francophone doit partir. Écoutez l'épisode complet pour plus d'histoires et de conseils sur ce qu'il faut voir.
+
+Autres langues et plus sur Louvain-la-Neuve : https://wanderingcities.com/fr/belgium/louvain-la-neuve/
+
+Sources, entre autres : Wikipédia et Wikivoyage (CC BY-SA 4.0) ainsi que les sites officiels du tourisme, du patrimoine et des musées. La conversation et les voix sont générées par IA.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/fr/fr-louvain-la-neuve-1056082103-v1.mp3" length="13056918" type="audio/mpeg"/>
+      <guid isPermaLink="false">c1bb8b43-e599-5b65-82fa-032f3615fd1d</guid>
+      <pubDate>Thu, 10 Dec 2026 01:30:30 +0000</pubDate>
+      <itunes:duration>00:13:28</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Binche : guide de voyage et histoire | Du palais incendié au carnaval</title>
       <link>https://wanderingcities.com/fr/belgium/binche/</link>
