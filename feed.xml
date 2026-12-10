@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-3000.jpg"/>
-    <lastBuildDate>Thu, 10 Dec 2026 07:01:38 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 07:31:28 +0000</lastBuildDate>
+    <item>
+      <title>Veurne Travel Guide &amp; History | How a Town Became the Sleepers</title>
+      <link>https://wanderingcities.com/belgium/veurne/?lang=en</link>
+      <description>Veurne, in Belgium, is where Marie Curie came to a college turned military hospital in World War I and ran her mobile X-ray machines on a dynamo hooked to the engine of her car. In 1270, trade with England stalled over disputes, the town's economy plummeted, and locals earned the nickname "the sleepers. Listen to the full episode for more stories and tips on what to see.
+
+Other languages and more about Veurne: https://wanderingcities.com/belgium/veurne/?lang=en
+
+Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, heritage and museum websites. The conversation and voices are AI-generated.</description>
+      <itunes:summary>Veurne, in Belgium, is where Marie Curie came to a college turned military hospital in World War I and ran her mobile X-ray machines on a dynamo hooked to the engine of her car. In 1270, trade with England stalled over disputes, the town's economy plummeted, and locals earned the nickname "the sleepers. Listen to the full episode for more stories and tips on what to see.
+
+Other languages and more about Veurne: https://wanderingcities.com/belgium/veurne/?lang=en
+
+Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, heritage and museum websites. The conversation and voices are AI-generated.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/wandering-cities-veurne-1056727573-v1.mp3" length="21374556" type="audio/mpeg"/>
+      <guid isPermaLink="false">9b575eaf-4e46-5df5-8ac7-17c725890ab6</guid>
+      <pubDate>Thu, 10 Dec 2026 07:31:28 +0000</pubDate>
+      <itunes:duration>00:22:06</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Huy Travel Guide &amp; History | Four Wonders on the Meuse</title>
       <link>https://wanderingcities.com/belgium/huy/?lang=en</link>
