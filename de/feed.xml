@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-de-3000.jpg"/>
-    <lastBuildDate>Thu, 10 Dec 2026 01:45:51 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 02:01:54 +0000</lastBuildDate>
+    <item>
+      <title>Geraardsbergen Reiseführer &amp; Geschichte | 160 Jahre älter als in Brüssel</title>
+      <link>https://wanderingcities.com/de/belgium/geraardsbergen/</link>
+      <description>Geraardsbergen, in Belgien: Beim Krakelingen-Fest trinken der Bürgermeister und der Dekan oben auf dem Odenberg Wein aus einem über 400 Jahre alten Silberkelch, in dem lebende kleine Fische schwimmen. 1455 bestellte die Stadt beim Brüsseler Brunnenmeister Jan van Schelden ein kleines Messingmännchen für den Hauptbrunnen – das älteste noch existierende Manneken Pis. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
+
+Andere Sprachen und mehr über Geraardsbergen: https://wanderingcities.com/de/belgium/geraardsbergen/
+
+Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</description>
+      <itunes:summary>Geraardsbergen, in Belgien: Beim Krakelingen-Fest trinken der Bürgermeister und der Dekan oben auf dem Odenberg Wein aus einem über 400 Jahre alten Silberkelch, in dem lebende kleine Fische schwimmen. 1455 bestellte die Stadt beim Brüsseler Brunnenmeister Jan van Schelden ein kleines Messingmännchen für den Hauptbrunnen – das älteste noch existierende Manneken Pis. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
+
+Andere Sprachen und mehr über Geraardsbergen: https://wanderingcities.com/de/belgium/geraardsbergen/
+
+Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/de/de-geraardsbergen-1056572611-v1.mp3" length="23502501" type="audio/mpeg"/>
+      <guid isPermaLink="false">944220e3-d0f1-5648-a376-283b3a32e4ad</guid>
+      <pubDate>Thu, 10 Dec 2026 02:01:05 +0000</pubDate>
+      <itunes:duration>00:24:21</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Louvain-la-Neuve Reiseführer &amp; Geschichte | Oben Fußgänger, unten die Autos</title>
       <link>https://wanderingcities.com/de/belgium/louvain-la-neuve/</link>
