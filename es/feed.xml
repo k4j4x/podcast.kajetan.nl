@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-es-3000.jpg"/>
-    <lastBuildDate>Fri, 11 Dec 2026 05:41:36 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 06:01:31 +0000</lastBuildDate>
+    <item>
+      <title>Louvain-la-Neuve: guía de viaje e historia | Peatones arriba, coches abajo</title>
+      <link>https://wanderingcities.com/es/belgium/louvain-la-neuve/</link>
+      <description>Louvain-la-Neuve, en Bélgica, se levantó sobre una inmensa losa de hormigón: quien pasea por sus calles adoquinadas camina sobre el techo de un aparcamiento, mientras los coches circulan por túneles bajo tierra. En 1968, el conflicto lingüístico provocó la caída del gobierno belga y la Universidad Católica de Lovaina se partió en dos. Escucha el episodio completo para más historias y consejos sobre qué ver.
+
+Otros idiomas y más sobre Louvain-la-Neuve: https://wanderingcities.com/es/belgium/louvain-la-neuve/
+
+Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de turismo, patrimonio y museos. La conversación y las voces están generadas por IA.</description>
+      <itunes:summary>Louvain-la-Neuve, en Bélgica, se levantó sobre una inmensa losa de hormigón: quien pasea por sus calles adoquinadas camina sobre el techo de un aparcamiento, mientras los coches circulan por túneles bajo tierra. En 1968, el conflicto lingüístico provocó la caída del gobierno belga y la Universidad Católica de Lovaina se partió en dos. Escucha el episodio completo para más historias y consejos sobre qué ver.
+
+Otros idiomas y más sobre Louvain-la-Neuve: https://wanderingcities.com/es/belgium/louvain-la-neuve/
+
+Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de turismo, patrimonio y museos. La conversación y las voces están generadas por IA.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/es/es-louvain-la-neuve-1056082103-v1.mp3" length="22919604" type="audio/mpeg"/>
+      <guid isPermaLink="false">9a24fa55-c9ae-575a-bdc7-efabd2b50f60</guid>
+      <pubDate>Fri, 11 Dec 2026 06:00:50 +0000</pubDate>
+      <itunes:duration>00:23:45</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Veurne: guía de viaje e historia | El último rincón libre de Bélgica</title>
       <link>https://wanderingcities.com/es/belgium/veurne/</link>
