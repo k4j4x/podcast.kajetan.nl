@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-de-3000.jpg"/>
-    <lastBuildDate>Fri, 11 Dec 2026 06:31:40 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 07:01:33 +0000</lastBuildDate>
+    <item>
+      <title>Zoutleeuw Reiseführer &amp; Geschichte | Wo eine Zitadelle unter Wiesen liegt</title>
+      <link>https://wanderingcities.com/de/belgium/zoutleeuw/</link>
+      <description>Zoutleeuw, in Belgien, schaltet am 6. Januar im historischen Zentrum die Straßenbeleuchtung komplett ab, und Kinder ziehen als Heilige Drei Könige verkleidet mit Kerzen durch die engen gotischen Gassen und singen an den Türen. Im Jahr 1983 wurden bei einem Einbruch in die Sint-Leonarduskerk 26 Kunstwerke gestohlen, die meisten sind bis heute verschwunden. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
+
+Andere Sprachen und mehr über Zoutleeuw: https://wanderingcities.com/de/belgium/zoutleeuw/
+
+Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</description>
+      <itunes:summary>Zoutleeuw, in Belgien, schaltet am 6. Januar im historischen Zentrum die Straßenbeleuchtung komplett ab, und Kinder ziehen als Heilige Drei Könige verkleidet mit Kerzen durch die engen gotischen Gassen und singen an den Türen. Im Jahr 1983 wurden bei einem Einbruch in die Sint-Leonarduskerk 26 Kunstwerke gestohlen, die meisten sind bis heute verschwunden. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
+
+Andere Sprachen und mehr über Zoutleeuw: https://wanderingcities.com/de/belgium/zoutleeuw/
+
+Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/de/de-zoutleeuw-1528999922-v1.mp3" length="19725824" type="audio/mpeg"/>
+      <guid isPermaLink="false">4fe3084d-0789-5b07-be0b-3bb43ff37839</guid>
+      <pubDate>Fri, 11 Dec 2026 07:00:44 +0000</pubDate>
+      <itunes:duration>00:20:25</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Maaseik Reiseführer &amp; Geschichte | Warum die Industrie hier vorbeizog</title>
       <link>https://wanderingcities.com/de/belgium/maaseik/</link>

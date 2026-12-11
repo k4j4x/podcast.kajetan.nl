@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-nl-3000.jpg"/>
-    <lastBuildDate>Fri, 11 Dec 2026 06:31:41 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 07:01:33 +0000</lastBuildDate>
+    <item>
+      <title>Zoutleeuw reisgids &amp; geschiedenis | De vergeten wereldstad van Brabant</title>
+      <link>https://wanderingcities.com/nl/belgium/zoutleeuw/</link>
+      <description>Zoutleeuw, in België, zet op 6 januari alle straatverlichting in het centrum uit; kinderen verkleed als de drie wijzen trekken dan zingend langs de deuren met uitgeholde suikerbieten met een kaarsje erin. In 1213 liet hertog Hendrik I van Brabant de Kleine Gete bevaarbaar maken en stelde hij een stapelrecht in. Luister de hele aflevering voor meer verhalen en tips over wat je moet zien.
+
+Andere talen en meer over Zoutleeuw: https://wanderingcities.com/nl/belgium/zoutleeuw/
+
+Bronnen o.a. Wikipedia en Wikivoyage (CC BY-SA 4.0) en officiële websites over toerisme, erfgoed en musea. Het gesprek en de stemmen zijn door AI gegenereerd.</description>
+      <itunes:summary>Zoutleeuw, in België, zet op 6 januari alle straatverlichting in het centrum uit; kinderen verkleed als de drie wijzen trekken dan zingend langs de deuren met uitgeholde suikerbieten met een kaarsje erin. In 1213 liet hertog Hendrik I van Brabant de Kleine Gete bevaarbaar maken en stelde hij een stapelrecht in. Luister de hele aflevering voor meer verhalen en tips over wat je moet zien.
+
+Andere talen en meer over Zoutleeuw: https://wanderingcities.com/nl/belgium/zoutleeuw/
+
+Bronnen o.a. Wikipedia en Wikivoyage (CC BY-SA 4.0) en officiële websites over toerisme, erfgoed en musea. Het gesprek en de stemmen zijn door AI gegenereerd.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/nl/nl-zoutleeuw-1528999922-v1.mp3" length="22622535" type="audio/mpeg"/>
+      <guid isPermaLink="false">5246af6f-5b87-554c-813d-abe6f04abdad</guid>
+      <pubDate>Fri, 11 Dec 2026 07:01:32 +0000</pubDate>
+      <itunes:duration>00:23:26</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Maaseik reisgids &amp; geschiedenis | Waarom luiheid hier een beeld kreeg</title>
       <link>https://wanderingcities.com/nl/belgium/maaseik/</link>
