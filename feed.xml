@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-3000.jpg"/>
-    <lastBuildDate>Fri, 11 Dec 2026 06:01:30 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 06:31:40 +0000</lastBuildDate>
+    <item>
+      <title>Zoutleeuw Travel Guide &amp; History | When Poverty Froze a Town in Time</title>
+      <link>https://wanderingcities.com/belgium/zoutleeuw/?lang=en</link>
+      <description>Zoutleeuw, in Belgium, switches off the street lights in its centre every January 6 for Stetop, and children dressed as the three kings go door to door singing by candlelight. In 1676 a town fire swept through the tight streets and burned more than 100 houses to the ground in a single event. Listen to the full episode for more stories and tips on what to see.
+
+Other languages and more about Zoutleeuw: https://wanderingcities.com/belgium/zoutleeuw/?lang=en
+
+Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, heritage and museum websites. The conversation and voices are AI-generated.</description>
+      <itunes:summary>Zoutleeuw, in Belgium, switches off the street lights in its centre every January 6 for Stetop, and children dressed as the three kings go door to door singing by candlelight. In 1676 a town fire swept through the tight streets and burned more than 100 houses to the ground in a single event. Listen to the full episode for more stories and tips on what to see.
+
+Other languages and more about Zoutleeuw: https://wanderingcities.com/belgium/zoutleeuw/?lang=en
+
+Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, heritage and museum websites. The conversation and voices are AI-generated.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/wandering-cities-zoutleeuw-1528999922-v1.mp3" length="22559059" type="audio/mpeg"/>
+      <guid isPermaLink="false">4dc47006-560b-578e-a41a-8c98a9c238bb</guid>
+      <pubDate>Fri, 11 Dec 2026 06:31:40 +0000</pubDate>
+      <itunes:duration>00:23:20</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Maaseik Travel Guide &amp; History | When the Maas Moved Away</title>
       <link>https://wanderingcities.com/belgium/maaseik/?lang=en</link>
