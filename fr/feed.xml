@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-fr-3000.jpg"/>
-    <lastBuildDate>Fri, 11 Dec 2026 07:01:33 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 07:31:22 +0000</lastBuildDate>
+    <item>
+      <title>Léau : guide de voyage et histoire | Quand l'oubli a sauvé une cité</title>
+      <link>https://wanderingcities.com/fr/belgium/zoutleeuw/</link>
+      <description>Léau, en Belgique, cache dans son église Saint-Léonard une tour de pierre de 18 mètres, sculptée ailleurs puis livrée en pièces par bateaux à fond plat. En 1213, le duc Henri Ier impose que toutes les marchandises naviguant vers le sud soient déchargées et proposées à la vente à Léau. Écoutez l'épisode complet pour plus d'histoires et de conseils sur ce qu'il faut voir.
+
+Autres langues et plus sur Zoutleeuw : https://wanderingcities.com/fr/belgium/zoutleeuw/
+
+Sources, entre autres : Wikipédia et Wikivoyage (CC BY-SA 4.0) ainsi que les sites officiels du tourisme, du patrimoine et des musées. La conversation et les voix sont générées par IA.</description>
+      <itunes:summary>Léau, en Belgique, cache dans son église Saint-Léonard une tour de pierre de 18 mètres, sculptée ailleurs puis livrée en pièces par bateaux à fond plat. En 1213, le duc Henri Ier impose que toutes les marchandises naviguant vers le sud soient déchargées et proposées à la vente à Léau. Écoutez l'épisode complet pour plus d'histoires et de conseils sur ce qu'il faut voir.
+
+Autres langues et plus sur Zoutleeuw : https://wanderingcities.com/fr/belgium/zoutleeuw/
+
+Sources, entre autres : Wikipédia et Wikivoyage (CC BY-SA 4.0) ainsi que les sites officiels du tourisme, du patrimoine et des musées. La conversation et les voix sont générées par IA.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/fr/fr-zoutleeuw-1528999922-v1.mp3" length="16954359" type="audio/mpeg"/>
+      <guid isPermaLink="false">a018575a-b9e8-52b8-9075-a37e95d8d028</guid>
+      <pubDate>Fri, 11 Dec 2026 07:31:21 +0000</pubDate>
+      <itunes:duration>00:17:32</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Furnes : guide de voyage et histoire | Comment la ruine a sauvé la ville</title>
       <link>https://wanderingcities.com/fr/belgium/veurne/</link>

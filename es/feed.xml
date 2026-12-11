@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-es-3000.jpg"/>
-    <lastBuildDate>Fri, 11 Dec 2026 07:01:33 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 07:31:22 +0000</lastBuildDate>
+    <item>
+      <title>Zoutleeuw: guía de viaje e historia | Un puerto medieval lejos del mar</title>
+      <link>https://wanderingcities.com/es/belgium/zoutleeuw/</link>
+      <description>Zoutleeuw, en Bélgica, apaga las luces del centro histórico cada 6 de enero y los niños, disfrazados de Reyes Magos, cantan de puerta en puerta con linternas talladas en remolachas azucareras. La procesión de San Leonardo recorre sus calles cada lunes de Pentecostés desde 1274, y en 2024 celebró su 750 aniversario. Escucha el episodio completo para más historias y consejos sobre qué ver.
+
+Otros idiomas y más sobre Zoutleeuw: https://wanderingcities.com/es/belgium/zoutleeuw/
+
+Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de turismo, patrimonio y museos. La conversación y las voces están generadas por IA.</description>
+      <itunes:summary>Zoutleeuw, en Bélgica, apaga las luces del centro histórico cada 6 de enero y los niños, disfrazados de Reyes Magos, cantan de puerta en puerta con linternas talladas en remolachas azucareras. La procesión de San Leonardo recorre sus calles cada lunes de Pentecostés desde 1274, y en 2024 celebró su 750 aniversario. Escucha el episodio completo para más historias y consejos sobre qué ver.
+
+Otros idiomas y más sobre Zoutleeuw: https://wanderingcities.com/es/belgium/zoutleeuw/
+
+Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de turismo, patrimonio y museos. La conversación y las voces están generadas por IA.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/es/es-zoutleeuw-1528999922-v1.mp3" length="20553529" type="audio/mpeg"/>
+      <guid isPermaLink="false">fe17c2db-1ba7-5e79-a878-8ebc6a8c4906</guid>
+      <pubDate>Fri, 11 Dec 2026 07:30:45 +0000</pubDate>
+      <itunes:duration>00:21:17</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Louvain-la-Neuve: guía de viaje e historia | Peatones arriba, coches abajo</title>
       <link>https://wanderingcities.com/es/belgium/louvain-la-neuve/</link>
