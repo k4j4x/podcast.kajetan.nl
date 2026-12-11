@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://wanderingcities.com/</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://wanderingcities.com/de/</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://wanderingcities.com/nl/</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://wanderingcities.com/fr/</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://wanderingcities.com/es/</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://wanderingcities.com/it/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://wanderingcities.com/</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://wanderingcities.com/de/</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://wanderingcities.com/nl/</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://wanderingcities.com/fr/</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://wanderingcities.com/es/</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://wanderingcities.com/it/</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://wanderingcities.com/about/</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://wanderingcities.com/de/about/</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://wanderingcities.com/nl/about/</loc><lastmod>2026-11-29</lastmod></url>
@@ -954,18 +954,24 @@
   <url><loc>https://wanderingcities.com/fr/belgium/beveren/map/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://wanderingcities.com/es/belgium/beveren/map/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://wanderingcities.com/it/belgium/beveren/map/</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://wanderingcities.com/belgium/binche/</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://wanderingcities.com/de/belgium/binche/</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://wanderingcities.com/nl/belgium/binche/</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://wanderingcities.com/fr/belgium/binche/</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://wanderingcities.com/es/belgium/binche/</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://wanderingcities.com/it/belgium/binche/</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://wanderingcities.com/belgium/binche/podcast/</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://wanderingcities.com/de/belgium/binche/podcast/</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://wanderingcities.com/nl/belgium/binche/podcast/</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://wanderingcities.com/fr/belgium/binche/podcast/</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://wanderingcities.com/es/belgium/binche/podcast/</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://wanderingcities.com/it/belgium/binche/podcast/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://wanderingcities.com/belgium/binche/</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://wanderingcities.com/de/belgium/binche/</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://wanderingcities.com/nl/belgium/binche/</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://wanderingcities.com/fr/belgium/binche/</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://wanderingcities.com/es/belgium/binche/</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://wanderingcities.com/it/belgium/binche/</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://wanderingcities.com/belgium/binche/podcast/</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://wanderingcities.com/de/belgium/binche/podcast/</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://wanderingcities.com/nl/belgium/binche/podcast/</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://wanderingcities.com/fr/belgium/binche/podcast/</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://wanderingcities.com/es/belgium/binche/podcast/</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://wanderingcities.com/it/belgium/binche/podcast/</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://wanderingcities.com/belgium/binche/map/</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://wanderingcities.com/de/belgium/binche/map/</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://wanderingcities.com/nl/belgium/binche/map/</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://wanderingcities.com/fr/belgium/binche/map/</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://wanderingcities.com/es/belgium/binche/map/</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://wanderingcities.com/it/belgium/binche/map/</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://wanderingcities.com/belgium/bouillon/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://wanderingcities.com/de/belgium/bouillon/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://wanderingcities.com/nl/belgium/bouillon/</loc><lastmod>2026-12-10</lastmod></url>
