@@ -14,7 +14,48 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-fr-3000.jpg"/>
-    <lastBuildDate>Fri, 11 Dec 2026 04:38:58 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 05:41:35 +0000</lastBuildDate>
+    <item>
+      <title>Furnes : guide de voyage et histoire | Comment la ruine a sauvé la ville</title>
+      <link>https://wanderingcities.com/fr/belgium/veurne/</link>
+      <description>Furnes, en Belgique, cache dans les fondations de la tour inachevée de l'église Sainte-Walburge une citerne où des dizaines de civils se sont abrités des bombardements en mai 1940. En 1260, un embargo anglais sur la laine a arrêté les métiers à tisser de la ville et ruiné ses marchands. Écoutez l'épisode complet pour plus d'histoires et de conseils sur ce qu'il faut voir.
+
+Autres langues et plus sur Veurne : https://wanderingcities.com/fr/belgium/veurne/
+
+Sources, entre autres : Wikipédia et Wikivoyage (CC BY-SA 4.0) ainsi que les sites officiels du tourisme, du patrimoine et des musées. La conversation et les voix sont générées par IA.</description>
+      <itunes:summary>Furnes, en Belgique, cache dans les fondations de la tour inachevée de l'église Sainte-Walburge une citerne où des dizaines de civils se sont abrités des bombardements en mai 1940. En 1260, un embargo anglais sur la laine a arrêté les métiers à tisser de la ville et ruiné ses marchands. Écoutez l'épisode complet pour plus d'histoires et de conseils sur ce qu'il faut voir.
+
+Autres langues et plus sur Veurne : https://wanderingcities.com/fr/belgium/veurne/
+
+Sources, entre autres : Wikipédia et Wikivoyage (CC BY-SA 4.0) ainsi que les sites officiels du tourisme, du patrimoine et des musées. La conversation et les voix sont générées par IA.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/fr/fr-veurne-1056727573-v1.mp3" length="19415313" type="audio/mpeg"/>
+      <guid isPermaLink="false">da85f131-15e1-5bcb-99c1-1997205b6113</guid>
+      <pubDate>Fri, 11 Dec 2026 05:41:34 +0000</pubDate>
+      <itunes:duration>00:20:06</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Maseyk : guide de voyage et histoire | Quand une ville fuit les inondations</title>
+      <link>https://wanderingcities.com/fr/belgium/maaseik/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/maaseik/transcript-fr.txt" type="text/plain" language="fr"/>
+      <description>Maseyk, en Belgique, a derrière sa vieille pharmacie un jardin d'herbes médicinales replanté d'après les graines retrouvées en 1985 dans les anciennes latrines de l'officine. Vers 1230, menacés par les crues de la Meuse, les habitants ont abandonné le site d'Aldeneik pour reconstruire la ville sur une terrasse surélevée. Écoutez l'épisode complet pour plus d'histoires et de conseils sur ce qu'il faut voir.
+
+Autres langues et plus sur Maaseik : https://wanderingcities.com/fr/belgium/maaseik/
+
+Sources, entre autres : Wikipédia et Wikivoyage (CC BY-SA 4.0) ainsi que les sites officiels du tourisme, du patrimoine et des musées. La conversation et les voix sont générées par IA.</description>
+      <itunes:summary>Maseyk, en Belgique, a derrière sa vieille pharmacie un jardin d'herbes médicinales replanté d'après les graines retrouvées en 1985 dans les anciennes latrines de l'officine. Vers 1230, menacés par les crues de la Meuse, les habitants ont abandonné le site d'Aldeneik pour reconstruire la ville sur une terrasse surélevée. Écoutez l'épisode complet pour plus d'histoires et de conseils sur ce qu'il faut voir.
+
+Autres langues et plus sur Maaseik : https://wanderingcities.com/fr/belgium/maaseik/
+
+Sources, entre autres : Wikipédia et Wikivoyage (CC BY-SA 4.0) ainsi que les sites officiels du tourisme, du patrimoine et des musées. La conversation et les voix sont générées par IA.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/fr/fr-maaseik-1056459643-v1.mp3" length="24345487" type="audio/mpeg"/>
+      <guid isPermaLink="false">5c4b7abb-141f-5ea7-b895-45dbbbff6a58</guid>
+      <pubDate>Fri, 11 Dec 2026 05:33:59 +0000</pubDate>
+      <itunes:duration>00:25:14</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Huy : guide de voyage et histoire | Quatre merveilles sur la Meuse</title>
       <link>https://wanderingcities.com/fr/belgium/huy/</link>
@@ -50,10 +91,10 @@ Sources, entre autres : Wikipédia et Wikivoyage (CC BY-SA 4.0) ainsi que les si
 Autres langues et plus sur Geraardsbergen : https://wanderingcities.com/fr/belgium/geraardsbergen/
 
 Sources, entre autres : Wikipédia et Wikivoyage (CC BY-SA 4.0) ainsi que les sites officiels du tourisme, du patrimoine et des musées. La conversation et les voix sont générées par IA.</itunes:summary>
-      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/fr/fr-geraardsbergen-1056572611-v1.mp3" length="12452039" type="audio/mpeg"/>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/fr/fr-geraardsbergen-1056572611-v2.mp3" length="18697185" type="audio/mpeg"/>
       <guid isPermaLink="false">a38b156f-ccc9-5046-83ae-9693f417b826</guid>
       <pubDate>Thu, 10 Dec 2026 02:30:31 +0000</pubDate>
-      <itunes:duration>00:12:50</itunes:duration>
+      <itunes:duration>00:19:21</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>

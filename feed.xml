@@ -14,7 +14,28 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-3000.jpg"/>
-    <lastBuildDate>Fri, 11 Dec 2026 04:38:58 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 05:41:35 +0000</lastBuildDate>
+    <item>
+      <title>Maaseik Travel Guide &amp; History | When the Maas Moved Away</title>
+      <link>https://wanderingcities.com/belgium/maaseik/?lang=en</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/maaseik/transcript-en.txt" type="text/plain" language="en"/>
+      <description>Maaseik, in Belgium, has a herb garden behind its museum pharmacy that was replanted from seeds archaeologists sifted out of apothecary Thomas Bati's centuries-old cesspit. In 1684 a fire destroyed one third of the town, and wooden houses were banned from then on, so everything was rebuilt in stone. Listen to the full episode for more stories and tips on what to see.
+
+Other languages and more about Maaseik: https://wanderingcities.com/belgium/maaseik/?lang=en
+
+Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, heritage and museum websites. The conversation and voices are AI-generated.</description>
+      <itunes:summary>Maaseik, in Belgium, has a herb garden behind its museum pharmacy that was replanted from seeds archaeologists sifted out of apothecary Thomas Bati's centuries-old cesspit. In 1684 a fire destroyed one third of the town, and wooden houses were banned from then on, so everything was rebuilt in stone. Listen to the full episode for more stories and tips on what to see.
+
+Other languages and more about Maaseik: https://wanderingcities.com/belgium/maaseik/?lang=en
+
+Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, heritage and museum websites. The conversation and voices are AI-generated.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/wandering-cities-maaseik-1056459643-v1.mp3" length="20527766" type="audio/mpeg"/>
+      <guid isPermaLink="false">ce682b14-1868-508b-8781-01807bd07074</guid>
+      <pubDate>Fri, 11 Dec 2026 05:32:16 +0000</pubDate>
+      <itunes:duration>00:21:13</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Veurne Travel Guide &amp; History | How a Town Became the Sleepers</title>
       <link>https://wanderingcities.com/belgium/veurne/?lang=en</link>
@@ -71,10 +92,10 @@ Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, he
 Other languages and more about Geraardsbergen: https://wanderingcities.com/belgium/geraardsbergen/?lang=en
 
 Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, heritage and museum websites. The conversation and voices are AI-generated.</itunes:summary>
-      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/wandering-cities-geraardsbergen-1056572611-v1.mp3" length="19468670" type="audio/mpeg"/>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/wandering-cities-geraardsbergen-1056572611-v2.mp3" length="20694544" type="audio/mpeg"/>
       <guid isPermaLink="false">2e89c9ca-e2a6-548a-a843-353c413e083b</guid>
       <pubDate>Thu, 10 Dec 2026 02:01:53 +0000</pubDate>
-      <itunes:duration>00:20:07</itunes:duration>
+      <itunes:duration>00:21:24</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>

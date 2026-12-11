@@ -14,7 +14,28 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-nl-3000.jpg"/>
-    <lastBuildDate>Fri, 11 Dec 2026 04:38:58 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 05:41:35 +0000</lastBuildDate>
+    <item>
+      <title>Maaseik reisgids &amp; geschiedenis | Waarom luiheid hier een beeld kreeg</title>
+      <link>https://wanderingcities.com/nl/belgium/maaseik/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/maaseik/transcript-nl.txt" type="text/plain" language="nl"/>
+      <description>Maaseik, in België, hakte in 1864 zijn eeuwenoude stadseik om voor het standbeeld van Jan en Hubert van Eyck, en maakte van het hout stoelen voor de raadzaal. Rond 1230 braken de inwoners hun houten huizen af en verhuisden de hele gemeenschap naar een hoger rivierterras, weg van de overstromende Maas. Luister de hele aflevering voor meer verhalen en tips over wat je moet zien.
+
+Andere talen en meer over Maaseik: https://wanderingcities.com/nl/belgium/maaseik/
+
+Bronnen o.a. Wikipedia en Wikivoyage (CC BY-SA 4.0) en officiële websites over toerisme, erfgoed en musea. Het gesprek en de stemmen zijn door AI gegenereerd.</description>
+      <itunes:summary>Maaseik, in België, hakte in 1864 zijn eeuwenoude stadseik om voor het standbeeld van Jan en Hubert van Eyck, en maakte van het hout stoelen voor de raadzaal. Rond 1230 braken de inwoners hun houten huizen af en verhuisden de hele gemeenschap naar een hoger rivierterras, weg van de overstromende Maas. Luister de hele aflevering voor meer verhalen en tips over wat je moet zien.
+
+Andere talen en meer over Maaseik: https://wanderingcities.com/nl/belgium/maaseik/
+
+Bronnen o.a. Wikipedia en Wikivoyage (CC BY-SA 4.0) en officiële websites over toerisme, erfgoed en musea. Het gesprek en de stemmen zijn door AI gegenereerd.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/nl/nl-maaseik-1056459643-v1.mp3" length="23978394" type="audio/mpeg"/>
+      <guid isPermaLink="false">099b660e-720e-501e-bc9a-9514a35ec44d</guid>
+      <pubDate>Fri, 11 Dec 2026 05:36:08 +0000</pubDate>
+      <itunes:duration>00:24:51</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Veurne reisgids &amp; geschiedenis | Hoe armoede een stad bewaarde</title>
       <link>https://wanderingcities.com/nl/belgium/veurne/</link>
