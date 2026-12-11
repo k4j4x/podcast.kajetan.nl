@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-it-3000.jpg"/>
-    <lastBuildDate>Fri, 11 Dec 2026 07:31:22 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 08:00:46 +0000</lastBuildDate>
+    <item>
+      <title>Zoutleeuw: guida di viaggio e storia | I tesori gotici sfuggiti ai saccheggi</title>
+      <link>https://wanderingcities.com/it/belgium/zoutleeuw/</link>
+      <description>Zoutleeuw, in Belgio, la notte del 6 gennaio spegne l'illuminazione pubblica del centro e la sostituisce con candele, mentre i bambini girano per le strade cantando con enormi barbabietole intagliate: è lo Staketup. La processione di San Leonardo, con più di 300 comparse, si ripete il lunedì di Pentecoste ininterrottamente dall'anno 1274. Ascolta l'episodio completo per altre storie e consigli su cosa vedere.
+
+Altre lingue e altro su Zoutleeuw: https://wanderingcities.com/it/belgium/zoutleeuw/
+
+Fonti, tra le altre: Wikipedia e Wikivoyage (CC BY-SA 4.0) e siti ufficiali di turismo, patrimonio e musei. La conversazione e le voci sono generate dall'IA.</description>
+      <itunes:summary>Zoutleeuw, in Belgio, la notte del 6 gennaio spegne l'illuminazione pubblica del centro e la sostituisce con candele, mentre i bambini girano per le strade cantando con enormi barbabietole intagliate: è lo Staketup. La processione di San Leonardo, con più di 300 comparse, si ripete il lunedì di Pentecoste ininterrottamente dall'anno 1274. Ascolta l'episodio completo per altre storie e consigli su cosa vedere.
+
+Altre lingue e altro su Zoutleeuw: https://wanderingcities.com/it/belgium/zoutleeuw/
+
+Fonti, tra le altre: Wikipedia e Wikivoyage (CC BY-SA 4.0) e siti ufficiali di turismo, patrimonio e musei. La conversazione e le voci sono generate dall'IA.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/it/it-zoutleeuw-1528999922-v1.mp3" length="20659510" type="audio/mpeg"/>
+      <guid isPermaLink="false">5e98c29d-47b8-5e3a-a734-32bf99922705</guid>
+      <pubDate>Fri, 11 Dec 2026 08:00:44 +0000</pubDate>
+      <itunes:duration>00:21:23</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Louvain-la-Neuve: guida di viaggio e storia | Una città su una lastra di cemento</title>
       <link>https://wanderingcities.com/it/belgium/louvain-la-neuve/</link>
