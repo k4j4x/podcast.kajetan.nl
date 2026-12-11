@@ -14,10 +14,11 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-fr-3000.jpg"/>
-    <lastBuildDate>Fri, 11 Dec 2026 01:58:04 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 04:38:58 +0000</lastBuildDate>
     <item>
       <title>Huy : guide de voyage et histoire | Quatre merveilles sur la Meuse</title>
       <link>https://wanderingcities.com/fr/belgium/huy/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/huy/transcript-fr.txt" type="text/plain" language="fr"/>
       <description>Huy, en Belgique, a sur sa grande place un carillon de 37 cloches qui joue la Brabançonne à chaque heure pile ; deux de ces cloches datent de 1406. En 1066, le prince-évêque de Liège Théodouin de Bavière accorde aux habitants une charte des franchises en échange de leur argent pour reconstruire l'église. Écoutez l'épisode complet pour plus d'histoires et de conseils sur ce qu'il faut voir.
 
 Autres langues et plus sur Huy : https://wanderingcities.com/fr/belgium/huy/

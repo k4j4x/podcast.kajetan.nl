@@ -14,10 +14,11 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-de-3000.jpg"/>
-    <lastBuildDate>Fri, 11 Dec 2026 01:58:04 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 04:38:58 +0000</lastBuildDate>
     <item>
       <title>Veurne Reiseführer &amp; Geschichte | Warum eine Stadt zu Schläfern wurde</title>
       <link>https://wanderingcities.com/de/belgium/veurne/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/veurne/transcript-de.txt" type="text/plain" language="de"/>
       <description>Veurne, in Belgien, hat ein tiefes, leeres Fundament für einen Kirchturm, der nie gebaut wurde: In diese „Ziterne“ krochen im Mai 1940 Hunderte Bürger und suchten tagelang Schutz vor dem Artilleriebeschuss. 1270 verhängte England ein Embargo auf Wollexporte, die Tuchindustrie der Stadt brach zusammen – daher stammt der Spitzname „die Schläfer“. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
 
 Andere Sprachen und mehr über Veurne: https://wanderingcities.com/de/belgium/veurne/

@@ -14,10 +14,11 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-es-3000.jpg"/>
-    <lastBuildDate>Fri, 11 Dec 2026 01:58:05 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 04:38:59 +0000</lastBuildDate>
     <item>
       <title>Huy: guía de viaje e historia | La ciudad belga de los millonarios</title>
       <link>https://wanderingcities.com/es/belgium/huy/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/huy/transcript-es.txt" type="text/plain" language="es"/>
       <description>Huy, en Bélgica, tiene en la Grand Place una fuente de bronce de 1406 coronada por el cuerneu, el vigilante que tocaba el cuerno si se acercaban tropas enemigas. En 1066, los vecinos entregaron la mitad de sus bienes muebles al príncipe obispo Theoduin de Baviera y obtuvieron la primera carta de libertades de Europa occidental. Escucha el episodio completo para más historias y consejos sobre qué ver.
 
 Otros idiomas y más sobre Huy: https://wanderingcities.com/es/belgium/huy/

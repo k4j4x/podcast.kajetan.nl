@@ -14,10 +14,11 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-3000.jpg"/>
-    <lastBuildDate>Fri, 11 Dec 2026 01:58:04 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 04:38:58 +0000</lastBuildDate>
     <item>
       <title>Veurne Travel Guide &amp; History | How a Town Became the Sleepers</title>
       <link>https://wanderingcities.com/belgium/veurne/?lang=en</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/veurne/transcript-en.txt" type="text/plain" language="en"/>
       <description>Veurne, in Belgium, is where Marie Curie came to a college turned military hospital in World War I and ran her mobile X-ray machines on a dynamo hooked to the engine of her car. In 1270, trade with England stalled over disputes, the town's economy plummeted, and locals earned the nickname "the sleepers. Listen to the full episode for more stories and tips on what to see.
 
 Other languages and more about Veurne: https://wanderingcities.com/belgium/veurne/?lang=en

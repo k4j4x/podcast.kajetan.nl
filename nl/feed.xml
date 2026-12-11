@@ -14,10 +14,11 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-nl-3000.jpg"/>
-    <lastBuildDate>Fri, 11 Dec 2026 01:58:04 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 04:38:58 +0000</lastBuildDate>
     <item>
       <title>Veurne reisgids &amp; geschiedenis | Hoe armoede een stad bewaarde</title>
       <link>https://wanderingcities.com/nl/belgium/veurne/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/veurne/transcript-nl.txt" type="text/plain" language="nl"/>
       <description>Veurne, in België, heeft een citerne in het stadspark: de fundering van een kerktoren die nooit gebouwd werd, waar inwoners in mei 1940 dagenlang schuilden voor de bommen. In 1270 stelde de Engelse koning een totaal embargo in na een handelsconflict met gravin Margareta van Constantinopel, en viel de wolhandel van de stad stil. Luister de hele aflevering voor meer verhalen en tips over wat je moet zien.
 
 Andere talen en meer over Veurne: https://wanderingcities.com/nl/belgium/veurne/
@@ -38,6 +39,7 @@ Bronnen o.a. Wikipedia en Wikivoyage (CC BY-SA 4.0) en officiële websites over 
     <item>
       <title>Hoei reisgids &amp; geschiedenis | Waarom burgers hun burcht sloopten</title>
       <link>https://wanderingcities.com/nl/belgium/huy/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/huy/transcript-nl.txt" type="text/plain" language="nl"/>
       <description>Hoei, in België, is de stad waar de inwoners in 1717 met blote handen hun eigen kasteel op de rots afbraken, in de hoop dat buitenlandse legers hun voortuinen niet meer zouden platbranden. In 1066 kochten de burgers hun vrijheidsrechten af door mee te betalen aan een nieuwe collegiale kerk van de prins-bisschop. Luister de hele aflevering voor meer verhalen en tips over wat je moet zien.
 
 Andere talen en meer over Huy: https://wanderingcities.com/nl/belgium/huy/
