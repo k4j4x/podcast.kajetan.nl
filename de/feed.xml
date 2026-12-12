@@ -14,7 +14,28 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-de-3000.jpg"/>
-    <lastBuildDate>Sat, 12 Dec 2026 04:46:08 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 05:34:12 +0000</lastBuildDate>
+    <item>
+      <title>Zonnebeke Reiseführer &amp; Geschichte | Aus dem Schlamm zurück ins Leben</title>
+      <link>https://wanderingcities.com/de/belgium/zonnebeke/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/zonnebeke/transcript-de.txt" type="text/plain" language="de"/>
+      <description>Zonnebeke, in Belgien: In Beselare hängen Wochen vor dem Hexenzug überall Hexenpuppen in den Straßen – der Umzug fällt angeblich auf den Todestag der Oberhexe Sefa Bubbels. Im Oktober 1917 nahmen australische Truppen unter schwersten Verlusten einen deutschen Bunker ein, auf dem heute das große Opferkreuz des britischen Soldatenfriedhofs steht. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
+
+Andere Sprachen und mehr über Zonnebeke: https://wanderingcities.com/de/belgium/zonnebeke/
+
+Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</description>
+      <itunes:summary>Zonnebeke, in Belgien: In Beselare hängen Wochen vor dem Hexenzug überall Hexenpuppen in den Straßen – der Umzug fällt angeblich auf den Todestag der Oberhexe Sefa Bubbels. Im Oktober 1917 nahmen australische Truppen unter schwersten Verlusten einen deutschen Bunker ein, auf dem heute das große Opferkreuz des britischen Soldatenfriedhofs steht. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
+
+Andere Sprachen und mehr über Zonnebeke: https://wanderingcities.com/de/belgium/zonnebeke/
+
+Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/de/de-zonnebeke-1056453121-v1.mp3" length="18147184" type="audio/mpeg"/>
+      <guid isPermaLink="false">07cc2793-8093-5fdd-9eab-78dde9cf7bd5</guid>
+      <pubDate>Sat, 12 Dec 2026 05:30:39 +0000</pubDate>
+      <itunes:duration>00:18:47</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Zoutleeuw Reiseführer &amp; Geschichte | Wo eine Zitadelle unter Wiesen liegt</title>
       <link>https://wanderingcities.com/de/belgium/zoutleeuw/</link>
@@ -113,10 +134,10 @@ Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites 
 Andere Sprachen und mehr über Geraardsbergen: https://wanderingcities.com/de/belgium/geraardsbergen/
 
 Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</itunes:summary>
-      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/de/de-geraardsbergen-1056572611-v1.mp3" length="23502501" type="audio/mpeg"/>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/de/de-geraardsbergen-1056572611-v3.mp3" length="15141646" type="audio/mpeg"/>
       <guid isPermaLink="false">944220e3-d0f1-5648-a376-283b3a32e4ad</guid>
       <pubDate>Thu, 10 Dec 2026 02:01:05 +0000</pubDate>
-      <itunes:duration>00:24:21</itunes:duration>
+      <itunes:duration>00:15:39</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>

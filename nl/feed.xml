@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-nl-3000.jpg"/>
-    <lastBuildDate>Sat, 12 Dec 2026 04:46:09 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 05:34:12 +0000</lastBuildDate>
+    <item>
+      <title>Zonnebeke reisgids &amp; geschiedenis | Van oorlogsmodder tot bananentaart</title>
+      <link>https://wanderingcities.com/nl/belgium/zonnebeke/</link>
+      <description>Zonnebeke, in België, bakt een knalgele zonnetaart met banaan en marsepijn, en het heksendorp Beselare antwoordt met de bezemtaart: ook banaan, maar met roze marsepijn. Tussen 1921 en 1924 bouwde het dorp, dat in de oorlog volledig verwoest was, de Onze-Lieve-Vrouwekerk als allereerste ultramoderne kerk van België. Luister de hele aflevering voor meer verhalen en tips over wat je moet zien.
+
+Andere talen en meer over Zonnebeke: https://wanderingcities.com/nl/belgium/zonnebeke/
+
+Bronnen o.a. Wikipedia en Wikivoyage (CC BY-SA 4.0) en officiële websites over toerisme, erfgoed en musea. Het gesprek en de stemmen zijn door AI gegenereerd.</description>
+      <itunes:summary>Zonnebeke, in België, bakt een knalgele zonnetaart met banaan en marsepijn, en het heksendorp Beselare antwoordt met de bezemtaart: ook banaan, maar met roze marsepijn. Tussen 1921 en 1924 bouwde het dorp, dat in de oorlog volledig verwoest was, de Onze-Lieve-Vrouwekerk als allereerste ultramoderne kerk van België. Luister de hele aflevering voor meer verhalen en tips over wat je moet zien.
+
+Andere talen en meer over Zonnebeke: https://wanderingcities.com/nl/belgium/zonnebeke/
+
+Bronnen o.a. Wikipedia en Wikivoyage (CC BY-SA 4.0) en officiële websites over toerisme, erfgoed en musea. Het gesprek en de stemmen zijn door AI gegenereerd.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/nl/nl-zonnebeke-1056453121-v1.mp3" length="18755577" type="audio/mpeg"/>
+      <guid isPermaLink="false">1496895a-c0f7-50ca-911e-57f07a814ff3</guid>
+      <pubDate>Sat, 12 Dec 2026 05:32:34 +0000</pubDate>
+      <itunes:duration>00:19:25</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Zoutleeuw reisgids &amp; geschiedenis | De vergeten wereldstad van Brabant</title>
       <link>https://wanderingcities.com/nl/belgium/zoutleeuw/</link>
@@ -113,10 +133,10 @@ Bronnen o.a. Wikipedia en Wikivoyage (CC BY-SA 4.0) en officiële websites over 
 Andere talen en meer over Geraardsbergen: https://wanderingcities.com/nl/belgium/geraardsbergen/
 
 Bronnen o.a. Wikipedia en Wikivoyage (CC BY-SA 4.0) en officiële websites over toerisme, erfgoed en musea. Het gesprek en de stemmen zijn door AI gegenereerd.</itunes:summary>
-      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/nl/nl-geraardsbergen-1056572611-v1.mp3" length="29674760" type="audio/mpeg"/>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/nl/nl-geraardsbergen-1056572611-v3.mp3" length="13276968" type="audio/mpeg"/>
       <guid isPermaLink="false">7008e7ce-e17c-55df-b876-baea785a8d91</guid>
       <pubDate>Thu, 10 Dec 2026 02:31:50 +0000</pubDate>
-      <itunes:duration>00:30:47</itunes:duration>
+      <itunes:duration>00:13:42</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
@@ -155,10 +175,10 @@ Bronnen o.a. Wikipedia en Wikivoyage (CC BY-SA 4.0) en officiële websites over 
 Andere talen en meer over Binche: https://wanderingcities.com/nl/belgium/binche/
 
 Bronnen o.a. Wikipedia en Wikivoyage (CC BY-SA 4.0) en officiële websites over toerisme, erfgoed en musea. Het gesprek en de stemmen zijn door AI gegenereerd.</itunes:summary>
-      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/nl/nl-binche-1056520553-v1.mp3" length="13399426" type="audio/mpeg"/>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/nl/nl-binche-1056520553-v3.mp3" length="15217548" type="audio/mpeg"/>
       <guid isPermaLink="false">b49641ab-3707-5938-b50b-43e2219a50ee</guid>
       <pubDate>Thu, 10 Dec 2026 00:01:14 +0000</pubDate>
-      <itunes:duration>00:13:50</itunes:duration>
+      <itunes:duration>00:15:44</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>

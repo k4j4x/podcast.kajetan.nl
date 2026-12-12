@@ -14,7 +14,28 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-3000.jpg"/>
-    <lastBuildDate>Sat, 12 Dec 2026 04:46:08 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 05:34:11 +0000</lastBuildDate>
+    <item>
+      <title>Zonnebeke Travel Guide &amp; History | Rising from the Mud of Passendale</title>
+      <link>https://wanderingcities.com/belgium/zonnebeke/?lang=en</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/zonnebeke/transcript-en.txt" type="text/plain" language="en"/>
+      <description>Zonnebeke, in Belgium, has a village known as the witch village, where the broom cake comes with vanilla pudding, banana and a top layer of bright pink marzipan. In 1932, just 14 years after the armistice, locals set up a cheese factory in Passendale, a name the world knows for the 1917 battle in the mud. Listen to the full episode for more stories and tips on what to see.
+
+Other languages and more about Zonnebeke: https://wanderingcities.com/belgium/zonnebeke/?lang=en
+
+Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, heritage and museum websites. The conversation and voices are AI-generated.</description>
+      <itunes:summary>Zonnebeke, in Belgium, has a village known as the witch village, where the broom cake comes with vanilla pudding, banana and a top layer of bright pink marzipan. In 1932, just 14 years after the armistice, locals set up a cheese factory in Passendale, a name the world knows for the 1917 battle in the mud. Listen to the full episode for more stories and tips on what to see.
+
+Other languages and more about Zonnebeke: https://wanderingcities.com/belgium/zonnebeke/?lang=en
+
+Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, heritage and museum websites. The conversation and voices are AI-generated.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/wandering-cities-zonnebeke-1056453121-v1.mp3" length="16254980" type="audio/mpeg"/>
+      <guid isPermaLink="false">80623933-1dbe-505f-b868-f085afcf72d3</guid>
+      <pubDate>Sat, 12 Dec 2026 05:31:14 +0000</pubDate>
+      <itunes:duration>00:16:46</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Zoutleeuw Travel Guide &amp; History | When Poverty Froze a Town in Time</title>
       <link>https://wanderingcities.com/belgium/zoutleeuw/?lang=en</link>

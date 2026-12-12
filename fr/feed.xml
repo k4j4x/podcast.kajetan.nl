@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-fr-3000.jpg"/>
-    <lastBuildDate>Sat, 12 Dec 2026 04:46:09 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 05:34:12 +0000</lastBuildDate>
+    <item>
+      <title>Zonnebeke : guide de voyage et histoire | Des tranchées de 1917 aux sorcières</title>
+      <link>https://wanderingcities.com/fr/belgium/zonnebeke/</link>
+      <description>Zonnebeke, en Belgique, cache sous son église Notre-Dame moderniste en briques jaunes un abri souterrain sombre et humide, creusé en 1918 par la 171e compagnie britannique. En 1921, Léonie est élue à Geluveld et devient la première femme bourgmestre de Belgique ; la bière locale Léonie, à 6,3°, lui rend hommage. Écoutez l'épisode complet pour plus d'histoires et de conseils sur ce qu'il faut voir.
+
+Autres langues et plus sur Zonnebeke : https://wanderingcities.com/fr/belgium/zonnebeke/
+
+Sources, entre autres : Wikipédia et Wikivoyage (CC BY-SA 4.0) ainsi que les sites officiels du tourisme, du patrimoine et des musées. La conversation et les voix sont générées par IA.</description>
+      <itunes:summary>Zonnebeke, en Belgique, cache sous son église Notre-Dame moderniste en briques jaunes un abri souterrain sombre et humide, creusé en 1918 par la 171e compagnie britannique. En 1921, Léonie est élue à Geluveld et devient la première femme bourgmestre de Belgique ; la bière locale Léonie, à 6,3°, lui rend hommage. Écoutez l'épisode complet pour plus d'histoires et de conseils sur ce qu'il faut voir.
+
+Autres langues et plus sur Zonnebeke : https://wanderingcities.com/fr/belgium/zonnebeke/
+
+Sources, entre autres : Wikipédia et Wikivoyage (CC BY-SA 4.0) ainsi que les sites officiels du tourisme, du patrimoine et des musées. La conversation et les voix sont générées par IA.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/fr/fr-zonnebeke-1056453121-v1.mp3" length="18001785" type="audio/mpeg"/>
+      <guid isPermaLink="false">afa90fb6-900f-54db-bd02-41f1e73aa9c2</guid>
+      <pubDate>Sat, 12 Dec 2026 05:31:53 +0000</pubDate>
+      <itunes:duration>00:18:37</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Léau : guide de voyage et histoire | Quand l'oubli a sauvé une cité</title>
       <link>https://wanderingcities.com/fr/belgium/zoutleeuw/</link>
