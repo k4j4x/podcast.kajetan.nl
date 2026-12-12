@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-de-3000.jpg"/>
-    <lastBuildDate>Sat, 12 Dec 2026 07:31:32 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 08:01:15 +0000</lastBuildDate>
+    <item>
+      <title>Stablo Reiseführer &amp; Geschichte | Spott in weißen Mönchskutten</title>
+      <link>https://wanderingcities.com/de/belgium/stavelot/</link>
+      <description>Stablo, in Belgien, erlebt jedes Frühjahr Hunderte Menschen in weißen Mönchskutten und Masken mit langen roten Nasen, die Zuschauer mit Konfetti bewerfen und ihnen mit getrockneten Schweinsblasen auf den Kopf schlagen. 1499 verbot der Fürstabt seinen Mönchen, Karneval zu feiern – ab 1502 verkleideten sich die Bürger selbst als Mönche, um die Obrigkeit zu verspotten. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
+
+Andere Sprachen und mehr über Stavelot: https://wanderingcities.com/de/belgium/stavelot/
+
+Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</description>
+      <itunes:summary>Stablo, in Belgien, erlebt jedes Frühjahr Hunderte Menschen in weißen Mönchskutten und Masken mit langen roten Nasen, die Zuschauer mit Konfetti bewerfen und ihnen mit getrockneten Schweinsblasen auf den Kopf schlagen. 1499 verbot der Fürstabt seinen Mönchen, Karneval zu feiern – ab 1502 verkleideten sich die Bürger selbst als Mönche, um die Obrigkeit zu verspotten. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
+
+Andere Sprachen und mehr über Stavelot: https://wanderingcities.com/de/belgium/stavelot/
+
+Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/de/de-stavelot-1528999923-v1.mp3" length="21629606" type="audio/mpeg"/>
+      <guid isPermaLink="false">79f67e5c-6a12-5ed2-84f0-9d4893dfad00</guid>
+      <pubDate>Sat, 12 Dec 2026 08:00:48 +0000</pubDate>
+      <itunes:duration>00:22:24</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Villers-la-Ville Reiseführer &amp; Geschichte | Gleise mitten durch die Abtei</title>
       <link>https://wanderingcities.com/de/belgium/villers-la-ville/</link>

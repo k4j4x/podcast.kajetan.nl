@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-3000.jpg"/>
-    <lastBuildDate>Sat, 12 Dec 2026 07:31:32 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 08:01:15 +0000</lastBuildDate>
+    <item>
+      <title>Stavelot Travel Guide &amp; History | Mocking Monks in White Robes</title>
+      <link>https://wanderingcities.com/belgium/stavelot/?lang=en</link>
+      <description>Stavelot, in Belgium, holds a carnival where locals dressed as monks in white robes and long red noses run through town hitting bystanders with dried pig bladders. In 1899 the French poet Guillaume Apollinaire spent the summer in Stavelot, then he and his brother slipped out at dawn in October without paying their hotel bill. Listen to the full episode for more stories and tips on what to see.
+
+Other languages and more about Stavelot: https://wanderingcities.com/belgium/stavelot/?lang=en
+
+Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, heritage and museum websites. The conversation and voices are AI-generated.</description>
+      <itunes:summary>Stavelot, in Belgium, holds a carnival where locals dressed as monks in white robes and long red noses run through town hitting bystanders with dried pig bladders. In 1899 the French poet Guillaume Apollinaire spent the summer in Stavelot, then he and his brother slipped out at dawn in October without paying their hotel bill. Listen to the full episode for more stories and tips on what to see.
+
+Other languages and more about Stavelot: https://wanderingcities.com/belgium/stavelot/?lang=en
+
+Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, heritage and museum websites. The conversation and voices are AI-generated.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/wandering-cities-stavelot-1528999923-v1.mp3" length="12590308" type="audio/mpeg"/>
+      <guid isPermaLink="false">a79f675a-a108-5f55-8bf4-3c03f2455780</guid>
+      <pubDate>Sat, 12 Dec 2026 08:01:15 +0000</pubDate>
+      <itunes:duration>00:12:57</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Villers-la-Ville Travel Guide &amp; History | A Train Through the Abbey</title>
       <link>https://wanderingcities.com/belgium/villers-la-ville/?lang=en</link>
