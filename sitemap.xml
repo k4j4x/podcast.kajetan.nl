@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://wanderingcities.com/</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://wanderingcities.com/de/</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://wanderingcities.com/nl/</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://wanderingcities.com/fr/</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://wanderingcities.com/es/</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://wanderingcities.com/it/</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://wanderingcities.com/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://wanderingcities.com/de/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://wanderingcities.com/nl/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://wanderingcities.com/fr/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://wanderingcities.com/es/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://wanderingcities.com/it/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://wanderingcities.com/about/</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://wanderingcities.com/de/about/</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://wanderingcities.com/nl/about/</loc><lastmod>2026-11-29</lastmod></url>
@@ -2112,18 +2112,24 @@
   <url><loc>https://wanderingcities.com/fr/netherlands/hulst/story/</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://wanderingcities.com/es/netherlands/hulst/story/</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://wanderingcities.com/it/netherlands/hulst/story/</loc><lastmod>2026-11-29</lastmod></url>
-  <url><loc>https://wanderingcities.com/belgium/huy/</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://wanderingcities.com/de/belgium/huy/</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://wanderingcities.com/nl/belgium/huy/</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://wanderingcities.com/fr/belgium/huy/</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://wanderingcities.com/es/belgium/huy/</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://wanderingcities.com/it/belgium/huy/</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://wanderingcities.com/belgium/huy/podcast/</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://wanderingcities.com/de/belgium/huy/podcast/</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://wanderingcities.com/nl/belgium/huy/podcast/</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://wanderingcities.com/fr/belgium/huy/podcast/</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://wanderingcities.com/es/belgium/huy/podcast/</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://wanderingcities.com/it/belgium/huy/podcast/</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://wanderingcities.com/belgium/huy/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://wanderingcities.com/de/belgium/huy/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://wanderingcities.com/nl/belgium/huy/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://wanderingcities.com/fr/belgium/huy/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://wanderingcities.com/es/belgium/huy/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://wanderingcities.com/it/belgium/huy/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://wanderingcities.com/belgium/huy/podcast/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://wanderingcities.com/de/belgium/huy/podcast/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://wanderingcities.com/nl/belgium/huy/podcast/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://wanderingcities.com/fr/belgium/huy/podcast/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://wanderingcities.com/es/belgium/huy/podcast/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://wanderingcities.com/it/belgium/huy/podcast/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://wanderingcities.com/belgium/huy/map/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://wanderingcities.com/de/belgium/huy/map/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://wanderingcities.com/nl/belgium/huy/map/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://wanderingcities.com/fr/belgium/huy/map/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://wanderingcities.com/es/belgium/huy/map/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://wanderingcities.com/it/belgium/huy/map/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://wanderingcities.com/netherlands/kaatsheuvel/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://wanderingcities.com/de/netherlands/kaatsheuvel/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://wanderingcities.com/nl/netherlands/kaatsheuvel/</loc><lastmod>2026-12-05</lastmod></url>
