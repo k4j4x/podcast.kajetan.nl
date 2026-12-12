@@ -14,10 +14,11 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-de-3000.jpg"/>
-    <lastBuildDate>Sat, 12 Dec 2026 01:45:43 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 04:46:08 +0000</lastBuildDate>
     <item>
       <title>Zoutleeuw Reiseführer &amp; Geschichte | Wo eine Zitadelle unter Wiesen liegt</title>
       <link>https://wanderingcities.com/de/belgium/zoutleeuw/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/zoutleeuw/transcript-de.txt" type="text/plain" language="de"/>
       <description>Zoutleeuw, in Belgien, schaltet am 6. Januar im historischen Zentrum die Straßenbeleuchtung komplett ab, und Kinder ziehen als Heilige Drei Könige verkleidet mit Kerzen durch die engen gotischen Gassen und singen an den Türen. Im Jahr 1983 wurden bei einem Einbruch in die Sint-Leonarduskerk 26 Kunstwerke gestohlen, die meisten sind bis heute verschwunden. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
 
 Andere Sprachen und mehr über Zoutleeuw: https://wanderingcities.com/de/belgium/zoutleeuw/

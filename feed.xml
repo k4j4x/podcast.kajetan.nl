@@ -14,10 +14,11 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-3000.jpg"/>
-    <lastBuildDate>Sat, 12 Dec 2026 01:45:42 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 04:46:08 +0000</lastBuildDate>
     <item>
       <title>Zoutleeuw Travel Guide &amp; History | When Poverty Froze a Town in Time</title>
       <link>https://wanderingcities.com/belgium/zoutleeuw/?lang=en</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/zoutleeuw/transcript-en.txt" type="text/plain" language="en"/>
       <description>Zoutleeuw, in Belgium, switches off the street lights in its centre every January 6 for Stetop, and children dressed as the three kings go door to door singing by candlelight. In 1676 a town fire swept through the tight streets and burned more than 100 houses to the ground in a single event. Listen to the full episode for more stories and tips on what to see.
 
 Other languages and more about Zoutleeuw: https://wanderingcities.com/belgium/zoutleeuw/?lang=en
