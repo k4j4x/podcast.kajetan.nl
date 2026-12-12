@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-3000.jpg"/>
-    <lastBuildDate>Sat, 12 Dec 2026 06:01:22 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 06:31:33 +0000</lastBuildDate>
+    <item>
+      <title>Villers-la-Ville Travel Guide &amp; History | A Train Through the Abbey</title>
+      <link>https://wanderingcities.com/belgium/villers-la-ville/?lang=en</link>
+      <description>Villers-la-Ville, in Belgium, has a railway line that was laid straight through the gardens of the abbot's palace instead of going around them. In 1796, after the French Revolution dissolved the monastic orders, the abbey was sold to a materials merchant who ripped out its lead, slate and bricks. Listen to the full episode for more stories and tips on what to see.
+
+Other languages and more about Villers-la-Ville: https://wanderingcities.com/belgium/villers-la-ville/?lang=en
+
+Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, heritage and museum websites. The conversation and voices are AI-generated.</description>
+      <itunes:summary>Villers-la-Ville, in Belgium, has a railway line that was laid straight through the gardens of the abbot's palace instead of going around them. In 1796, after the French Revolution dissolved the monastic orders, the abbey was sold to a materials merchant who ripped out its lead, slate and bricks. Listen to the full episode for more stories and tips on what to see.
+
+Other languages and more about Villers-la-Ville: https://wanderingcities.com/belgium/villers-la-ville/?lang=en
+
+Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, heritage and museum websites. The conversation and voices are AI-generated.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/wandering-cities-villers-la-ville-1056078634-v1.mp3" length="21450630" type="audio/mpeg"/>
+      <guid isPermaLink="false">840f3b89-7422-50df-a713-8b45aec12f04</guid>
+      <pubDate>Sat, 12 Dec 2026 06:31:33 +0000</pubDate>
+      <itunes:duration>00:22:11</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Zonnebeke Travel Guide &amp; History | Rising from the Mud of Passendale</title>
       <link>https://wanderingcities.com/belgium/zonnebeke/?lang=en</link>

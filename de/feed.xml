@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-de-3000.jpg"/>
-    <lastBuildDate>Sat, 12 Dec 2026 06:01:22 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 06:31:33 +0000</lastBuildDate>
+    <item>
+      <title>Villers-la-Ville Reiseführer &amp; Geschichte | Gleise mitten durch die Abtei</title>
+      <link>https://wanderingcities.com/de/belgium/villers-la-ville/</link>
+      <description>Villers-la-Ville, in Belgien: Hier fährt der Zug mitten durch die Gärten des ehemaligen Abtpalastes, vorbei an efeubewachsenen Steinbögen der Klosterruine. 1796 wurde die Abtei aufgelöst und an einen Baustoffhändler verkauft, der die Dächer abdecken und Steine aus den gotischen Bögen brechen ließ. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
+
+Andere Sprachen und mehr über Villers-la-Ville: https://wanderingcities.com/de/belgium/villers-la-ville/
+
+Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</description>
+      <itunes:summary>Villers-la-Ville, in Belgien: Hier fährt der Zug mitten durch die Gärten des ehemaligen Abtpalastes, vorbei an efeubewachsenen Steinbögen der Klosterruine. 1796 wurde die Abtei aufgelöst und an einen Baustoffhändler verkauft, der die Dächer abdecken und Steine aus den gotischen Bögen brechen ließ. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
+
+Andere Sprachen und mehr über Villers-la-Ville: https://wanderingcities.com/de/belgium/villers-la-ville/
+
+Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/de/de-villers-la-ville-1056078634-v1.mp3" length="22485191" type="audio/mpeg"/>
+      <guid isPermaLink="false">70844fa1-85ee-5a29-9924-6c6a1e864d92</guid>
+      <pubDate>Sat, 12 Dec 2026 06:30:48 +0000</pubDate>
+      <itunes:duration>00:23:18</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Zonnebeke Reiseführer &amp; Geschichte | Aus dem Schlamm zurück ins Leben</title>
       <link>https://wanderingcities.com/de/belgium/zonnebeke/</link>
