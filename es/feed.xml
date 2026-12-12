@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-es-3000.jpg"/>
-    <lastBuildDate>Sat, 12 Dec 2026 07:01:39 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 07:31:33 +0000</lastBuildDate>
+    <item>
+      <title>Villers-la-Ville: guía de viaje e historia | Vías de tren dentro de la abadía</title>
+      <link>https://wanderingcities.com/es/belgium/villers-la-ville/</link>
+      <description>Villers-la-Ville, en Bélgica, tiene un tren de cercanías que atraviesa los antiguos jardines del Palacio Abacial, entre ruinas góticas cubiertas de hiedra. En 1796 la Revolución Francesa expulsó a los monjes y la abadía se vendió a un comerciante de materiales de construcción, que arrancó el plomo de los tejados. Escucha el episodio completo para más historias y consejos sobre qué ver.
+
+Otros idiomas y más sobre Villers-la-Ville: https://wanderingcities.com/es/belgium/villers-la-ville/
+
+Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de turismo, patrimonio y museos. La conversación y las voces están generadas por IA.</description>
+      <itunes:summary>Villers-la-Ville, en Bélgica, tiene un tren de cercanías que atraviesa los antiguos jardines del Palacio Abacial, entre ruinas góticas cubiertas de hiedra. En 1796 la Revolución Francesa expulsó a los monjes y la abadía se vendió a un comerciante de materiales de construcción, que arrancó el plomo de los tejados. Escucha el episodio completo para más historias y consejos sobre qué ver.
+
+Otros idiomas y más sobre Villers-la-Ville: https://wanderingcities.com/es/belgium/villers-la-ville/
+
+Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de turismo, patrimonio y museos. La conversación y las voces están generadas por IA.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/es/es-villers-la-ville-1056078634-v1.mp3" length="24269200" type="audio/mpeg"/>
+      <guid isPermaLink="false">d6d33864-814e-5b6e-9f2b-a7a9a5e6ebfd</guid>
+      <pubDate>Sat, 12 Dec 2026 07:30:52 +0000</pubDate>
+      <itunes:duration>00:25:09</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Zonnebeke: guía de viaje e historia | De trincheras de 1917 a brujas y queso</title>
       <link>https://wanderingcities.com/es/belgium/zonnebeke/</link>
