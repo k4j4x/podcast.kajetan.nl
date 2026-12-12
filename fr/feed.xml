@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-fr-3000.jpg"/>
-    <lastBuildDate>Sat, 12 Dec 2026 06:31:34 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 07:01:39 +0000</lastBuildDate>
+    <item>
+      <title>Villers-la-Ville : guide de voyage et histoire | Une abbaye entre ruines et renaissance</title>
+      <link>https://wanderingcities.com/fr/belgium/villers-la-ville/</link>
+      <description>Villers-la-Ville, en Belgique : à la porte de l'abbaye, au début du 14e siècle, les moines distribuaient jusqu'à 2100 pains noirs par semaine aux indigents. En 1796, avec la Révolution française, les moines sont expulsés et l'abbaye est vendue à un marchand de matériaux, qui arrache les toitures et revend les pierres. Écoutez l'épisode complet pour plus d'histoires et de conseils sur ce qu'il faut voir.
+
+Autres langues et plus sur Villers-la-Ville : https://wanderingcities.com/fr/belgium/villers-la-ville/
+
+Sources, entre autres : Wikipédia et Wikivoyage (CC BY-SA 4.0) ainsi que les sites officiels du tourisme, du patrimoine et des musées. La conversation et les voix sont générées par IA.</description>
+      <itunes:summary>Villers-la-Ville, en Belgique : à la porte de l'abbaye, au début du 14e siècle, les moines distribuaient jusqu'à 2100 pains noirs par semaine aux indigents. En 1796, avec la Révolution française, les moines sont expulsés et l'abbaye est vendue à un marchand de matériaux, qui arrache les toitures et revend les pierres. Écoutez l'épisode complet pour plus d'histoires et de conseils sur ce qu'il faut voir.
+
+Autres langues et plus sur Villers-la-Ville : https://wanderingcities.com/fr/belgium/villers-la-ville/
+
+Sources, entre autres : Wikipédia et Wikivoyage (CC BY-SA 4.0) ainsi que les sites officiels du tourisme, du patrimoine et des musées. La conversation et les voix sont générées par IA.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/fr/fr-villers-la-ville-1056078634-v1.mp3" length="19771354" type="audio/mpeg"/>
+      <guid isPermaLink="false">0b9d3c8b-b359-5cba-95ee-eb3aa8007d8c</guid>
+      <pubDate>Sat, 12 Dec 2026 07:00:43 +0000</pubDate>
+      <itunes:duration>00:20:28</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Zonnebeke : guide de voyage et histoire | Des tranchées de 1917 aux sorcières</title>
       <link>https://wanderingcities.com/fr/belgium/zonnebeke/</link>

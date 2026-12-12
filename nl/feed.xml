@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-nl-3000.jpg"/>
-    <lastBuildDate>Sat, 12 Dec 2026 06:31:34 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 07:01:39 +0000</lastBuildDate>
+    <item>
+      <title>Villers-la-Ville reisgids &amp; geschiedenis | Treinsporen dwars door de abdij</title>
+      <link>https://wanderingcities.com/nl/belgium/villers-la-ville/</link>
+      <description>Villers-la-Ville, in België, heeft een abdijruïne waar in de 19e eeuw een spoorlijn met stoomtreinen dwars door de voormalige tuinen van de abt werd aangelegd. In 1796 verdreef de Franse Republiek de monniken en werd de abdij verkocht aan een handelaar in bouwmaterialen, die de stenen en dakpannen stukje bij beetje doorverkocht. Luister de hele aflevering voor meer verhalen en tips over wat je moet zien.
+
+Andere talen en meer over Villers-la-Ville: https://wanderingcities.com/nl/belgium/villers-la-ville/
+
+Bronnen o.a. Wikipedia en Wikivoyage (CC BY-SA 4.0) en officiële websites over toerisme, erfgoed en musea. Het gesprek en de stemmen zijn door AI gegenereerd.</description>
+      <itunes:summary>Villers-la-Ville, in België, heeft een abdijruïne waar in de 19e eeuw een spoorlijn met stoomtreinen dwars door de voormalige tuinen van de abt werd aangelegd. In 1796 verdreef de Franse Republiek de monniken en werd de abdij verkocht aan een handelaar in bouwmaterialen, die de stenen en dakpannen stukje bij beetje doorverkocht. Luister de hele aflevering voor meer verhalen en tips over wat je moet zien.
+
+Andere talen en meer over Villers-la-Ville: https://wanderingcities.com/nl/belgium/villers-la-ville/
+
+Bronnen o.a. Wikipedia en Wikivoyage (CC BY-SA 4.0) en officiële websites over toerisme, erfgoed en musea. Het gesprek en de stemmen zijn door AI gegenereerd.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/nl/nl-villers-la-ville-1056078634-v1.mp3" length="26090346" type="audio/mpeg"/>
+      <guid isPermaLink="false">da690409-21e3-5733-94ed-8f5f72f58811</guid>
+      <pubDate>Sat, 12 Dec 2026 07:01:38 +0000</pubDate>
+      <itunes:duration>00:27:03</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Zonnebeke reisgids &amp; geschiedenis | Van oorlogsmodder tot bananentaart</title>
       <link>https://wanderingcities.com/nl/belgium/zonnebeke/</link>
