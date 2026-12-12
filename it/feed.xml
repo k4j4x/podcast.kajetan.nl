@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-it-3000.jpg"/>
-    <lastBuildDate>Sat, 12 Dec 2026 05:34:13 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 06:01:23 +0000</lastBuildDate>
+    <item>
+      <title>Zonnebeke: guida di viaggio e storia | Dal fango del 1917 alla rinascita</title>
+      <link>https://wanderingcities.com/it/belgium/zonnebeke/</link>
+      <description>Zonnebeke, in Belgio, ha al centro dei Memorial Gardens, otto giardini che dall'alto formano un papavero, una scultura maori alta 8 metri, il Po Maumara, che si riflette in uno stagno. Il 4 ottobre 1917 la massicciata rialzata della vecchia linea ferroviaria 64 era l'unica via praticabile per le truppe australiane. Ascolta l'episodio completo per altre storie e consigli su cosa vedere.
+
+Altre lingue e altro su Zonnebeke: https://wanderingcities.com/it/belgium/zonnebeke/
+
+Fonti, tra le altre: Wikipedia e Wikivoyage (CC BY-SA 4.0) e siti ufficiali di turismo, patrimonio e musei. La conversazione e le voci sono generate dall'IA.</description>
+      <itunes:summary>Zonnebeke, in Belgio, ha al centro dei Memorial Gardens, otto giardini che dall'alto formano un papavero, una scultura maori alta 8 metri, il Po Maumara, che si riflette in uno stagno. Il 4 ottobre 1917 la massicciata rialzata della vecchia linea ferroviaria 64 era l'unica via praticabile per le truppe australiane. Ascolta l'episodio completo per altre storie e consigli su cosa vedere.
+
+Altre lingue e altro su Zonnebeke: https://wanderingcities.com/it/belgium/zonnebeke/
+
+Fonti, tra le altre: Wikipedia e Wikivoyage (CC BY-SA 4.0) e siti ufficiali di turismo, patrimonio e musei. La conversazione e le voci sono generate dall'IA.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/it/it-zonnebeke-1056453121-v1.mp3" length="15110262" type="audio/mpeg"/>
+      <guid isPermaLink="false">b4a17089-dc3d-5b10-b538-8e0d427bdbf5</guid>
+      <pubDate>Sat, 12 Dec 2026 06:01:21 +0000</pubDate>
+      <itunes:duration>00:15:37</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Zoutleeuw: guida di viaggio e storia | I tesori gotici sfuggiti ai saccheggi</title>
       <link>https://wanderingcities.com/it/belgium/zoutleeuw/</link>

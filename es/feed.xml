@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-es-3000.jpg"/>
-    <lastBuildDate>Sat, 12 Dec 2026 05:34:12 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 06:01:23 +0000</lastBuildDate>
+    <item>
+      <title>Zonnebeke: guía de viaje e historia | De trincheras de 1917 a brujas y queso</title>
+      <link>https://wanderingcities.com/es/belgium/zonnebeke/</link>
+      <description>Zonnebeke, en Bélgica, guarda en el parque de su castillo una escultura maorí de madera de 8 metros, dedicada a los soldados de Nueva Zelanda caídos allí. Entre 1921 y 1924, tras la destrucción total del pueblo, levantaron la iglesia de Nuestra Señora, considerada la primera iglesia moderna de Bélgica. Escucha el episodio completo para más historias y consejos sobre qué ver.
+
+Otros idiomas y más sobre Zonnebeke: https://wanderingcities.com/es/belgium/zonnebeke/
+
+Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de turismo, patrimonio y museos. La conversación y las voces están generadas por IA.</description>
+      <itunes:summary>Zonnebeke, en Bélgica, guarda en el parque de su castillo una escultura maorí de madera de 8 metros, dedicada a los soldados de Nueva Zelanda caídos allí. Entre 1921 y 1924, tras la destrucción total del pueblo, levantaron la iglesia de Nuestra Señora, considerada la primera iglesia moderna de Bélgica. Escucha el episodio completo para más historias y consejos sobre qué ver.
+
+Otros idiomas y más sobre Zonnebeke: https://wanderingcities.com/es/belgium/zonnebeke/
+
+Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de turismo, patrimonio y museos. La conversación y las voces están generadas por IA.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/es/es-zonnebeke-1056453121-v1.mp3" length="22245857" type="audio/mpeg"/>
+      <guid isPermaLink="false">74ceede0-c17b-582c-bf01-294b3fbd6f02</guid>
+      <pubDate>Sat, 12 Dec 2026 06:00:49 +0000</pubDate>
+      <itunes:duration>00:23:02</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Zoutleeuw: guía de viaje e historia | Un puerto medieval lejos del mar</title>
       <link>https://wanderingcities.com/es/belgium/zoutleeuw/</link>
