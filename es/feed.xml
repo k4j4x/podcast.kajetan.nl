@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-es-3000.jpg"/>
-    <lastBuildDate>Sun, 13 Dec 2026 07:01:30 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 07:31:46 +0000</lastBuildDate>
+    <item>
+      <title>Hoogstraten: guía de viaje e historia | La anomalía fronteriza de Flandes</title>
+      <link>https://wanderingcities.com/es/belgium/hoogstraten/</link>
+      <description>Hoogstraten, en Bélgica, tiene un castillo donde se alojó el emperador Carlos V, y que hoy es una prisión estatal de alta seguridad. En 1822, la sociedad de beneficencia fundó la Wortel Colony para enseñar agricultura a familias pobres; más tarde, mendigos y vagabundos fueron enviados allí a trabajar a la fuerza. Escucha el episodio completo para más historias y consejos sobre qué ver.
+
+Otros idiomas y más sobre Hoogstraten: https://wanderingcities.com/es/belgium/hoogstraten/
+
+Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de turismo, patrimonio y museos. La conversación y las voces están generadas por IA.</description>
+      <itunes:summary>Hoogstraten, en Bélgica, tiene un castillo donde se alojó el emperador Carlos V, y que hoy es una prisión estatal de alta seguridad. En 1822, la sociedad de beneficencia fundó la Wortel Colony para enseñar agricultura a familias pobres; más tarde, mendigos y vagabundos fueron enviados allí a trabajar a la fuerza. Escucha el episodio completo para más historias y consejos sobre qué ver.
+
+Otros idiomas y más sobre Hoogstraten: https://wanderingcities.com/es/belgium/hoogstraten/
+
+Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de turismo, patrimonio y museos. La conversación y las voces están generadas por IA.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/es/es-hoogstraten-1056021828-v1.mp3" length="21801979" type="audio/mpeg"/>
+      <guid isPermaLink="false">48d0038e-843c-5ca5-9e21-7acd35f90f82</guid>
+      <pubDate>Sun, 13 Dec 2026 07:30:48 +0000</pubDate>
+      <itunes:duration>00:22:35</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Nivelles: guía de viaje e historia | Cuando las abadesas gobernaban</title>
       <link>https://wanderingcities.com/es/belgium/nivelles/</link>
