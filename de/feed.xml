@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-de-3000.jpg"/>
-    <lastBuildDate>Sun, 13 Dec 2026 04:35:55 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 05:36:20 +0000</lastBuildDate>
+    <item>
+      <title>Nivelles Reiseführer &amp; Geschichte | Von Äbtissinnen und heißer Käsetorte</title>
+      <link>https://wanderingcities.com/de/belgium/nivelles/</link>
+      <description>Nivelles, in Belgien, hat auf dem Südturm seiner Stiftskirche einen über zwei Meter großen, 350 Kilo schweren Kupfersoldaten, Jean de Nivelles, der seit dem 15. Jahrhundert mit seinem Hammer die Stunden schlägt. Am 14. Mai 1940 legten Bomben das Zentrum fast komplett in Schutt und Asche; erst 1984 wurde der Wiederaufbau der Stiftskirche abgeschlossen. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
+
+Andere Sprachen und mehr über Nivelles: https://wanderingcities.com/de/belgium/nivelles/
+
+Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</description>
+      <itunes:summary>Nivelles, in Belgien, hat auf dem Südturm seiner Stiftskirche einen über zwei Meter großen, 350 Kilo schweren Kupfersoldaten, Jean de Nivelles, der seit dem 15. Jahrhundert mit seinem Hammer die Stunden schlägt. Am 14. Mai 1940 legten Bomben das Zentrum fast komplett in Schutt und Asche; erst 1984 wurde der Wiederaufbau der Stiftskirche abgeschlossen. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
+
+Andere Sprachen und mehr über Nivelles: https://wanderingcities.com/de/belgium/nivelles/
+
+Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/de/de-nivelles-1056187375-v1.mp3" length="22224382" type="audio/mpeg"/>
+      <guid isPermaLink="false">0f1dca27-020b-50ed-a104-7670d671e211</guid>
+      <pubDate>Sun, 13 Dec 2026 05:30:48 +0000</pubDate>
+      <itunes:duration>00:23:01</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Stablo Reiseführer &amp; Geschichte | Spott in weißen Mönchskutten</title>
       <link>https://wanderingcities.com/de/belgium/stavelot/</link>
@@ -71,10 +91,10 @@ Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites 
 Andere Sprachen und mehr über Zonnebeke: https://wanderingcities.com/de/belgium/zonnebeke/
 
 Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</itunes:summary>
-      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/de/de-zonnebeke-1056453121-v1.mp3" length="18147184" type="audio/mpeg"/>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/de/de-zonnebeke-1056453121-v2.mp3" length="19941483" type="audio/mpeg"/>
       <guid isPermaLink="false">07cc2793-8093-5fdd-9eab-78dde9cf7bd5</guid>
       <pubDate>Sat, 12 Dec 2026 05:30:39 +0000</pubDate>
-      <itunes:duration>00:18:47</itunes:duration>
+      <itunes:duration>00:20:39</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>

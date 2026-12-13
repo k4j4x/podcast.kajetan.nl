@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-3000.jpg"/>
-    <lastBuildDate>Sun, 13 Dec 2026 04:35:54 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 05:36:20 +0000</lastBuildDate>
+    <item>
+      <title>Nivelles Travel Guide &amp; History | Of Abbesses and Hot Cheese Tart</title>
+      <link>https://wanderingcities.com/belgium/nivelles/?lang=en</link>
+      <description>Nivelles, in Belgium, has a 350-kilogram gilded brass and copper bell striker, dating from around 1400, that still strikes the hours from the church's south turret. In 1647 the town's thread makers revolted against the magistrates over high taxes, and when the uprising failed, many of them moved to France. Listen to the full episode for more stories and tips on what to see.
+
+Other languages and more about Nivelles: https://wanderingcities.com/belgium/nivelles/?lang=en
+
+Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, heritage and museum websites. The conversation and voices are AI-generated.</description>
+      <itunes:summary>Nivelles, in Belgium, has a 350-kilogram gilded brass and copper bell striker, dating from around 1400, that still strikes the hours from the church's south turret. In 1647 the town's thread makers revolted against the magistrates over high taxes, and when the uprising failed, many of them moved to France. Listen to the full episode for more stories and tips on what to see.
+
+Other languages and more about Nivelles: https://wanderingcities.com/belgium/nivelles/?lang=en
+
+Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, heritage and museum websites. The conversation and voices are AI-generated.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/wandering-cities-nivelles-1056187375-v1.mp3" length="20663611" type="audio/mpeg"/>
+      <guid isPermaLink="false">f569fe1d-2457-53ab-a85c-eccebe1a3965</guid>
+      <pubDate>Sun, 13 Dec 2026 05:31:33 +0000</pubDate>
+      <itunes:duration>00:21:22</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Stavelot Travel Guide &amp; History | Mocking Monks in White Robes</title>
       <link>https://wanderingcities.com/belgium/stavelot/?lang=en</link>
@@ -71,10 +91,10 @@ Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, he
 Other languages and more about Zonnebeke: https://wanderingcities.com/belgium/zonnebeke/?lang=en
 
 Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, heritage and museum websites. The conversation and voices are AI-generated.</itunes:summary>
-      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/wandering-cities-zonnebeke-1056453121-v1.mp3" length="16254980" type="audio/mpeg"/>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/wandering-cities-zonnebeke-1056453121-v2.mp3" length="23025083" type="audio/mpeg"/>
       <guid isPermaLink="false">80623933-1dbe-505f-b868-f085afcf72d3</guid>
       <pubDate>Sat, 12 Dec 2026 05:31:14 +0000</pubDate>
-      <itunes:duration>00:16:46</itunes:duration>
+      <itunes:duration>00:23:49</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
@@ -92,10 +112,10 @@ Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, he
 Other languages and more about Zoutleeuw: https://wanderingcities.com/belgium/zoutleeuw/?lang=en
 
 Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, heritage and museum websites. The conversation and voices are AI-generated.</itunes:summary>
-      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/wandering-cities-zoutleeuw-1528999922-v1.mp3" length="22559059" type="audio/mpeg"/>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/wandering-cities-zoutleeuw-1528999922-v2.mp3" length="23099898" type="audio/mpeg"/>
       <guid isPermaLink="false">4dc47006-560b-578e-a41a-8c98a9c238bb</guid>
       <pubDate>Fri, 11 Dec 2026 06:31:40 +0000</pubDate>
-      <itunes:duration>00:23:20</itunes:duration>
+      <itunes:duration>00:23:54</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>

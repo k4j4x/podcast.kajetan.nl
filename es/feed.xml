@@ -14,7 +14,7 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-es-3000.jpg"/>
-    <lastBuildDate>Sun, 13 Dec 2026 04:35:55 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 05:36:21 +0000</lastBuildDate>
     <item>
       <title>Villers-la-Ville: guía de viaje e historia | Vías de tren dentro de la abadía</title>
       <link>https://wanderingcities.com/es/belgium/villers-la-ville/</link>
@@ -134,10 +134,10 @@ Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de 
 Otros idiomas y más sobre Maaseik: https://wanderingcities.com/es/belgium/maaseik/
 
 Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de turismo, patrimonio y museos. La conversación y las voces están generadas por IA.</itunes:summary>
-      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/es/es-maaseik-1056459643-v1.mp3" length="22498289" type="audio/mpeg"/>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/es/es-maaseik-1056459643-v2.mp3" length="19250328" type="audio/mpeg"/>
       <guid isPermaLink="false">f139ba09-4760-5480-b614-d3f11d701fda</guid>
       <pubDate>Fri, 11 Dec 2026 05:33:07 +0000</pubDate>
-      <itunes:duration>00:23:18</itunes:duration>
+      <itunes:duration>00:19:55</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
