@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-nl-3000.jpg"/>
-    <lastBuildDate>Sun, 13 Dec 2026 07:31:45 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 08:02:26 +0000</lastBuildDate>
+    <item>
+      <title>Stavelot reisgids &amp; geschiedenis | Formule 1 onder kloostergewelven</title>
+      <link>https://wanderingcities.com/nl/belgium/stavelot/</link>
+      <description>Stavelot, in België, is de stad waar honderden mannen in witte monnikspijen en maskers met lange rode neuzen je met confetti bekogelen en een tik geven met een gedroogde varkensblaas. In 1499 verbood abt Guillaume de Manderscheid zijn monniken mee te doen aan carnaval, waarop de inwoners zich zelf als monniken verkleedden. Luister de hele aflevering voor meer verhalen en tips over wat je moet zien.
+
+Andere talen en meer over Stavelot: https://wanderingcities.com/nl/belgium/stavelot/
+
+Bronnen o.a. Wikipedia en Wikivoyage (CC BY-SA 4.0) en officiële websites over toerisme, erfgoed en musea. Het gesprek en de stemmen zijn door AI gegenereerd.</description>
+      <itunes:summary>Stavelot, in België, is de stad waar honderden mannen in witte monnikspijen en maskers met lange rode neuzen je met confetti bekogelen en een tik geven met een gedroogde varkensblaas. In 1499 verbood abt Guillaume de Manderscheid zijn monniken mee te doen aan carnaval, waarop de inwoners zich zelf als monniken verkleedden. Luister de hele aflevering voor meer verhalen en tips over wat je moet zien.
+
+Andere talen en meer over Stavelot: https://wanderingcities.com/nl/belgium/stavelot/
+
+Bronnen o.a. Wikipedia en Wikivoyage (CC BY-SA 4.0) en officiële websites over toerisme, erfgoed en musea. Het gesprek en de stemmen zijn door AI gegenereerd.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/nl/nl-stavelot-1528999923-v1.mp3" length="25365180" type="audio/mpeg"/>
+      <guid isPermaLink="false">1d5e4b28-f1da-54a5-8102-10a15d3b8a31</guid>
+      <pubDate>Sun, 13 Dec 2026 08:02:25 +0000</pubDate>
+      <itunes:duration>00:26:18</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Hoogstraten reisgids &amp; geschiedenis | Grenzen, bakstenen en aardbeien</title>
       <link>https://wanderingcities.com/nl/belgium/hoogstraten/</link>

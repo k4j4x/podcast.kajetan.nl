@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-fr-3000.jpg"/>
-    <lastBuildDate>Sun, 13 Dec 2026 07:31:45 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 08:02:26 +0000</lastBuildDate>
+    <item>
+      <title>Stavelot : guide de voyage et histoire | Des princes-abbés aux Blancs Moussis</title>
+      <link>https://wanderingcities.com/fr/belgium/stavelot/</link>
+      <description>Stavelot, en Belgique, voit défiler chaque année des centaines de Blancs Moussis, tout de blanc vêtus, qui frappent la foule avec des vessies de porc séchées. En 1947, l'auteur Walter Faustier a popularisé la légende d'une interdiction datant de 1499, mais ces costumes ne sont attestés que depuis 1820. Écoutez l'épisode complet pour plus d'histoires et de conseils sur ce qu'il faut voir.
+
+Autres langues et plus sur Stavelot : https://wanderingcities.com/fr/belgium/stavelot/
+
+Sources, entre autres : Wikipédia et Wikivoyage (CC BY-SA 4.0) ainsi que les sites officiels du tourisme, du patrimoine et des musées. La conversation et les voix sont générées par IA.</description>
+      <itunes:summary>Stavelot, en Belgique, voit défiler chaque année des centaines de Blancs Moussis, tout de blanc vêtus, qui frappent la foule avec des vessies de porc séchées. En 1947, l'auteur Walter Faustier a popularisé la légende d'une interdiction datant de 1499, mais ces costumes ne sont attestés que depuis 1820. Écoutez l'épisode complet pour plus d'histoires et de conseils sur ce qu'il faut voir.
+
+Autres langues et plus sur Stavelot : https://wanderingcities.com/fr/belgium/stavelot/
+
+Sources, entre autres : Wikipédia et Wikivoyage (CC BY-SA 4.0) ainsi que les sites officiels du tourisme, du patrimoine et des musées. La conversation et les voix sont générées par IA.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/fr/fr-stavelot-1528999923-v1.mp3" length="24376080" type="audio/mpeg"/>
+      <guid isPermaLink="false">163829db-efc9-5851-92bf-604c3cf3515a</guid>
+      <pubDate>Sun, 13 Dec 2026 08:01:24 +0000</pubDate>
+      <itunes:duration>00:25:16</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Hoogstraten : guide de voyage et histoire | Une anomalie frontalière belge</title>
       <link>https://wanderingcities.com/fr/belgium/hoogstraten/</link>
