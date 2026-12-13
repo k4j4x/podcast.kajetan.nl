@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://wanderingcities.com/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://wanderingcities.com/de/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://wanderingcities.com/nl/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://wanderingcities.com/fr/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://wanderingcities.com/es/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://wanderingcities.com/it/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://wanderingcities.com/</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://wanderingcities.com/de/</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://wanderingcities.com/nl/</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://wanderingcities.com/fr/</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://wanderingcities.com/es/</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://wanderingcities.com/it/</loc><lastmod>2026-12-13</lastmod></url>
   <url><loc>https://wanderingcities.com/about/</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://wanderingcities.com/de/about/</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://wanderingcities.com/nl/about/</loc><lastmod>2026-11-29</lastmod></url>
@@ -2492,18 +2492,24 @@
   <url><loc>https://wanderingcities.com/fr/belgium/louvain-la-neuve/podcast/</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://wanderingcities.com/es/belgium/louvain-la-neuve/podcast/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://wanderingcities.com/it/belgium/louvain-la-neuve/podcast/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://wanderingcities.com/belgium/maaseik/</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://wanderingcities.com/de/belgium/maaseik/</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://wanderingcities.com/nl/belgium/maaseik/</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://wanderingcities.com/fr/belgium/maaseik/</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://wanderingcities.com/es/belgium/maaseik/</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://wanderingcities.com/it/belgium/maaseik/</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://wanderingcities.com/belgium/maaseik/podcast/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://wanderingcities.com/de/belgium/maaseik/podcast/</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://wanderingcities.com/nl/belgium/maaseik/podcast/</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://wanderingcities.com/fr/belgium/maaseik/podcast/</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://wanderingcities.com/es/belgium/maaseik/podcast/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://wanderingcities.com/it/belgium/maaseik/podcast/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://wanderingcities.com/belgium/maaseik/</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://wanderingcities.com/de/belgium/maaseik/</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://wanderingcities.com/nl/belgium/maaseik/</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://wanderingcities.com/fr/belgium/maaseik/</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://wanderingcities.com/es/belgium/maaseik/</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://wanderingcities.com/it/belgium/maaseik/</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://wanderingcities.com/belgium/maaseik/podcast/</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://wanderingcities.com/de/belgium/maaseik/podcast/</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://wanderingcities.com/nl/belgium/maaseik/podcast/</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://wanderingcities.com/fr/belgium/maaseik/podcast/</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://wanderingcities.com/es/belgium/maaseik/podcast/</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://wanderingcities.com/it/belgium/maaseik/podcast/</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://wanderingcities.com/belgium/maaseik/map/</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://wanderingcities.com/de/belgium/maaseik/map/</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://wanderingcities.com/nl/belgium/maaseik/map/</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://wanderingcities.com/fr/belgium/maaseik/map/</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://wanderingcities.com/es/belgium/maaseik/map/</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://wanderingcities.com/it/belgium/maaseik/map/</loc><lastmod>2026-12-13</lastmod></url>
   <url><loc>https://wanderingcities.com/netherlands/maastricht/</loc><lastmod>2026-12-01</lastmod></url>
   <url><loc>https://wanderingcities.com/de/netherlands/maastricht/</loc><lastmod>2026-12-01</lastmod></url>
   <url><loc>https://wanderingcities.com/nl/netherlands/maastricht/</loc><lastmod>2026-12-01</lastmod></url>
