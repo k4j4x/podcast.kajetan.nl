@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-fr-3000.jpg"/>
-    <lastBuildDate>Sun, 13 Dec 2026 06:31:37 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 07:01:30 +0000</lastBuildDate>
+    <item>
+      <title>Hogstrate : guide de voyage et histoire | Une anomalie frontalière belge</title>
+      <link>https://wanderingcities.com/fr/belgium/hoogstraten/</link>
+      <description>Hogstrate, en Belgique, est une ville frontière où un tracteur peut commencer son sillon en Belgique et le terminer aux Pays-Bas. Créée en 1822 comme colonie libre pour des familles volontaires, la Vortal Colonie est devenue un lieu de travail forcé pour vagabonds, arrêté seulement en 1993. Écoutez l'épisode complet pour plus d'histoires et de conseils sur ce qu'il faut voir.
+
+Autres langues et plus sur Hoogstraten : https://wanderingcities.com/fr/belgium/hoogstraten/
+
+Sources, entre autres : Wikipédia et Wikivoyage (CC BY-SA 4.0) ainsi que les sites officiels du tourisme, du patrimoine et des musées. La conversation et les voix sont générées par IA.</description>
+      <itunes:summary>Hogstrate, en Belgique, est une ville frontière où un tracteur peut commencer son sillon en Belgique et le terminer aux Pays-Bas. Créée en 1822 comme colonie libre pour des familles volontaires, la Vortal Colonie est devenue un lieu de travail forcé pour vagabonds, arrêté seulement en 1993. Écoutez l'épisode complet pour plus d'histoires et de conseils sur ce qu'il faut voir.
+
+Autres langues et plus sur Hoogstraten : https://wanderingcities.com/fr/belgium/hoogstraten/
+
+Sources, entre autres : Wikipédia et Wikivoyage (CC BY-SA 4.0) ainsi que les sites officiels du tourisme, du patrimoine et des musées. La conversation et les voix sont générées par IA.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/fr/fr-hoogstraten-1056021828-v1.mp3" length="17007450" type="audio/mpeg"/>
+      <guid isPermaLink="false">292f29f3-c622-5325-bb50-71714bb93bf5</guid>
+      <pubDate>Sun, 13 Dec 2026 07:00:39 +0000</pubDate>
+      <itunes:duration>00:17:35</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Nivelles : guide de voyage et histoire | Sainte Gertrude et la ville des dames</title>
       <link>https://wanderingcities.com/fr/belgium/nivelles/</link>
