@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-it-3000.jpg"/>
-    <lastBuildDate>Sun, 13 Dec 2026 08:02:27 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 08:31:51 +0000</lastBuildDate>
+    <item>
+      <title>Stavelot: guida di viaggio e storia | Formula 1 sotto le volte monastiche</title>
+      <link>https://wanderingcities.com/it/belgium/stavelot/</link>
+      <description>Stavelot, in Belgio, ha sul suo stemma un lupo con le pietre sulla schiena: secondo la leggenda sbranò l'asino di San Remaclo e il santo lo costrinse a trasportare i massi per l'abbazia. Nel 1947 lo scrittore Walter Fostier inventò la storia dei cittadini travestiti da monaci bianchi contro l'abate nel 1502. Ascolta l'episodio completo per altre storie e consigli su cosa vedere.
+
+Altre lingue e altro su Stavelot: https://wanderingcities.com/it/belgium/stavelot/
+
+Fonti, tra le altre: Wikipedia e Wikivoyage (CC BY-SA 4.0) e siti ufficiali di turismo, patrimonio e musei. La conversazione e le voci sono generate dall'IA.</description>
+      <itunes:summary>Stavelot, in Belgio, ha sul suo stemma un lupo con le pietre sulla schiena: secondo la leggenda sbranò l'asino di San Remaclo e il santo lo costrinse a trasportare i massi per l'abbazia. Nel 1947 lo scrittore Walter Fostier inventò la storia dei cittadini travestiti da monaci bianchi contro l'abate nel 1502. Ascolta l'episodio completo per altre storie e consigli su cosa vedere.
+
+Altre lingue e altro su Stavelot: https://wanderingcities.com/it/belgium/stavelot/
+
+Fonti, tra le altre: Wikipedia e Wikivoyage (CC BY-SA 4.0) e siti ufficiali di turismo, patrimonio e musei. La conversazione e le voci sono generate dall'IA.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/it/it-stavelot-1528999923-v1.mp3" length="16447314" type="audio/mpeg"/>
+      <guid isPermaLink="false">fa2e0cb4-946f-595b-97bc-7892164192fe</guid>
+      <pubDate>Sun, 13 Dec 2026 08:31:49 +0000</pubDate>
+      <itunes:duration>00:17:00</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Hoogstraten: guida di viaggio e storia | La penisola belga al confine olandese</title>
       <link>https://wanderingcities.com/it/belgium/hoogstraten/</link>
