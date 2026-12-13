@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-3000.jpg"/>
-    <lastBuildDate>Sun, 13 Dec 2026 06:01:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 06:31:37 +0000</lastBuildDate>
+    <item>
+      <title>Hoogstraten Travel Guide &amp; History | Beguines, Colony, and Red Gold</title>
+      <link>https://wanderingcities.com/belgium/hoogstraten/?lang=en</link>
+      <description>Hoogstraten, in Belgium, has a church, St. Catherine's, whose stained glass windows show portraits of the town's own lords, counts and dukes. Since 1931, the town's castle has been a prison, the only one in Flanders offering systematic vocational training to its inmates. Listen to the full episode for more stories and tips on what to see.
+
+Other languages and more about Hoogstraten: https://wanderingcities.com/belgium/hoogstraten/?lang=en
+
+Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, heritage and museum websites. The conversation and voices are AI-generated.</description>
+      <itunes:summary>Hoogstraten, in Belgium, has a church, St. Catherine's, whose stained glass windows show portraits of the town's own lords, counts and dukes. Since 1931, the town's castle has been a prison, the only one in Flanders offering systematic vocational training to its inmates. Listen to the full episode for more stories and tips on what to see.
+
+Other languages and more about Hoogstraten: https://wanderingcities.com/belgium/hoogstraten/?lang=en
+
+Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, heritage and museum websites. The conversation and voices are AI-generated.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/wandering-cities-hoogstraten-1056021828-v1.mp3" length="20810735" type="audio/mpeg"/>
+      <guid isPermaLink="false">abd132f7-a9d3-5c7a-8f04-7ce10d98e3d1</guid>
+      <pubDate>Sun, 13 Dec 2026 06:31:36 +0000</pubDate>
+      <itunes:duration>00:21:31</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Nivelles Travel Guide &amp; History | Of Abbesses and Hot Cheese Tart</title>
       <link>https://wanderingcities.com/belgium/nivelles/?lang=en</link>

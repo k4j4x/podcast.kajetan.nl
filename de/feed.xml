@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-de-3000.jpg"/>
-    <lastBuildDate>Sun, 13 Dec 2026 06:01:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 06:31:37 +0000</lastBuildDate>
+    <item>
+      <title>Hoogstraten Reiseführer &amp; Geschichte | Beginen, Zwangskolonie und rotes Gold</title>
+      <link>https://wanderingcities.com/de/belgium/hoogstraten/</link>
+      <description>Hoogstraten, in Belgien, hat ein Schloss, das einst als luxuriöse Residenz der Grafen diente und heute ein Gefängnis ist. Die Wortelkolonie entstand 1822 gegen die städtische Armut und wurde später ein Zwangsarbeitslager für Bettler und Landstreicher – erst 1993 schaffte Belgien das Gesetz gegen Landstreicherei ab. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
+
+Andere Sprachen und mehr über Hoogstraten: https://wanderingcities.com/de/belgium/hoogstraten/
+
+Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</description>
+      <itunes:summary>Hoogstraten, in Belgien, hat ein Schloss, das einst als luxuriöse Residenz der Grafen diente und heute ein Gefängnis ist. Die Wortelkolonie entstand 1822 gegen die städtische Armut und wurde später ein Zwangsarbeitslager für Bettler und Landstreicher – erst 1993 schaffte Belgien das Gesetz gegen Landstreicherei ab. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
+
+Andere Sprachen und mehr über Hoogstraten: https://wanderingcities.com/de/belgium/hoogstraten/
+
+Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/de/de-hoogstraten-1056021828-v1.mp3" length="24356400" type="audio/mpeg"/>
+      <guid isPermaLink="false">841fdb93-cffc-51a2-8c4b-5ace6a6c87e4</guid>
+      <pubDate>Sun, 13 Dec 2026 06:30:52 +0000</pubDate>
+      <itunes:duration>00:25:15</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Nivelles Reiseführer &amp; Geschichte | Von Äbtissinnen und heißer Käsetorte</title>
       <link>https://wanderingcities.com/de/belgium/nivelles/</link>
