@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-fr-3000.jpg"/>
-    <lastBuildDate>Mon, 14 Dec 2026 07:31:37 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 08:01:25 +0000</lastBuildDate>
+    <item>
+      <title>Malmedy : guide de voyage et histoire | Une enclave wallonne en Prusse</title>
+      <link>https://wanderingcities.com/fr/belgium/malmedy/</link>
+      <description>Malmedy, en Belgique, voit pendant son carnaval une figure au chapeau de plumes d'autruche attraper les chevilles des spectateurs avec une pince en bois, jusqu'à ce qu'ils demandent pardon en wallon. En 1920, le traité de Versailles a donné la ville à la Belgique ; les opposants devaient signer publiquement un registre. Écoutez l'épisode complet pour plus d'histoires et de conseils sur ce qu'il faut voir.
+
+Autres langues et plus sur Malmedy : https://wanderingcities.com/fr/belgium/malmedy/
+
+Sources, entre autres : Wikipédia et Wikivoyage (CC BY-SA 4.0) ainsi que les sites officiels du tourisme, du patrimoine et des musées. La conversation et les voix sont générées par IA.</description>
+      <itunes:summary>Malmedy, en Belgique, voit pendant son carnaval une figure au chapeau de plumes d'autruche attraper les chevilles des spectateurs avec une pince en bois, jusqu'à ce qu'ils demandent pardon en wallon. En 1920, le traité de Versailles a donné la ville à la Belgique ; les opposants devaient signer publiquement un registre. Écoutez l'épisode complet pour plus d'histoires et de conseils sur ce qu'il faut voir.
+
+Autres langues et plus sur Malmedy : https://wanderingcities.com/fr/belgium/malmedy/
+
+Sources, entre autres : Wikipédia et Wikivoyage (CC BY-SA 4.0) ainsi que les sites officiels du tourisme, du patrimoine et des musées. La conversation et les voix sont générées par IA.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/fr/fr-malmedy-1056228315-v1.mp3" length="21511719" type="audio/mpeg"/>
+      <guid isPermaLink="false">a3a46aa4-dfe6-57ec-b6bf-691de0f3e172</guid>
+      <pubDate>Mon, 14 Dec 2026 08:00:47 +0000</pubDate>
+      <itunes:duration>00:22:17</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Enghien : guide de voyage et histoire | L'origine belge d'un nom parisien</title>
       <link>https://wanderingcities.com/fr/belgium/enghien/</link>

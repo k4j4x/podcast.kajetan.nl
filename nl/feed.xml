@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-nl-3000.jpg"/>
-    <lastBuildDate>Mon, 14 Dec 2026 07:31:36 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 08:01:25 +0000</lastBuildDate>
+    <item>
+      <title>Malmedy reisgids &amp; geschiedenis | Vier nationaliteiten in één stad</title>
+      <link>https://wanderingcities.com/nl/belgium/malmedy/</link>
+      <description>Malmedy, in België, heeft een carnavalsfiguur met een verenhoed die je met een houten schaartang bij de enkels grijpt; los kom je pas als je op je knieën in het Waals om vergeving vraagt. In 1897 richtten inwoners in het geheim de Club Wallon op om het door Pruisen verboden Waals levend te houden. Luister de hele aflevering voor meer verhalen en tips over wat je moet zien.
+
+Andere talen en meer over Malmedy: https://wanderingcities.com/nl/belgium/malmedy/
+
+Bronnen o.a. Wikipedia en Wikivoyage (CC BY-SA 4.0) en officiële websites over toerisme, erfgoed en musea. Het gesprek en de stemmen zijn door AI gegenereerd.</description>
+      <itunes:summary>Malmedy, in België, heeft een carnavalsfiguur met een verenhoed die je met een houten schaartang bij de enkels grijpt; los kom je pas als je op je knieën in het Waals om vergeving vraagt. In 1897 richtten inwoners in het geheim de Club Wallon op om het door Pruisen verboden Waals levend te houden. Luister de hele aflevering voor meer verhalen en tips over wat je moet zien.
+
+Andere talen en meer over Malmedy: https://wanderingcities.com/nl/belgium/malmedy/
+
+Bronnen o.a. Wikipedia en Wikivoyage (CC BY-SA 4.0) en officiële websites over toerisme, erfgoed en musea. Het gesprek en de stemmen zijn door AI gegenereerd.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/nl/nl-malmedy-1056228315-v1.mp3" length="17073356" type="audio/mpeg"/>
+      <guid isPermaLink="false">6ae441ef-d409-5c5d-954d-7993b0560318</guid>
+      <pubDate>Mon, 14 Dec 2026 08:01:24 +0000</pubDate>
+      <itunes:duration>00:17:40</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Edingen reisgids &amp; geschiedenis | De Belgische wortels van Franse adel</title>
       <link>https://wanderingcities.com/nl/belgium/enghien/</link>
