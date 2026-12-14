@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-fr-3000.jpg"/>
-    <lastBuildDate>Mon, 14 Dec 2026 06:01:36 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 06:31:08 +0000</lastBuildDate>
+    <item>
+      <title>Enghien : guide de voyage et histoire | L'origine belge d'un nom parisien</title>
+      <link>https://wanderingcities.com/fr/belgium/enghien/</link>
+      <description>Enghien, en Belgique, abrite au point culminant de son parc le pavillon des Sept Étoiles, un heptagone construit vers 1660 dont les sept allées représentaient les sept planètes connues alors. En 1689, Louis XIV autorise les princes de Condé, qui avaient perdu la ville, à renommer Enghien leur duché de Montmorency, près de Paris. Écoutez l'épisode complet pour plus d'histoires et de conseils sur ce qu'il faut voir.
+
+Autres langues et plus sur Enghien : https://wanderingcities.com/fr/belgium/enghien/
+
+Sources, entre autres : Wikipédia et Wikivoyage (CC BY-SA 4.0) ainsi que les sites officiels du tourisme, du patrimoine et des musées. La conversation et les voix sont générées par IA.</description>
+      <itunes:summary>Enghien, en Belgique, abrite au point culminant de son parc le pavillon des Sept Étoiles, un heptagone construit vers 1660 dont les sept allées représentaient les sept planètes connues alors. En 1689, Louis XIV autorise les princes de Condé, qui avaient perdu la ville, à renommer Enghien leur duché de Montmorency, près de Paris. Écoutez l'épisode complet pour plus d'histoires et de conseils sur ce qu'il faut voir.
+
+Autres langues et plus sur Enghien : https://wanderingcities.com/fr/belgium/enghien/
+
+Sources, entre autres : Wikipédia et Wikivoyage (CC BY-SA 4.0) ainsi que les sites officiels du tourisme, du patrimoine et des musées. La conversation et les voix sont générées par IA.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/fr/fr-enghien-1056884890-v1.mp3" length="13225263" type="audio/mpeg"/>
+      <guid isPermaLink="false">c0a73187-825a-5ed3-bd6d-dc7a0c8685f6</guid>
+      <pubDate>Mon, 14 Dec 2026 06:30:30 +0000</pubDate>
+      <itunes:duration>00:13:39</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Montaigu : guide de voyage et histoire | Une cité en étoile à sept branches</title>
       <link>https://wanderingcities.com/fr/belgium/scherpenheuvel/</link>
