@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-es-3000.jpg"/>
-    <lastBuildDate>Mon, 14 Dec 2026 06:31:08 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 07:01:23 +0000</lastBuildDate>
+    <item>
+      <title>Enghien: guía de viaje e historia | Un jardín que inspiró a Versalles</title>
+      <link>https://wanderingcities.com/es/belgium/enghien/</link>
+      <description>Enghien, en Bélgica, esconde en el punto más alto de su parque el pabellón de las Siete Estrellas, un observatorio de siete lados construido entre 1657 y 1662 para observar los siete planetas entonces conocidos. En 1606 o 1607, el rey Enrique IV de Francia vendió la ciudad entera a la casa de Arenberg. Escucha el episodio completo para más historias y consejos sobre qué ver.
+
+Otros idiomas y más sobre Enghien: https://wanderingcities.com/es/belgium/enghien/
+
+Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de turismo, patrimonio y museos. La conversación y las voces están generadas por IA.</description>
+      <itunes:summary>Enghien, en Bélgica, esconde en el punto más alto de su parque el pabellón de las Siete Estrellas, un observatorio de siete lados construido entre 1657 y 1662 para observar los siete planetas entonces conocidos. En 1606 o 1607, el rey Enrique IV de Francia vendió la ciudad entera a la casa de Arenberg. Escucha el episodio completo para más historias y consejos sobre qué ver.
+
+Otros idiomas y más sobre Enghien: https://wanderingcities.com/es/belgium/enghien/
+
+Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de turismo, patrimonio y museos. La conversación y las voces están generadas por IA.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/es/es-enghien-1056884890-v1.mp3" length="18129781" type="audio/mpeg"/>
+      <guid isPermaLink="false">7a219ac8-58d2-51f0-b292-69097a64ab96</guid>
+      <pubDate>Mon, 14 Dec 2026 07:00:40 +0000</pubDate>
+      <itunes:duration>00:18:45</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Scherpenheuvel: guía de viaje e historia | De un roble milagroso a la basílica</title>
       <link>https://wanderingcities.com/es/belgium/scherpenheuvel/</link>
