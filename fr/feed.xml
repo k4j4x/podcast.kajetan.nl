@@ -14,10 +14,11 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-fr-3000.jpg"/>
-    <lastBuildDate>Mon, 14 Dec 2026 02:36:48 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 05:10:21 +0000</lastBuildDate>
     <item>
       <title>Stavelot : guide de voyage et histoire | Des princes-abbés aux Blancs Moussis</title>
       <link>https://wanderingcities.com/fr/belgium/stavelot/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/stavelot/transcript-fr.txt" type="text/plain" language="fr"/>
       <description>Stavelot, en Belgique, voit défiler chaque année des centaines de Blancs Moussis, tout de blanc vêtus, qui frappent la foule avec des vessies de porc séchées. En 1947, l'auteur Walter Faustier a popularisé la légende d'une interdiction datant de 1499, mais ces costumes ne sont attestés que depuis 1820. Écoutez l'épisode complet pour plus d'histoires et de conseils sur ce qu'il faut voir.
 
 Autres langues et plus sur Stavelot : https://wanderingcities.com/fr/belgium/stavelot/
@@ -38,6 +39,7 @@ Sources, entre autres : Wikipédia et Wikivoyage (CC BY-SA 4.0) ainsi que les si
     <item>
       <title>Hoogstraten : guide de voyage et histoire | Une anomalie frontalière belge</title>
       <link>https://wanderingcities.com/fr/belgium/hoogstraten/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/hoogstraten/transcript-fr.txt" type="text/plain" language="fr"/>
       <description>Hoogstraten, en Belgique, est une ville frontière où un tracteur peut commencer son sillon en Belgique et le terminer aux Pays-Bas. Créée en 1822 comme colonie libre pour des familles volontaires, la Vortal Colonie est devenue un lieu de travail forcé pour vagabonds, arrêté seulement en 1993. Écoutez l'épisode complet pour plus d'histoires et de conseils sur ce qu'il faut voir.
 
 Autres langues et plus sur Hoogstraten : https://wanderingcities.com/fr/belgium/hoogstraten/
@@ -58,6 +60,7 @@ Sources, entre autres : Wikipédia et Wikivoyage (CC BY-SA 4.0) ainsi que les si
     <item>
       <title>Nivelles : guide de voyage et histoire | Sainte Gertrude et la ville des dames</title>
       <link>https://wanderingcities.com/fr/belgium/nivelles/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/nivelles/transcript-fr.txt" type="text/plain" language="fr"/>
       <description>Nivelles, en Belgique, a un guerrier en cuivre de 350 kg, Jean de Nivelle, qui frappe les heures sur sa cloche depuis l'an 1400, en haut de la collégiale. En mai 1940, un bombardement a ravagé le centre et brûlé le sol de la collégiale, permettant des fouilles qui ont révélé cinq églises superposées. Écoutez l'épisode complet pour plus d'histoires et de conseils sur ce qu'il faut voir.
 
 Autres langues et plus sur Nivelles : https://wanderingcities.com/fr/belgium/nivelles/

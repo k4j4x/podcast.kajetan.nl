@@ -14,10 +14,11 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-3000.jpg"/>
-    <lastBuildDate>Mon, 14 Dec 2026 02:36:47 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 05:10:20 +0000</lastBuildDate>
     <item>
       <title>Hoogstraten Travel Guide &amp; History | Beguines, Colony, and Red Gold</title>
       <link>https://wanderingcities.com/belgium/hoogstraten/?lang=en</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/hoogstraten/transcript-en.txt" type="text/plain" language="en"/>
       <description>Hoogstraten, in Belgium, has a church, St. Catherine's, whose stained glass windows show portraits of the town's own lords, counts and dukes. Since 1931, the town's castle has been a prison, the only one in Flanders offering systematic vocational training to its inmates. Listen to the full episode for more stories and tips on what to see.
 
 Other languages and more about Hoogstraten: https://wanderingcities.com/belgium/hoogstraten/?lang=en
@@ -38,6 +39,7 @@ Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, he
     <item>
       <title>Nivelles Travel Guide &amp; History | Of Abbesses and Hot Cheese Tart</title>
       <link>https://wanderingcities.com/belgium/nivelles/?lang=en</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/nivelles/transcript-en.txt" type="text/plain" language="en"/>
       <description>Nivelles, in Belgium, has a 350-kilogram gilded brass and copper bell striker, dating from around 1400, that still strikes the hours from the church's south turret. In 1647 the town's thread makers revolted against the magistrates over high taxes, and when the uprising failed, many of them moved to France. Listen to the full episode for more stories and tips on what to see.
 
 Other languages and more about Nivelles: https://wanderingcities.com/belgium/nivelles/?lang=en

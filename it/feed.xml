@@ -14,10 +14,11 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-it-3000.jpg"/>
-    <lastBuildDate>Mon, 14 Dec 2026 02:36:49 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 05:10:21 +0000</lastBuildDate>
     <item>
       <title>Stavelot: guida di viaggio e storia | Formula 1 sotto le volte monastiche</title>
       <link>https://wanderingcities.com/it/belgium/stavelot/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/stavelot/transcript-it.txt" type="text/plain" language="it"/>
       <description>Stavelot, in Belgio, ha sul suo stemma un lupo con le pietre sulla schiena: secondo la leggenda sbranò l'asino di San Remaclo e il santo lo costrinse a trasportare i massi per l'abbazia. Nel 1947 lo scrittore Walter Fostier inventò la storia dei cittadini travestiti da monaci bianchi contro l'abate nel 1502. Ascolta l'episodio completo per altre storie e consigli su cosa vedere.
 
 Altre lingue e altro su Stavelot: https://wanderingcities.com/it/belgium/stavelot/
@@ -38,6 +39,7 @@ Fonti, tra le altre: Wikipedia e Wikivoyage (CC BY-SA 4.0) e siti ufficiali di t
     <item>
       <title>Hoogstraten: guida di viaggio e storia | La penisola belga al confine olandese</title>
       <link>https://wanderingcities.com/it/belgium/hoogstraten/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/hoogstraten/transcript-it.txt" type="text/plain" language="it"/>
       <description>Hoogstraten, in Belgio, ospita la Wortel Colony, una colonia forzata per mendicanti e vagabondi tracciata a griglia con viali di querce: dove si lavorava nei campi sotto sorveglianza, oggi ci sono boschi, pascoli e paludi. La legge sul vagabondaggio, e con essa l'uso repressivo della colonia, è rimasta in vigore fino al 1993. Ascolta l'episodio completo per altre storie e consigli su cosa vedere.
 
 Altre lingue e altro su Hoogstraten: https://wanderingcities.com/it/belgium/hoogstraten/
@@ -58,6 +60,7 @@ Fonti, tra le altre: Wikipedia e Wikivoyage (CC BY-SA 4.0) e siti ufficiali di t
     <item>
       <title>Nivelles: guida di viaggio e storia | Tra badesse al potere e riti popolari</title>
       <link>https://wanderingcities.com/it/belgium/nivelles/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/nivelles/transcript-it.txt" type="text/plain" language="it"/>
       <description>Nivelles, in Belgio, ha sulla torretta sud della Collegiata un guerriero di rame dorato di 350 kg che, martello in mano, batte le ore dal 1620. Nel 1974 gli abitanti scelsero con un referendum popolare lo stile romanico tardivo per il campanile crollato nel bombardamento tedesco del 1940. Ascolta l'episodio completo per altre storie e consigli su cosa vedere.
 
 Altre lingue e altro su Nivelles: https://wanderingcities.com/it/belgium/nivelles/
