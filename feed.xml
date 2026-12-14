@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-3000.jpg"/>
-    <lastBuildDate>Mon, 14 Dec 2026 05:36:24 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 06:01:35 +0000</lastBuildDate>
+    <item>
+      <title>Enghien Travel Guide &amp; History | A French King's Belgian Legacy</title>
+      <link>https://wanderingcities.com/belgium/enghien/?lang=en</link>
+      <description>Enghien, in Belgium, has a seven-sided pavilion with 14 columns on the highest point of its park, built between 1657 and 1662 as an observatory for the seven celestial bodies then known. In 1986 the municipality bought the 182-hectare domain that dukes and an industrialist had owned for centuries, and opened its gates. Listen to the full episode for more stories and tips on what to see.
+
+Other languages and more about Enghien: https://wanderingcities.com/belgium/enghien/?lang=en
+
+Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, heritage and museum websites. The conversation and voices are AI-generated.</description>
+      <itunes:summary>Enghien, in Belgium, has a seven-sided pavilion with 14 columns on the highest point of its park, built between 1657 and 1662 as an observatory for the seven celestial bodies then known. In 1986 the municipality bought the 182-hectare domain that dukes and an industrialist had owned for centuries, and opened its gates. Listen to the full episode for more stories and tips on what to see.
+
+Other languages and more about Enghien: https://wanderingcities.com/belgium/enghien/?lang=en
+
+Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, heritage and museum websites. The conversation and voices are AI-generated.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/wandering-cities-enghien-1056884890-v1.mp3" length="20861722" type="audio/mpeg"/>
+      <guid isPermaLink="false">b0e3710d-9127-56af-8e74-359e43d4275d</guid>
+      <pubDate>Mon, 14 Dec 2026 06:01:34 +0000</pubDate>
+      <itunes:duration>00:21:34</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Scherpenheuvel Travel Guide &amp; History | Bloody Tears, Habsburg Propaganda</title>
       <link>https://wanderingcities.com/belgium/scherpenheuvel/?lang=en</link>
