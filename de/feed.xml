@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-de-3000.jpg"/>
-    <lastBuildDate>Mon, 14 Dec 2026 05:10:20 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 05:36:25 +0000</lastBuildDate>
+    <item>
+      <title>Scherpenheuvel Reiseführer &amp; Geschichte | Blutige Tränen im Dienste Habsburgs</title>
+      <link>https://wanderingcities.com/de/belgium/scherpenheuvel/</link>
+      <description>Scherpenheuvel, in Belgien, beginnt mit einem Hirtenjungen, der eine kleine hölzerne Marienstatue in einer alten Eiche anhebt und auf der Stelle erstarrt, bis sein Meister die Figur zurück in die Äste legt. 1627 wird die neue Kirche eingeweiht, und Erzherzogin Isabella wirft Gold und Juwelen auf die Stufen vor dem Altar. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
+
+Andere Sprachen und mehr über Scherpenheuvel: https://wanderingcities.com/de/belgium/scherpenheuvel/
+
+Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</description>
+      <itunes:summary>Scherpenheuvel, in Belgien, beginnt mit einem Hirtenjungen, der eine kleine hölzerne Marienstatue in einer alten Eiche anhebt und auf der Stelle erstarrt, bis sein Meister die Figur zurück in die Äste legt. 1627 wird die neue Kirche eingeweiht, und Erzherzogin Isabella wirft Gold und Juwelen auf die Stufen vor dem Altar. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
+
+Andere Sprachen und mehr über Scherpenheuvel: https://wanderingcities.com/de/belgium/scherpenheuvel/
+
+Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/de/de-scherpenheuvel-1056346547-v1.mp3" length="22030877" type="audio/mpeg"/>
+      <guid isPermaLink="false">1bfdc3d6-65a3-5850-8ed0-b00eb5f3339d</guid>
+      <pubDate>Mon, 14 Dec 2026 05:30:48 +0000</pubDate>
+      <itunes:duration>00:22:49</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Hoogstraten Reiseführer &amp; Geschichte | Beginen, Zwangskolonie und rotes Gold</title>
       <link>https://wanderingcities.com/de/belgium/hoogstraten/</link>

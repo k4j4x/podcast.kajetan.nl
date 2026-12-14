@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-3000.jpg"/>
-    <lastBuildDate>Mon, 14 Dec 2026 05:10:20 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 05:36:24 +0000</lastBuildDate>
+    <item>
+      <title>Scherpenheuvel Travel Guide &amp; History | Bloody Tears, Habsburg Propaganda</title>
+      <link>https://wanderingcities.com/belgium/scherpenheuvel/?lang=en</link>
+      <description>Scherpenheuvel, in Belgium, began with a Virgin Mary statue in a cross-shaped oak tree, and legend says a shepherd who lifted it was frozen to the ground until his master put it back. In 1627, at the inauguration of the seven-sided basilica, Archduchess Isabella threw her gold and jewels onto the altar steps. Listen to the full episode for more stories and tips on what to see.
+
+Other languages and more about Scherpenheuvel: https://wanderingcities.com/belgium/scherpenheuvel/?lang=en
+
+Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, heritage and museum websites. The conversation and voices are AI-generated.</description>
+      <itunes:summary>Scherpenheuvel, in Belgium, began with a Virgin Mary statue in a cross-shaped oak tree, and legend says a shepherd who lifted it was frozen to the ground until his master put it back. In 1627, at the inauguration of the seven-sided basilica, Archduchess Isabella threw her gold and jewels onto the altar steps. Listen to the full episode for more stories and tips on what to see.
+
+Other languages and more about Scherpenheuvel: https://wanderingcities.com/belgium/scherpenheuvel/?lang=en
+
+Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, heritage and museum websites. The conversation and voices are AI-generated.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/wandering-cities-scherpenheuvel-1056346547-v1.mp3" length="19279756" type="audio/mpeg"/>
+      <guid isPermaLink="false">94ea7db7-73c1-56e3-9720-aaa96a86c34d</guid>
+      <pubDate>Mon, 14 Dec 2026 05:31:30 +0000</pubDate>
+      <itunes:duration>00:19:55</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Hoogstraten Travel Guide &amp; History | Beguines, Colony, and Red Gold</title>
       <link>https://wanderingcities.com/belgium/hoogstraten/?lang=en</link>
