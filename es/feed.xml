@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-es-3000.jpg"/>
-    <lastBuildDate>Tue, 15 Dec 2026 07:01:29 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 07:31:23 +0000</lastBuildDate>
+    <item>
+      <title>Rochefort: guía de viaje e historia | Globo subterráneo y cerveza trapense</title>
+      <link>https://wanderingcities.com/es/belgium/rochefort/</link>
+      <description>Rochefort, en Bélgica, tiene la cueva de Loret, a 60 metros bajo tierra, donde en total oscuridad sueltan un globo iluminado que sube en silencio por una bóveda de 39 metros. En 1795 las tropas de la Revolución Francesa confiscaron el castillo, y sus nuevos dueños lo vaciaron y lo vendieron piedra a piedra. Escucha el episodio completo para más historias y consejos sobre qué ver.
+
+Otros idiomas y más sobre Rochefort: https://wanderingcities.com/es/belgium/rochefort/
+
+Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de turismo, patrimonio y museos. La conversación y las voces están generadas por IA.</description>
+      <itunes:summary>Rochefort, en Bélgica, tiene la cueva de Loret, a 60 metros bajo tierra, donde en total oscuridad sueltan un globo iluminado que sube en silencio por una bóveda de 39 metros. En 1795 las tropas de la Revolución Francesa confiscaron el castillo, y sus nuevos dueños lo vaciaron y lo vendieron piedra a piedra. Escucha el episodio completo para más historias y consejos sobre qué ver.
+
+Otros idiomas y más sobre Rochefort: https://wanderingcities.com/es/belgium/rochefort/
+
+Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de turismo, patrimonio y museos. La conversación y las voces están generadas por IA.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/es/es-rochefort-1056032806-v1.mp3" length="17005899" type="audio/mpeg"/>
+      <guid isPermaLink="false">17b5bc0d-0360-54c1-b863-8785901a55c5</guid>
+      <pubDate>Tue, 15 Dec 2026 07:30:38 +0000</pubDate>
+      <itunes:duration>00:17:35</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Halle: guía de viaje e historia | La Virgen que detuvo balas de cañón</title>
       <link>https://wanderingcities.com/es/belgium/halle/</link>
