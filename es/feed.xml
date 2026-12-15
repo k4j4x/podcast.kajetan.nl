@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-es-3000.jpg"/>
-    <lastBuildDate>Tue, 15 Dec 2026 08:01:31 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 09:02:37 +0000</lastBuildDate>
+    <item>
+      <title>Chimay: guía de viaje e historia | Príncipes, monjes y cerveza trapense</title>
+      <link>https://wanderingcities.com/es/belgium/chimay/</link>
+      <description>Chimay, en Bélgica, vivió su liberación con una venganza vecinal: los vecinos vaciaron la ferretería de un colaboracionista, tiraron herramientas y clavos a la calle, y los tanques estadounidenses lo aplastaron todo contra los adoquines. En 1948, el padre Theodor, monje de la abadía, logró aislar la cepa de levadura única de su cerveza. Escucha el episodio completo para más historias y consejos sobre qué ver.
+
+Otros idiomas y más sobre Chimay: https://wanderingcities.com/es/belgium/chimay/
+
+Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de turismo, patrimonio y museos. La conversación y las voces están generadas por IA.</description>
+      <itunes:summary>Chimay, en Bélgica, vivió su liberación con una venganza vecinal: los vecinos vaciaron la ferretería de un colaboracionista, tiraron herramientas y clavos a la calle, y los tanques estadounidenses lo aplastaron todo contra los adoquines. En 1948, el padre Theodor, monje de la abadía, logró aislar la cepa de levadura única de su cerveza. Escucha el episodio completo para más historias y consejos sobre qué ver.
+
+Otros idiomas y más sobre Chimay: https://wanderingcities.com/es/belgium/chimay/
+
+Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de turismo, patrimonio y museos. La conversación y las voces están generadas por IA.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/es/es-chimay-1056608598-v1.mp3" length="19857211" type="audio/mpeg"/>
+      <guid isPermaLink="false">b8feb9e7-d4fc-5787-ae88-12d6065840b8</guid>
+      <pubDate>Tue, 15 Dec 2026 09:00:43 +0000</pubDate>
+      <itunes:duration>00:20:33</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Rochefort: guía de viaje e historia | Globo subterráneo y cerveza trapense</title>
       <link>https://wanderingcities.com/es/belgium/rochefort/</link>

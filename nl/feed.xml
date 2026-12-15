@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-nl-3000.jpg"/>
-    <lastBuildDate>Tue, 15 Dec 2026 08:01:31 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 09:02:37 +0000</lastBuildDate>
+    <item>
+      <title>Chimay reisgids &amp; geschiedenis | Prinsen, monniken en abdijbier</title>
+      <link>https://wanderingcities.com/nl/belgium/chimay/</link>
+      <description>Chimay, in België, heeft in zijn kasteel een ovaal theatertje met beschilderd koepelplafond: een verkleinde kopie van het theater van koning Lodewijk XV, waar nu een internationaal barokzangconcours plaatsvindt. In 1850 nodigde de prins van Chimay 17 monniken uit Westvleteren uit om zijn woeste, moerassige land buiten de stad te ontginnen. Luister de hele aflevering voor meer verhalen en tips over wat je moet zien.
+
+Andere talen en meer over Chimay: https://wanderingcities.com/nl/belgium/chimay/
+
+Bronnen o.a. Wikipedia en Wikivoyage (CC BY-SA 4.0) en officiële websites over toerisme, erfgoed en musea. Het gesprek en de stemmen zijn door AI gegenereerd.</description>
+      <itunes:summary>Chimay, in België, heeft in zijn kasteel een ovaal theatertje met beschilderd koepelplafond: een verkleinde kopie van het theater van koning Lodewijk XV, waar nu een internationaal barokzangconcours plaatsvindt. In 1850 nodigde de prins van Chimay 17 monniken uit Westvleteren uit om zijn woeste, moerassige land buiten de stad te ontginnen. Luister de hele aflevering voor meer verhalen en tips over wat je moet zien.
+
+Andere talen en meer over Chimay: https://wanderingcities.com/nl/belgium/chimay/
+
+Bronnen o.a. Wikipedia en Wikivoyage (CC BY-SA 4.0) en officiële websites over toerisme, erfgoed en musea. Het gesprek en de stemmen zijn door AI gegenereerd.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/nl/nl-chimay-1056608598-v1.mp3" length="21863096" type="audio/mpeg"/>
+      <guid isPermaLink="false">27d2eb27-9726-5d8d-80fd-656e8ac2a311</guid>
+      <pubDate>Tue, 15 Dec 2026 09:02:36 +0000</pubDate>
+      <itunes:duration>00:22:39</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Rochefort reisgids &amp; geschiedenis | Ondergrondse ballon en trappistenbier</title>
       <link>https://wanderingcities.com/nl/belgium/rochefort/</link>

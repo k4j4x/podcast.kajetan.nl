@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-fr-3000.jpg"/>
-    <lastBuildDate>Tue, 15 Dec 2026 08:01:31 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 09:02:37 +0000</lastBuildDate>
+    <item>
+      <title>Chimay : guide de voyage et histoire | Des princes aux moines brasseurs</title>
+      <link>https://wanderingcities.com/fr/belgium/chimay/</link>
+      <description>Chimay, en Belgique, a une collégiale dont le clocher à bulbe abrite un carillon de 26 cloches auquel il manque la cloche du mi bémol, si bien que le carillonneur doit transposer ses partitions. En 1805, Madame Tallien arrive comme princesse de Chimay et invite des musiciens comme Luigi Cherubini. Écoutez l'épisode complet pour plus d'histoires et de conseils sur ce qu'il faut voir.
+
+Autres langues et plus sur Chimay : https://wanderingcities.com/fr/belgium/chimay/
+
+Sources, entre autres : Wikipédia et Wikivoyage (CC BY-SA 4.0) ainsi que les sites officiels du tourisme, du patrimoine et des musées. La conversation et les voix sont générées par IA.</description>
+      <itunes:summary>Chimay, en Belgique, a une collégiale dont le clocher à bulbe abrite un carillon de 26 cloches auquel il manque la cloche du mi bémol, si bien que le carillonneur doit transposer ses partitions. En 1805, Madame Tallien arrive comme princesse de Chimay et invite des musiciens comme Luigi Cherubini. Écoutez l'épisode complet pour plus d'histoires et de conseils sur ce qu'il faut voir.
+
+Autres langues et plus sur Chimay : https://wanderingcities.com/fr/belgium/chimay/
+
+Sources, entre autres : Wikipédia et Wikivoyage (CC BY-SA 4.0) ainsi que les sites officiels du tourisme, du patrimoine et des musées. La conversation et les voix sont générées par IA.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/fr/fr-chimay-1056608598-v1.mp3" length="14955194" type="audio/mpeg"/>
+      <guid isPermaLink="false">9d9bb20a-4d16-5845-8547-268057f8c1c9</guid>
+      <pubDate>Tue, 15 Dec 2026 09:01:17 +0000</pubDate>
+      <itunes:duration>00:15:27</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Rochefort : guide de voyage et histoire | Ballon sous terre et bière d'abbaye</title>
       <link>https://wanderingcities.com/fr/belgium/rochefort/</link>

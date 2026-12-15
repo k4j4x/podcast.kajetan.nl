@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-it-3000.jpg"/>
-    <lastBuildDate>Tue, 15 Dec 2026 08:01:31 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 09:02:38 +0000</lastBuildDate>
+    <item>
+      <title>Chimay: guida di viaggio e storia | Principi, teatri e birre d'abbazia</title>
+      <link>https://wanderingcities.com/it/belgium/chimay/</link>
+      <description>Chimay, in Belgio, durante la liberazione la folla svuotò sulla Grand Place la ferramenta di un collaborazionista, gettò viti e attrezzi sulla strada e ci fece passare sopra un carro armato americano. Nel 1850 il principe offrì terreni paludosi a 17 monaci cistercensi, che fondarono l'abbazia di Notre-Dame de Scourmont. Ascolta l'episodio completo per altre storie e consigli su cosa vedere.
+
+Altre lingue e altro su Chimay: https://wanderingcities.com/it/belgium/chimay/
+
+Fonti, tra le altre: Wikipedia e Wikivoyage (CC BY-SA 4.0) e siti ufficiali di turismo, patrimonio e musei. La conversazione e le voci sono generate dall'IA.</description>
+      <itunes:summary>Chimay, in Belgio, durante la liberazione la folla svuotò sulla Grand Place la ferramenta di un collaborazionista, gettò viti e attrezzi sulla strada e ci fece passare sopra un carro armato americano. Nel 1850 il principe offrì terreni paludosi a 17 monaci cistercensi, che fondarono l'abbazia di Notre-Dame de Scourmont. Ascolta l'episodio completo per altre storie e consigli su cosa vedere.
+
+Altre lingue e altro su Chimay: https://wanderingcities.com/it/belgium/chimay/
+
+Fonti, tra le altre: Wikipedia e Wikivoyage (CC BY-SA 4.0) e siti ufficiali di turismo, patrimonio e musei. La conversazione e le voci sono generate dall'IA.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/it/it-chimay-1056608598-v1.mp3" length="14722394" type="audio/mpeg"/>
+      <guid isPermaLink="false">044b961c-b3b0-5437-95a1-5fb93e411a87</guid>
+      <pubDate>Tue, 15 Dec 2026 09:01:50 +0000</pubDate>
+      <itunes:duration>00:15:12</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Rochefort: guida di viaggio e storia | Mongolfiera in grotta e birra trappista</title>
       <link>https://wanderingcities.com/it/belgium/rochefort/</link>
