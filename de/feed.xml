@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-de-3000.jpg"/>
-    <lastBuildDate>Tue, 15 Dec 2026 06:01:11 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 06:31:39 +0000</lastBuildDate>
+    <item>
+      <title>Rochefort Reiseführer &amp; Geschichte | Ballon unter Tage, Comedy und Bier</title>
+      <link>https://wanderingcities.com/de/belgium/rochefort/</link>
+      <description>Rochefort, in Belgien, schickt in der Grotte de Lorette, 60 Meter unter der Erde, während einer Licht- und Tonshow einen kleinen Heißluftballon in den 39 Meter hohen Sabbatsaal hinauf. 1795 erreichte die Französische Revolution die Region: Das Grafenschloss wurde konfisziert und verkauft, und die neuen Besitzer verkauften seine Steine einzeln. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
+
+Andere Sprachen und mehr über Rochefort: https://wanderingcities.com/de/belgium/rochefort/
+
+Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</description>
+      <itunes:summary>Rochefort, in Belgien, schickt in der Grotte de Lorette, 60 Meter unter der Erde, während einer Licht- und Tonshow einen kleinen Heißluftballon in den 39 Meter hohen Sabbatsaal hinauf. 1795 erreichte die Französische Revolution die Region: Das Grafenschloss wurde konfisziert und verkauft, und die neuen Besitzer verkauften seine Steine einzeln. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
+
+Andere Sprachen und mehr über Rochefort: https://wanderingcities.com/de/belgium/rochefort/
+
+Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/de/de-rochefort-1056032806-v1.mp3" length="22323854" type="audio/mpeg"/>
+      <guid isPermaLink="false">a8caf78a-f549-5046-81f6-16fc7d0a7064</guid>
+      <pubDate>Tue, 15 Dec 2026 06:30:51 +0000</pubDate>
+      <itunes:duration>00:23:08</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Halle Reiseführer &amp; Geschichte | Kanonenkugeln, Madonna und Lambic</title>
       <link>https://wanderingcities.com/de/belgium/halle/</link>
