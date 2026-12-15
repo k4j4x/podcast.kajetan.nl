@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-3000.jpg"/>
-    <lastBuildDate>Tue, 15 Dec 2026 09:02:36 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 09:30:45 +0000</lastBuildDate>
+    <item>
+      <title>La Roche-en-Ardenne Travel Guide &amp; History | Castle Ghosts and Wartime Ruins</title>
+      <link>https://wanderingcities.com/belgium/la-roche-en-ardenne/?lang=en</link>
+      <description>La Roche-en-Ardenne, in Belgium, is where retreating American troops left a stockpile of TNT in the town hall basement; when a bomb struck the building, the blast wiped out the entire market square. In 1836, a German immigrant named Henry Hoffman started the town's craft of cobalt blue salt-glazed stoneware. Listen to the full episode for more stories and tips on what to see.
+
+Other languages and more about La Roche-en-Ardenne: https://wanderingcities.com/belgium/la-roche-en-ardenne/?lang=en
+
+Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, heritage and museum websites. The conversation and voices are AI-generated.</description>
+      <itunes:summary>La Roche-en-Ardenne, in Belgium, is where retreating American troops left a stockpile of TNT in the town hall basement; when a bomb struck the building, the blast wiped out the entire market square. In 1836, a German immigrant named Henry Hoffman started the town's craft of cobalt blue salt-glazed stoneware. Listen to the full episode for more stories and tips on what to see.
+
+Other languages and more about La Roche-en-Ardenne: https://wanderingcities.com/belgium/la-roche-en-ardenne/?lang=en
+
+Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, heritage and museum websites. The conversation and voices are AI-generated.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/wandering-cities-la-roche-en-ardenne-1528999919-v1.mp3" length="19770861" type="audio/mpeg"/>
+      <guid isPermaLink="false">cb31f798-dfd4-5fa7-8cba-a0676aeb203e</guid>
+      <pubDate>Tue, 15 Dec 2026 09:30:45 +0000</pubDate>
+      <itunes:duration>00:20:26</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Chimay Travel Guide &amp; History | Where Monks Brew and Engines Roar</title>
       <link>https://wanderingcities.com/belgium/chimay/?lang=en</link>
