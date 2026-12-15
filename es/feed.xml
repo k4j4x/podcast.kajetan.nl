@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-es-3000.jpg"/>
-    <lastBuildDate>Tue, 15 Dec 2026 05:41:21 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 06:01:12 +0000</lastBuildDate>
+    <item>
+      <title>Halle: guía de viaje e historia | La Virgen que detuvo balas de cañón</title>
+      <link>https://wanderingcities.com/es/belgium/halle/</link>
+      <description>Halle, en Bélgica, guarda en la Basílica de San Martín una pequeña Virgen Negra de madera que, según la leyenda, atrapó con su manto 470 balas de cañón, y las balas reales están expuestas allí. En 1489, Felipe de Cleves atacó la ciudad y las murallas, financiadas por los peregrinos, aguantaron el bombardeo. Escucha el episodio completo para más historias y consejos sobre qué ver.
+
+Otros idiomas y más sobre Halle: https://wanderingcities.com/es/belgium/halle/
+
+Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de turismo, patrimonio y museos. La conversación y las voces están generadas por IA.</description>
+      <itunes:summary>Halle, en Bélgica, guarda en la Basílica de San Martín una pequeña Virgen Negra de madera que, según la leyenda, atrapó con su manto 470 balas de cañón, y las balas reales están expuestas allí. En 1489, Felipe de Cleves atacó la ciudad y las murallas, financiadas por los peregrinos, aguantaron el bombardeo. Escucha el episodio completo para más historias y consejos sobre qué ver.
+
+Otros idiomas y más sobre Halle: https://wanderingcities.com/es/belgium/halle/
+
+Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de turismo, patrimonio y museos. La conversación y las voces están generadas por IA.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/es/es-halle-1056061836-v1.mp3" length="15213262" type="audio/mpeg"/>
+      <guid isPermaLink="false">ae4415ca-d036-5c25-98bd-e522c6a938f0</guid>
+      <pubDate>Tue, 15 Dec 2026 06:00:34 +0000</pubDate>
+      <itunes:duration>00:15:43</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Malmedy: guía de viaje e historia | La ciudad valona que desafió a Prusia</title>
       <link>https://wanderingcities.com/es/belgium/malmedy/</link>

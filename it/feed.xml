@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-it-3000.jpg"/>
-    <lastBuildDate>Tue, 15 Dec 2026 05:41:21 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 06:01:12 +0000</lastBuildDate>
+    <item>
+      <title>Halle: guida di viaggio e storia | Madonna Nera, cannoni e birra Lambic</title>
+      <link>https://wanderingcities.com/it/belgium/halle/</link>
+      <description>Halle, in Belgio, conserva intatte nella sua basilica le palle di cannone dell'assedio del 1489: secondo la leggenda locale le ha catturate al volo il mantello di una statua della Vergine Maria. Nel 1533 l'imperatore Carlo V donò alla basilica l'altare in alabastro realizzato da Jean Monet. Ascolta l'episodio completo per altre storie e consigli su cosa vedere.
+
+Altre lingue e altro su Halle: https://wanderingcities.com/it/belgium/halle/
+
+Fonti, tra le altre: Wikipedia e Wikivoyage (CC BY-SA 4.0) e siti ufficiali di turismo, patrimonio e musei. La conversazione e le voci sono generate dall'IA.</description>
+      <itunes:summary>Halle, in Belgio, conserva intatte nella sua basilica le palle di cannone dell'assedio del 1489: secondo la leggenda locale le ha catturate al volo il mantello di una statua della Vergine Maria. Nel 1533 l'imperatore Carlo V donò alla basilica l'altare in alabastro realizzato da Jean Monet. Ascolta l'episodio completo per altre storie e consigli su cosa vedere.
+
+Altre lingue e altro su Halle: https://wanderingcities.com/it/belgium/halle/
+
+Fonti, tra le altre: Wikipedia e Wikivoyage (CC BY-SA 4.0) e siti ufficiali di turismo, patrimonio e musei. La conversazione e le voci sono generate dall'IA.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/it/it-halle-1056061836-v1.mp3" length="17074251" type="audio/mpeg"/>
+      <guid isPermaLink="false">57eea1f6-a7a7-5ae0-830e-8854899f209b</guid>
+      <pubDate>Tue, 15 Dec 2026 06:01:11 +0000</pubDate>
+      <itunes:duration>00:17:39</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Westerbork: guida di viaggio e storia | Silenzio radio dove sorgeva il campo</title>
       <link>https://wanderingcities.com/it/netherlands/westerbork/</link>
