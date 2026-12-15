@@ -14,10 +14,11 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-de-3000.jpg"/>
-    <lastBuildDate>Tue, 15 Dec 2026 02:51:21 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 05:22:33 +0000</lastBuildDate>
     <item>
       <title>Malmedy Reiseführer &amp; Geschichte | Eine Stadt unter wechselnden Flaggen</title>
       <link>https://wanderingcities.com/de/belgium/malmedy/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/malmedy/transcript-de.txt" type="text/plain" language="de"/>
       <description>Malmedy, in Belgien, feiert jedes Jahr den Quarme: Dort packt die Hagette ahnungslose Zuschauer mit einer hölzernen Greifschere an den Knöcheln, zwingt sie auf die Knie und lässt sie erst los, wenn sie auf Wallonisch „pardon Hagette“ sagen. Rund um Weihnachten 1944 bombardierten amerikanische Bomber die Stadt drei Tage lang irrtümlich, rund 200 Zivilisten starben. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
 
 Andere Sprachen und mehr über Malmedy: https://wanderingcities.com/de/belgium/malmedy/
@@ -38,6 +39,7 @@ Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites 
     <item>
       <title>Enghien Reiseführer &amp; Geschichte | Das Erbe eines französischen Königs</title>
       <link>https://wanderingcities.com/de/belgium/enghien/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/enghien/transcript-de.txt" type="text/plain" language="de"/>
       <description>Enghien, in Belgien, hat im Turm seiner gotischen Kirche am Grand-Place ein Glockenspiel mit 51 Glocken, das der Spieler mit geballten Fäusten auf runden Holzstäben anschlägt, während seine Füße Pedale bedienen. 1606 verkaufte der französische König die Stadt an die Herzöge von Arenberg, die sie zum Sitz ihres Hofes machten. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
 
 Andere Sprachen und mehr über Enghien: https://wanderingcities.com/de/belgium/enghien/
@@ -58,6 +60,7 @@ Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites 
     <item>
       <title>Scherpenheuvel Reiseführer &amp; Geschichte | Blutige Tränen im Dienste Habsburgs</title>
       <link>https://wanderingcities.com/de/belgium/scherpenheuvel/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/scherpenheuvel/transcript-de.txt" type="text/plain" language="de"/>
       <description>Scherpenheuvel, in Belgien, beginnt mit einem Hirtenjungen, der eine kleine hölzerne Marienstatue in einer alten Eiche anhebt und auf der Stelle erstarrt, bis sein Meister die Figur zurück in die Äste legt. 1627 wird die neue Kirche eingeweiht, und Erzherzogin Isabella wirft Gold und Juwelen auf die Stufen vor dem Altar. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
 
 Andere Sprachen und mehr über Scherpenheuvel: https://wanderingcities.com/de/belgium/scherpenheuvel/

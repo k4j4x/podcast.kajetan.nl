@@ -14,10 +14,11 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-es-3000.jpg"/>
-    <lastBuildDate>Tue, 15 Dec 2026 02:51:22 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 05:22:33 +0000</lastBuildDate>
     <item>
       <title>Malmedy: guía de viaje e historia | La ciudad valona que desafió a Prusia</title>
       <link>https://wanderingcities.com/es/belgium/malmedy/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/malmedy/transcript-es.txt" type="text/plain" language="es"/>
       <description>Malmedy, en Bélgica, tiene un carnaval en el que la Haguette agarra a los espectadores por el tobillo con una pinza de madera extensible y no los suelta hasta que piden perdón en valón. Desde 1815, la ciudad perteneció a Prusia durante un siglo, y sus habitantes se negaron a dejar de hablar francés. Escucha el episodio completo para más historias y consejos sobre qué ver.
 
 Otros idiomas y más sobre Malmedy: https://wanderingcities.com/es/belgium/malmedy/
@@ -38,6 +39,7 @@ Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de 
     <item>
       <title>Enghien: guía de viaje e historia | Un jardín que inspiró a Versalles</title>
       <link>https://wanderingcities.com/es/belgium/enghien/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/enghien/transcript-es.txt" type="text/plain" language="es"/>
       <description>Enghien, en Bélgica, esconde en el punto más alto de su parque el pabellón de las Siete Estrellas, un observatorio de siete lados construido entre 1657 y 1662 para observar los siete planetas entonces conocidos. En 1606 o 1607, el rey Enrique IV de Francia vendió la ciudad entera a la casa de Arenberg. Escucha el episodio completo para más historias y consejos sobre qué ver.
 
 Otros idiomas y más sobre Enghien: https://wanderingcities.com/es/belgium/enghien/
@@ -58,6 +60,7 @@ Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de 
     <item>
       <title>Scherpenheuvel: guía de viaje e historia | De un roble milagroso a la basílica</title>
       <link>https://wanderingcities.com/es/belgium/scherpenheuvel/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/scherpenheuvel/transcript-es.txt" type="text/plain" language="es"/>
       <description>Scherpenheuvel, en Bélgica, empieza con un pastor que en 1500 tocó una Virgen de madera colgada de un roble y quedó paralizado hasta el anochecer. En 1603 se construyó la primera capilla y se taló el roble, y con su madera hicieron estatuas regaladas a cortes de media Europa. Escucha el episodio completo para más historias y consejos sobre qué ver.
 
 Otros idiomas y más sobre Scherpenheuvel: https://wanderingcities.com/es/belgium/scherpenheuvel/
