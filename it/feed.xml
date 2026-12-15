@@ -14,7 +14,7 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-it-3000.jpg"/>
-    <lastBuildDate>Tue, 15 Dec 2026 05:22:34 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 05:41:21 +0000</lastBuildDate>
     <item>
       <title>Westerbork: guida di viaggio e storia | Silenzio radio dove sorgeva il campo</title>
       <link>https://wanderingcities.com/it/netherlands/westerbork/</link>
@@ -2024,10 +2024,10 @@ Fonti, tra le altre: Wikipedia e Wikivoyage (CC BY-SA 4.0) e siti ufficiali di t
 Altre lingue e altro su Valkenburg aan de Geul: https://wanderingcities.com/it/netherlands/valkenburg-aan-de-geul/
 
 Fonti, tra le altre: Wikipedia e Wikivoyage (CC BY-SA 4.0) e siti ufficiali di turismo, patrimonio e musei. La conversazione e le voci sono generate dall'IA.</itunes:summary>
-      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/it/it-valkenburg-aan-de-geul-1528999901-v1.mp3" length="25257491" type="audio/mpeg"/>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/it/it-valkenburg-aan-de-geul-1528999901-v4.mp3" length="17142396" type="audio/mpeg"/>
       <guid isPermaLink="false">45ac04d7-cff4-594b-b6bf-711396ec81a9</guid>
       <pubDate>Mon, 02 Nov 2026 12:31:57 +0000</pubDate>
-      <itunes:duration>00:26:11</itunes:duration>
+      <itunes:duration>00:17:44</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>

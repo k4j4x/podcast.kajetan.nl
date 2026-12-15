@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-3000.jpg"/>
-    <lastBuildDate>Tue, 15 Dec 2026 05:22:32 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 05:41:20 +0000</lastBuildDate>
+    <item>
+      <title>Halle Travel Guide &amp; History | Cannonballs, Madonna and Lambic</title>
+      <link>https://wanderingcities.com/belgium/halle/?lang=en</link>
+      <description>Halle, in Belgium, keeps a wooden Madonna that, the legend says, caught 470 iron cannonballs in her cloak during the 1489 siege, turning her face and hands black with soot. The statue arrived in 1267 as a gift from Alita of Holland, and it brought pilgrims such as the English king Edward I. Listen to the full episode for more stories and tips on what to see.
+
+Other languages and more about Halle: https://wanderingcities.com/belgium/halle/?lang=en
+
+Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, heritage and museum websites. The conversation and voices are AI-generated.</description>
+      <itunes:summary>Halle, in Belgium, keeps a wooden Madonna that, the legend says, caught 470 iron cannonballs in her cloak during the 1489 siege, turning her face and hands black with soot. The statue arrived in 1267 as a gift from Alita of Holland, and it brought pilgrims such as the English king Edward I. Listen to the full episode for more stories and tips on what to see.
+
+Other languages and more about Halle: https://wanderingcities.com/belgium/halle/?lang=en
+
+Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, heritage and museum websites. The conversation and voices are AI-generated.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/wandering-cities-halle-1056061836-v1.mp3" length="21323147" type="audio/mpeg"/>
+      <guid isPermaLink="false">b50d8fa7-5853-56b4-b7dc-84c6f13904a6</guid>
+      <pubDate>Tue, 15 Dec 2026 05:31:57 +0000</pubDate>
+      <itunes:duration>00:22:03</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Malmedy Travel Guide &amp; History | A Town Under Changing Flags</title>
       <link>https://wanderingcities.com/belgium/malmedy/?lang=en</link>

@@ -14,7 +14,7 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-es-3000.jpg"/>
-    <lastBuildDate>Tue, 15 Dec 2026 05:22:33 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 05:41:21 +0000</lastBuildDate>
     <item>
       <title>Malmedy: guía de viaje e historia | La ciudad valona que desafió a Prusia</title>
       <link>https://wanderingcities.com/es/belgium/malmedy/</link>
@@ -2003,10 +2003,10 @@ Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de 
 Otros idiomas y más sobre Valkenburg aan de Geul: https://wanderingcities.com/es/netherlands/valkenburg-aan-de-geul/
 
 Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de turismo, patrimonio y museos. La conversación y las voces están generadas por IA.</itunes:summary>
-      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/es/es-valkenburg-aan-de-geul-1528999901-v1.mp3" length="20848224" type="audio/mpeg"/>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/es/es-valkenburg-aan-de-geul-1528999901-v3.mp3" length="26964221" type="audio/mpeg"/>
       <guid isPermaLink="false">8e4f2b45-f676-5bdf-b6fa-80d93a745904</guid>
       <pubDate>Mon, 02 Nov 2026 12:01:30 +0000</pubDate>
-      <itunes:duration>00:21:35</itunes:duration>
+      <itunes:duration>00:27:57</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
@@ -3095,10 +3095,10 @@ Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de 
 Otros idiomas y más sobre The Hague: https://wanderingcities.com/es/netherlands/the-hague/
 
 Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de turismo, patrimonio y museos. La conversación y las voces están generadas por IA.</itunes:summary>
-      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/es/es-the-hague-1528799905-v1.mp3" length="15855246" type="audio/mpeg"/>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/es/es-the-hague-1528799905-v3.mp3" length="13332022" type="audio/mpeg"/>
       <guid isPermaLink="false">21a3c85f-b546-59b5-9367-320438618447</guid>
       <pubDate>Thu, 08 Oct 2026 18:31:44 +0000</pubDate>
-      <itunes:duration>00:16:23</itunes:duration>
+      <itunes:duration>00:13:45</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
