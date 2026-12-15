@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-3000.jpg"/>
-    <lastBuildDate>Tue, 15 Dec 2026 07:31:22 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 08:01:30 +0000</lastBuildDate>
+    <item>
+      <title>Chimay Travel Guide &amp; History | Where Monks Brew and Engines Roar</title>
+      <link>https://wanderingcities.com/belgium/chimay/?lang=en</link>
+      <description>Chimay, in Belgium, has a castle with a well that drops 35 metres through solid limestone, dug by hand so the defenders would not die of thirst during a siege. In 1948, a monk named Father Theodore isolated the yeast strain behind the beer's fruity, spicy notes, and it is still used today. Listen to the full episode for more stories and tips on what to see.
+
+Other languages and more about Chimay: https://wanderingcities.com/belgium/chimay/?lang=en
+
+Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, heritage and museum websites. The conversation and voices are AI-generated.</description>
+      <itunes:summary>Chimay, in Belgium, has a castle with a well that drops 35 metres through solid limestone, dug by hand so the defenders would not die of thirst during a siege. In 1948, a monk named Father Theodore isolated the yeast strain behind the beer's fruity, spicy notes, and it is still used today. Listen to the full episode for more stories and tips on what to see.
+
+Other languages and more about Chimay: https://wanderingcities.com/belgium/chimay/?lang=en
+
+Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, heritage and museum websites. The conversation and voices are AI-generated.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/wandering-cities-chimay-1056608598-v1.mp3" length="17403529" type="audio/mpeg"/>
+      <guid isPermaLink="false">186c190a-2377-5428-86ae-3fdd70bd8af6</guid>
+      <pubDate>Tue, 15 Dec 2026 08:01:30 +0000</pubDate>
+      <itunes:duration>00:17:58</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Rochefort Travel Guide &amp; History | Hot-Air Balloons, Comedy &amp; Beer</title>
       <link>https://wanderingcities.com/belgium/rochefort/?lang=en</link>
