@@ -14,10 +14,11 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-it-3000.jpg"/>
-    <lastBuildDate>Wed, 16 Dec 2026 02:48:03 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 04:59:49 +0000</lastBuildDate>
     <item>
       <title>Chimay: guida di viaggio e storia | Principi, teatri e birre d'abbazia</title>
       <link>https://wanderingcities.com/it/belgium/chimay/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/chimay/transcript-it.txt" type="text/plain" language="it"/>
       <description>Chimay, in Belgio, durante la liberazione la folla svuotò sulla Grand Place la ferramenta di un collaborazionista, gettò viti e attrezzi sulla strada e ci fece passare sopra un carro armato americano. Nel 1850 il principe offrì terreni paludosi a 17 monaci cistercensi, che fondarono l'abbazia di Notre-Dame de Scourmont. Ascolta l'episodio completo per altre storie e consigli su cosa vedere.
 
 Altre lingue e altro su Chimay: https://wanderingcities.com/it/belgium/chimay/
@@ -38,6 +39,7 @@ Fonti, tra le altre: Wikipedia e Wikivoyage (CC BY-SA 4.0) e siti ufficiali di t
     <item>
       <title>Rochefort: guida di viaggio e storia | Mongolfiera in grotta e birra trappista</title>
       <link>https://wanderingcities.com/it/belgium/rochefort/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/rochefort/transcript-it.txt" type="text/plain" language="it"/>
       <description>Rochefort, in Belgio, ha una grotta a 60 metri sotto terra dove le guide fanno salire una piccola mongolfiera illuminata verso la volta della sala del Sabba, alta 39 metri. Nel 1795 il castello della città fu confiscato e venduto come bene nazionale, poi smontato pezzo per pezzo. Ascolta l'episodio completo per altre storie e consigli su cosa vedere.
 
 Altre lingue e altro su Rochefort: https://wanderingcities.com/it/belgium/rochefort/
@@ -58,6 +60,7 @@ Fonti, tra le altre: Wikipedia e Wikivoyage (CC BY-SA 4.0) e siti ufficiali di t
     <item>
       <title>Halle: guida di viaggio e storia | Madonna Nera, cannoni e birra Lambic</title>
       <link>https://wanderingcities.com/it/belgium/halle/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/halle/transcript-it.txt" type="text/plain" language="it"/>
       <description>Halle, in Belgio, conserva intatte nella sua basilica le palle di cannone dell'assedio del 1489: secondo la leggenda locale le ha catturate al volo il mantello di una statua della Vergine Maria. Nel 1533 l'imperatore Carlo V donò alla basilica l'altare in alabastro realizzato da Jean Monet. Ascolta l'episodio completo per altre storie e consigli su cosa vedere.
 
 Altre lingue e altro su Halle: https://wanderingcities.com/it/belgium/halle/

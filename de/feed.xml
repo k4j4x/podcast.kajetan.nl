@@ -14,10 +14,11 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-de-3000.jpg"/>
-    <lastBuildDate>Wed, 16 Dec 2026 02:48:02 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 04:59:48 +0000</lastBuildDate>
     <item>
       <title>Chimay Reiseführer &amp; Geschichte | Wo Mönche brauen und Motoren dröhnen</title>
       <link>https://wanderingcities.com/de/belgium/chimay/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/chimay/transcript-de.txt" type="text/plain" language="de"/>
       <description>Chimay, in Belgien, hat hinter zwei Meter dicken Festungsmauern ein kleines Theater im Schloss: Madame Tallien ließ dort eine Miniaturkopie des Theaters von Schloss Fontainebleau bauen, mit Fürstenloge und bemalter Kuppeldecke. 1948 isolierte Pater Theodor die Hefe des Bieres, und genau diese Stammhefe wird seitdem für jeden einzelnen Sud verwendet. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
 
 Andere Sprachen und mehr über Chimay: https://wanderingcities.com/de/belgium/chimay/
@@ -38,6 +39,7 @@ Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites 
     <item>
       <title>Rochefort Reiseführer &amp; Geschichte | Ballon unter Tage, Comedy und Bier</title>
       <link>https://wanderingcities.com/de/belgium/rochefort/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/rochefort/transcript-de.txt" type="text/plain" language="de"/>
       <description>Rochefort, in Belgien, schickt in der Grotte de Lorette, 60 Meter unter der Erde, während einer Licht- und Tonshow einen kleinen Heißluftballon in den 39 Meter hohen Sabbatsaal hinauf. 1795 erreichte die Französische Revolution die Region: Das Grafenschloss wurde konfisziert und verkauft, und die neuen Besitzer verkauften seine Steine einzeln. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
 
 Andere Sprachen und mehr über Rochefort: https://wanderingcities.com/de/belgium/rochefort/
@@ -58,6 +60,7 @@ Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites 
     <item>
       <title>Halle Reiseführer &amp; Geschichte | Kanonenkugeln, Madonna und Lambic</title>
       <link>https://wanderingcities.com/de/belgium/halle/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/halle/transcript-de.txt" type="text/plain" language="de"/>
       <description>Halle, in Belgien, bewahrt bis heute in einer Vitrine die eisernen Kanonenkugeln von 1489, die der Legende nach eine hölzerne schwarze Madonna auf den Zinnen mit den Falten ihres Mantels auffing. 1267 schenkte Alides, die Witwe von Jan von Aves, der Stadt diese Madonna, und mit ihr kam ein riesiger Pilgerstrom. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
 
 Andere Sprachen und mehr über Halle: https://wanderingcities.com/de/belgium/halle/

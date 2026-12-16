@@ -14,10 +14,11 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-fr-3000.jpg"/>
-    <lastBuildDate>Wed, 16 Dec 2026 02:48:03 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 04:59:49 +0000</lastBuildDate>
     <item>
       <title>Chimay : guide de voyage et histoire | Des princes aux moines brasseurs</title>
       <link>https://wanderingcities.com/fr/belgium/chimay/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/chimay/transcript-fr.txt" type="text/plain" language="fr"/>
       <description>Chimay, en Belgique, a une collégiale dont le clocher à bulbe abrite un carillon de 26 cloches auquel il manque la cloche du mi bémol, si bien que le carillonneur doit transposer ses partitions. En 1805, Madame Tallien arrive comme princesse de Chimay et invite des musiciens comme Luigi Cherubini. Écoutez l'épisode complet pour plus d'histoires et de conseils sur ce qu'il faut voir.
 
 Autres langues et plus sur Chimay : https://wanderingcities.com/fr/belgium/chimay/
@@ -38,6 +39,7 @@ Sources, entre autres : Wikipédia et Wikivoyage (CC BY-SA 4.0) ainsi que les si
     <item>
       <title>Rochefort : guide de voyage et histoire | Ballon sous terre et bière d'abbaye</title>
       <link>https://wanderingcities.com/fr/belgium/rochefort/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/rochefort/transcript-fr.txt" type="text/plain" language="fr"/>
       <description>Rochefort, en Belgique : chaque vendredi, un moine trappiste de l'abbaye Notre-Dame de Saint-Rémy sort de son silence pour goûter la bière de la semaine. En août 1792, La Fayette, en fuite, y est arrêté par un avant-poste autrichien, ce qui lui vaut cinq ans de prison en Prusse et en Autriche. Écoutez l'épisode complet pour plus d'histoires et de conseils sur ce qu'il faut voir.
 
 Autres langues et plus sur Rochefort : https://wanderingcities.com/fr/belgium/rochefort/
@@ -58,6 +60,7 @@ Sources, entre autres : Wikipédia et Wikivoyage (CC BY-SA 4.0) ainsi que les si
     <item>
       <title>Hal : guide de voyage et histoire | La Vierge et les boulets de canon</title>
       <link>https://wanderingcities.com/fr/belgium/halle/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/halle/transcript-fr.txt" type="text/plain" language="fr"/>
       <description>Hal, en Belgique, garde une statue en bois de la Vierge noircie par la poudre des sièges, dont la légende dit qu'elle a attrapé 470 boulets de canon avec son manteau. En 1267, Alaïdis de Hollande offre cette statue à la ville, qui attire ensuite des foules de pèlerins. Écoutez l'épisode complet pour plus d'histoires et de conseils sur ce qu'il faut voir.
 
 Autres langues et plus sur Halle : https://wanderingcities.com/fr/belgium/halle/

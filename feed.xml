@@ -14,10 +14,11 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-3000.jpg"/>
-    <lastBuildDate>Wed, 16 Dec 2026 02:48:02 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 04:59:48 +0000</lastBuildDate>
     <item>
       <title>La Roche-en-Ardenne Travel Guide &amp; History | Castle Ghosts and Wartime Ruins</title>
       <link>https://wanderingcities.com/belgium/la-roche-en-ardenne/?lang=en</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/la-roche-en-ardenne/transcript-en.txt" type="text/plain" language="en"/>
       <description>La Roche-en-Ardenne, in Belgium, is where retreating American troops left a stockpile of TNT in the town hall basement; when a bomb struck the building, the blast wiped out the entire market square. In 1836, a German immigrant named Henry Hoffman started the town's craft of cobalt blue salt-glazed stoneware. Listen to the full episode for more stories and tips on what to see.
 
 Other languages and more about La Roche-en-Ardenne: https://wanderingcities.com/belgium/la-roche-en-ardenne/?lang=en
@@ -38,6 +39,7 @@ Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, he
     <item>
       <title>Chimay Travel Guide &amp; History | Where Monks Brew and Engines Roar</title>
       <link>https://wanderingcities.com/belgium/chimay/?lang=en</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/chimay/transcript-en.txt" type="text/plain" language="en"/>
       <description>Chimay, in Belgium, has a castle with a well that drops 35 metres through solid limestone, dug by hand so the defenders would not die of thirst during a siege. In 1948, a monk named Father Theodore isolated the yeast strain behind the beer's fruity, spicy notes, and it is still used today. Listen to the full episode for more stories and tips on what to see.
 
 Other languages and more about Chimay: https://wanderingcities.com/belgium/chimay/?lang=en
@@ -58,6 +60,7 @@ Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, he
     <item>
       <title>Rochefort Travel Guide &amp; History | Hot-Air Balloons, Comedy &amp; Beer</title>
       <link>https://wanderingcities.com/belgium/rochefort/?lang=en</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/rochefort/transcript-en.txt" type="text/plain" language="en"/>
       <description>Rochefort, in Belgium, has a cave 60 metres down where guides let a small hot air balloon float up into the dark to show a ceiling 39 metres high. In 1792, General Lafayette was arrested in Rochefort by the Austrians while fleeing France for the Dutch Republic. Listen to the full episode for more stories and tips on what to see.
 
 Other languages and more about Rochefort: https://wanderingcities.com/belgium/rochefort/?lang=en
@@ -78,6 +81,7 @@ Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, he
     <item>
       <title>Halle Travel Guide &amp; History | Cannonballs, Madonna and Lambic</title>
       <link>https://wanderingcities.com/belgium/halle/?lang=en</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/halle/transcript-en.txt" type="text/plain" language="en"/>
       <description>Halle, in Belgium, keeps a wooden Madonna that, the legend says, caught 470 iron cannonballs in her cloak during the 1489 siege, turning her face and hands black with soot. The statue arrived in 1267 as a gift from Alita of Holland, and it brought pilgrims such as the English king Edward I. Listen to the full episode for more stories and tips on what to see.
 
 Other languages and more about Halle: https://wanderingcities.com/belgium/halle/?lang=en

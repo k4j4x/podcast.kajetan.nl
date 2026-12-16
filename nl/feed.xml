@@ -14,10 +14,11 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-nl-3000.jpg"/>
-    <lastBuildDate>Wed, 16 Dec 2026 02:48:02 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 04:59:49 +0000</lastBuildDate>
     <item>
       <title>Chimay reisgids &amp; geschiedenis | Prinsen, monniken en abdijbier</title>
       <link>https://wanderingcities.com/nl/belgium/chimay/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/chimay/transcript-nl.txt" type="text/plain" language="nl"/>
       <description>Chimay, in België, heeft in zijn kasteel een ovaal theatertje met beschilderd koepelplafond: een verkleinde kopie van het theater van koning Lodewijk XV, waar nu een internationaal barokzangconcours plaatsvindt. In 1850 nodigde de prins van Chimay 17 monniken uit Westvleteren uit om zijn woeste, moerassige land buiten de stad te ontginnen. Luister de hele aflevering voor meer verhalen en tips over wat je moet zien.
 
 Andere talen en meer over Chimay: https://wanderingcities.com/nl/belgium/chimay/
@@ -38,6 +39,7 @@ Bronnen o.a. Wikipedia en Wikivoyage (CC BY-SA 4.0) en officiële websites over 
     <item>
       <title>Rochefort reisgids &amp; geschiedenis | Ondergrondse ballon en trappistenbier</title>
       <link>https://wanderingcities.com/nl/belgium/rochefort/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/rochefort/transcript-nl.txt" type="text/plain" language="nl"/>
       <description>Rochefort, in België, heeft de Grot de Lorette van 60 meter diep, waar gidsen in de grote zaal een kleine hete luchtballon loslaten die naar het donkere plafond stijgt. In 1795 namen de Fransen het kasteel in beslag en verkochten het; de nieuwe eigenaren verkochten de stenen, die in de huizen van het stadje verdwenen. Luister de hele aflevering voor meer verhalen en tips over wat je moet zien.
 
 Andere talen en meer over Rochefort: https://wanderingcities.com/nl/belgium/rochefort/
@@ -58,6 +60,7 @@ Bronnen o.a. Wikipedia en Wikivoyage (CC BY-SA 4.0) en officiële websites over 
     <item>
       <title>Halle reisgids &amp; geschiedenis | Zwarte Madonna, kanonskogels en geuze</title>
       <link>https://wanderingcities.com/nl/belgium/halle/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/halle/transcript-nl.txt" type="text/plain" language="nl"/>
       <description>Halle, in België, bewaart in de crypte van de basiliek de zwartgeblakerde kanonskogels die een houten Mariabeeldje volgens de overlevering in haar mantel ving toen het leger van Philips van Kleef de stad belegerde. In 1460 liet koning Lodewijk de Elfde van Frankrijk zijn doodgeboren zoontje begraven in de kerk van Halle. Luister de hele aflevering voor meer verhalen en tips over wat je moet zien.
 
 Andere talen en meer over Halle: https://wanderingcities.com/nl/belgium/halle/
