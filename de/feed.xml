@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-de-3000.jpg"/>
-    <lastBuildDate>Wed, 16 Dec 2026 04:59:48 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 06:01:30 +0000</lastBuildDate>
+    <item>
+      <title>La Roche-en-Ardenne Reiseführer &amp; Geschichte | Burggespenst und Trümmerfeld</title>
+      <link>https://wanderingcities.com/de/belgium/la-roche-en-ardenne/</link>
+      <description>La Roche-en-Ardenne, in Belgien: Mitten zwischen den Fußgängern stehen auf Sockeln ein amerikanischer Sherman-Panzer und ein britischer Achilles-Panzer. Im Dezember 1944 ließen amerikanische Pioniere TNT im Keller des Rathauses liegen; am 26. Dezember traf eine alliierte Fliegerbombe genau dort, und die Explosion pulverisierte den Marktplatz. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
+
+Andere Sprachen und mehr über La Roche-en-Ardenne: https://wanderingcities.com/de/belgium/la-roche-en-ardenne/
+
+Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</description>
+      <itunes:summary>La Roche-en-Ardenne, in Belgien: Mitten zwischen den Fußgängern stehen auf Sockeln ein amerikanischer Sherman-Panzer und ein britischer Achilles-Panzer. Im Dezember 1944 ließen amerikanische Pioniere TNT im Keller des Rathauses liegen; am 26. Dezember traf eine alliierte Fliegerbombe genau dort, und die Explosion pulverisierte den Marktplatz. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
+
+Andere Sprachen und mehr über La Roche-en-Ardenne: https://wanderingcities.com/de/belgium/la-roche-en-ardenne/
+
+Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/de/de-la-roche-en-ardenne-1528999919-v1.mp3" length="20612737" type="audio/mpeg"/>
+      <guid isPermaLink="false">278152c6-5327-5405-8b05-42f09d47a604</guid>
+      <pubDate>Wed, 16 Dec 2026 06:00:45 +0000</pubDate>
+      <itunes:duration>00:21:21</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Chimay Reiseführer &amp; Geschichte | Wo Mönche brauen und Motoren dröhnen</title>
       <link>https://wanderingcities.com/de/belgium/chimay/</link>
