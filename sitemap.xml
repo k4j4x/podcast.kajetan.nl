@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://wanderingcities.com/</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://wanderingcities.com/de/</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://wanderingcities.com/nl/</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://wanderingcities.com/fr/</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://wanderingcities.com/es/</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://wanderingcities.com/it/</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://wanderingcities.com/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://wanderingcities.com/de/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://wanderingcities.com/nl/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://wanderingcities.com/fr/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://wanderingcities.com/es/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://wanderingcities.com/it/</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://wanderingcities.com/about/</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://wanderingcities.com/de/about/</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://wanderingcities.com/nl/about/</loc><lastmod>2026-11-29</lastmod></url>
@@ -3448,24 +3448,30 @@
   <url><loc>https://wanderingcities.com/fr/netherlands/rotterdam/story/</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://wanderingcities.com/es/netherlands/rotterdam/story/</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://wanderingcities.com/it/netherlands/rotterdam/story/</loc><lastmod>2026-11-29</lastmod></url>
-  <url><loc>https://wanderingcities.com/belgium/scherpenheuvel/</loc><lastmod>2026-12-14</lastmod></url>
-  <url><loc>https://wanderingcities.com/de/belgium/scherpenheuvel/</loc><lastmod>2026-12-14</lastmod></url>
-  <url><loc>https://wanderingcities.com/nl/belgium/scherpenheuvel/</loc><lastmod>2026-12-14</lastmod></url>
-  <url><loc>https://wanderingcities.com/fr/belgium/scherpenheuvel/</loc><lastmod>2026-12-14</lastmod></url>
-  <url><loc>https://wanderingcities.com/es/belgium/scherpenheuvel/</loc><lastmod>2026-12-14</lastmod></url>
-  <url><loc>https://wanderingcities.com/it/belgium/scherpenheuvel/</loc><lastmod>2026-12-14</lastmod></url>
-  <url><loc>https://wanderingcities.com/belgium/scherpenheuvel/podcast/</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://wanderingcities.com/de/belgium/scherpenheuvel/podcast/</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://wanderingcities.com/nl/belgium/scherpenheuvel/podcast/</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://wanderingcities.com/fr/belgium/scherpenheuvel/podcast/</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://wanderingcities.com/es/belgium/scherpenheuvel/podcast/</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://wanderingcities.com/it/belgium/scherpenheuvel/podcast/</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://wanderingcities.com/belgium/scherpenheuvel/story/</loc><lastmod>2026-12-14</lastmod></url>
-  <url><loc>https://wanderingcities.com/de/belgium/scherpenheuvel/story/</loc><lastmod>2026-12-14</lastmod></url>
-  <url><loc>https://wanderingcities.com/nl/belgium/scherpenheuvel/story/</loc><lastmod>2026-12-14</lastmod></url>
-  <url><loc>https://wanderingcities.com/fr/belgium/scherpenheuvel/story/</loc><lastmod>2026-12-14</lastmod></url>
-  <url><loc>https://wanderingcities.com/es/belgium/scherpenheuvel/story/</loc><lastmod>2026-12-14</lastmod></url>
-  <url><loc>https://wanderingcities.com/it/belgium/scherpenheuvel/story/</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://wanderingcities.com/belgium/scherpenheuvel/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://wanderingcities.com/de/belgium/scherpenheuvel/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://wanderingcities.com/nl/belgium/scherpenheuvel/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://wanderingcities.com/fr/belgium/scherpenheuvel/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://wanderingcities.com/es/belgium/scherpenheuvel/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://wanderingcities.com/it/belgium/scherpenheuvel/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://wanderingcities.com/belgium/scherpenheuvel/podcast/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://wanderingcities.com/de/belgium/scherpenheuvel/podcast/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://wanderingcities.com/nl/belgium/scherpenheuvel/podcast/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://wanderingcities.com/fr/belgium/scherpenheuvel/podcast/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://wanderingcities.com/es/belgium/scherpenheuvel/podcast/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://wanderingcities.com/it/belgium/scherpenheuvel/podcast/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://wanderingcities.com/belgium/scherpenheuvel/map/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://wanderingcities.com/de/belgium/scherpenheuvel/map/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://wanderingcities.com/nl/belgium/scherpenheuvel/map/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://wanderingcities.com/fr/belgium/scherpenheuvel/map/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://wanderingcities.com/es/belgium/scherpenheuvel/map/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://wanderingcities.com/it/belgium/scherpenheuvel/map/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://wanderingcities.com/belgium/scherpenheuvel/story/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://wanderingcities.com/de/belgium/scherpenheuvel/story/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://wanderingcities.com/nl/belgium/scherpenheuvel/story/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://wanderingcities.com/fr/belgium/scherpenheuvel/story/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://wanderingcities.com/es/belgium/scherpenheuvel/story/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://wanderingcities.com/it/belgium/scherpenheuvel/story/</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://wanderingcities.com/netherlands/scheveningen/</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://wanderingcities.com/de/netherlands/scheveningen/</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://wanderingcities.com/nl/netherlands/scheveningen/</loc><lastmod>2026-11-29</lastmod></url>
