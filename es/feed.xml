@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-es-3000.jpg"/>
-    <lastBuildDate>Wed, 16 Dec 2026 06:01:31 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 06:31:19 +0000</lastBuildDate>
+    <item>
+      <title>La Roche-en-Ardenne: guía de viaje e historia | Explosivos bajo el ayuntamiento</title>
+      <link>https://wanderingcities.com/es/belgium/la-roche-en-ardenne/</link>
+      <description>La Roche-en-Ardenne, en Bélgica, tiene un tanque Sherman estadounidense aparcado en una esquina del pueblo, como si fuera un coche cualquiera. En enero de 1945, las bombas aliadas alcanzaron el TNT que los soldados estadounidenses habían dejado en el sótano del Ayuntamiento, y el 90% de los edificios quedó reducido a escombros. Escucha el episodio completo para más historias y consejos sobre qué ver.
+
+Otros idiomas y más sobre La Roche-en-Ardenne: https://wanderingcities.com/es/belgium/la-roche-en-ardenne/
+
+Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de turismo, patrimonio y museos. La conversación y las voces están generadas por IA.</description>
+      <itunes:summary>La Roche-en-Ardenne, en Bélgica, tiene un tanque Sherman estadounidense aparcado en una esquina del pueblo, como si fuera un coche cualquiera. En enero de 1945, las bombas aliadas alcanzaron el TNT que los soldados estadounidenses habían dejado en el sótano del Ayuntamiento, y el 90% de los edificios quedó reducido a escombros. Escucha el episodio completo para más historias y consejos sobre qué ver.
+
+Otros idiomas y más sobre La Roche-en-Ardenne: https://wanderingcities.com/es/belgium/la-roche-en-ardenne/
+
+Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de turismo, patrimonio y museos. La conversación y las voces están generadas por IA.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/es/es-la-roche-en-ardenne-1528999919-v1.mp3" length="16150765" type="audio/mpeg"/>
+      <guid isPermaLink="false">896bebdb-6b99-5300-b28b-62890f0ca693</guid>
+      <pubDate>Wed, 16 Dec 2026 06:30:36 +0000</pubDate>
+      <itunes:duration>00:16:41</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Westerbork: guía de viaje e historia | Del campo de tránsito al cosmos</title>
       <link>https://wanderingcities.com/es/netherlands/westerbork/</link>

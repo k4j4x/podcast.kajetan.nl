@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-fr-3000.jpg"/>
-    <lastBuildDate>Wed, 16 Dec 2026 06:01:31 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 06:31:19 +0000</lastBuildDate>
+    <item>
+      <title>La Roche-en-Ardenne : guide de voyage et histoire | Prise au piège de sa vallée</title>
+      <link>https://wanderingcities.com/fr/belgium/la-roche-en-ardenne/</link>
+      <description>La Roche-en-Ardenne, en Belgique, a démonté son propre château : à la fin du 18e siècle, les habitants en ont pris les pierres pour bâtir leurs maisons. En décembre 1944, une bombe a touché l'hôtel de ville, où des soldats américains avaient laissé des caisses de TNT, et l'explosion a rasé le centre-ville. Écoutez l'épisode complet pour plus d'histoires et de conseils sur ce qu'il faut voir.
+
+Autres langues et plus sur La Roche-en-Ardenne : https://wanderingcities.com/fr/belgium/la-roche-en-ardenne/
+
+Sources, entre autres : Wikipédia et Wikivoyage (CC BY-SA 4.0) ainsi que les sites officiels du tourisme, du patrimoine et des musées. La conversation et les voix sont générées par IA.</description>
+      <itunes:summary>La Roche-en-Ardenne, en Belgique, a démonté son propre château : à la fin du 18e siècle, les habitants en ont pris les pierres pour bâtir leurs maisons. En décembre 1944, une bombe a touché l'hôtel de ville, où des soldats américains avaient laissé des caisses de TNT, et l'explosion a rasé le centre-ville. Écoutez l'épisode complet pour plus d'histoires et de conseils sur ce qu'il faut voir.
+
+Autres langues et plus sur La Roche-en-Ardenne : https://wanderingcities.com/fr/belgium/la-roche-en-ardenne/
+
+Sources, entre autres : Wikipédia et Wikivoyage (CC BY-SA 4.0) ainsi que les sites officiels du tourisme, du patrimoine et des musées. La conversation et les voix sont générées par IA.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/fr/fr-la-roche-en-ardenne-1528999919-v1.mp3" length="19140310" type="audio/mpeg"/>
+      <guid isPermaLink="false">26e4df0a-973a-5657-824d-782a9b9728c8</guid>
+      <pubDate>Wed, 16 Dec 2026 06:31:17 +0000</pubDate>
+      <itunes:duration>00:19:48</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Chimay : guide de voyage et histoire | Des princes aux moines brasseurs</title>
       <link>https://wanderingcities.com/fr/belgium/chimay/</link>
