@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-3000.jpg"/>
-    <lastBuildDate>Wed, 16 Dec 2026 06:31:18 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 07:01:29 +0000</lastBuildDate>
+    <item>
+      <title>Willebroek Travel Guide &amp; History | Tax Dodges, Forts, and Horse Stew</title>
+      <link>https://wanderingcities.com/belgium/willebroek/?lang=en</link>
+      <description>Willebroek, in Belgium, eats shep, a slow-cooked horsemeat stew from the days when draft horses pulled cargo barges along the canal and were sold for meat once too old to work. The canal, finished in 1561, linked Brussels to the Rupel River so ships could avoid a nearby city's heavy taxes. Listen to the full episode for more stories and tips on what to see.
+
+Other languages and more about Willebroek: https://wanderingcities.com/belgium/willebroek/?lang=en
+
+Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, heritage and museum websites. The conversation and voices are AI-generated.</description>
+      <itunes:summary>Willebroek, in Belgium, eats shep, a slow-cooked horsemeat stew from the days when draft horses pulled cargo barges along the canal and were sold for meat once too old to work. The canal, finished in 1561, linked Brussels to the Rupel River so ships could avoid a nearby city's heavy taxes. Listen to the full episode for more stories and tips on what to see.
+
+Other languages and more about Willebroek: https://wanderingcities.com/belgium/willebroek/?lang=en
+
+Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, heritage and museum websites. The conversation and voices are AI-generated.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/wandering-cities-willebroek-1056186071-v1.mp3" length="18833790" type="audio/mpeg"/>
+      <guid isPermaLink="false">90941dfb-a7de-5632-9bc0-0e580bb35cfc</guid>
+      <pubDate>Wed, 16 Dec 2026 07:00:42 +0000</pubDate>
+      <itunes:duration>00:19:27</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>La Roche-en-Ardenne Travel Guide &amp; History | Castle Ghosts and Wartime Ruins</title>
       <link>https://wanderingcities.com/belgium/la-roche-en-ardenne/?lang=en</link>
