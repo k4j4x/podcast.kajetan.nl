@@ -14,7 +14,47 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-3000.jpg"/>
-    <lastBuildDate>Wed, 16 Dec 2026 07:01:29 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 07:31:38 +0000</lastBuildDate>
+    <item>
+      <title>Saint-Hubert Travel Guide &amp; History | The Hunt for a Missing Saint</title>
+      <link>https://wanderingcities.com/belgium/saint-hubert/?lang=en</link>
+      <description>Saint-Hubert, in Belgium, is where priests once cut the foreheads of people bitten by rabid animals and slipped in a thread from a stole said to come from an angel. In 1797, during the French Revolution, the monks were expelled, and Saint Hubert's body, which they had hidden, has never been found. Listen to the full episode for more stories and tips on what to see.
+
+Other languages and more about Saint-Hubert: https://wanderingcities.com/belgium/saint-hubert/?lang=en
+
+Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, heritage and museum websites. The conversation and voices are AI-generated.</description>
+      <itunes:summary>Saint-Hubert, in Belgium, is where priests once cut the foreheads of people bitten by rabid animals and slipped in a thread from a stole said to come from an angel. In 1797, during the French Revolution, the monks were expelled, and Saint Hubert's body, which they had hidden, has never been found. Listen to the full episode for more stories and tips on what to see.
+
+Other languages and more about Saint-Hubert: https://wanderingcities.com/belgium/saint-hubert/?lang=en
+
+Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, heritage and museum websites. The conversation and voices are AI-generated.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/wandering-cities-saint-hubert-1528999924-v1.mp3" length="25139119" type="audio/mpeg"/>
+      <guid isPermaLink="false">51423800-3cd3-5435-8b08-2e3aac0f55b7</guid>
+      <pubDate>Wed, 16 Dec 2026 07:31:37 +0000</pubDate>
+      <itunes:duration>00:26:01</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Blegny Travel Guide &amp; History | From Coal Pit to World Heritage</title>
+      <link>https://wanderingcities.com/belgium/blegny/?lang=en</link>
+      <description>Blegny, in Belgium, has a fort whose soldiers choked on the smoke of their own black-powder guns, and today children as young as three cross monkey bridges over its ditches. The coal mine closed on March 31, 1980, and two months later, in June, its gates opened again to tourists instead of miners. Listen to the full episode for more stories and tips on what to see.
+
+Other languages and more about Blegny: https://wanderingcities.com/belgium/blegny/?lang=en
+
+Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, heritage and museum websites. The conversation and voices are AI-generated.</description>
+      <itunes:summary>Blegny, in Belgium, has a fort whose soldiers choked on the smoke of their own black-powder guns, and today children as young as three cross monkey bridges over its ditches. The coal mine closed on March 31, 1980, and two months later, in June, its gates opened again to tourists instead of miners. Listen to the full episode for more stories and tips on what to see.
+
+Other languages and more about Blegny: https://wanderingcities.com/belgium/blegny/?lang=en
+
+Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, heritage and museum websites. The conversation and voices are AI-generated.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/wandering-cities-blegny-1056021214-v1.mp3" length="20977914" type="audio/mpeg"/>
+      <guid isPermaLink="false">c9d17794-7ae7-5e8b-b8ec-84389a64185a</guid>
+      <pubDate>Wed, 16 Dec 2026 07:30:45 +0000</pubDate>
+      <itunes:duration>00:21:41</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Willebroek Travel Guide &amp; History | Tax Dodges, Forts, and Horse Stew</title>
       <link>https://wanderingcities.com/belgium/willebroek/?lang=en</link>
