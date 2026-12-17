@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-de-3000.jpg"/>
-    <lastBuildDate>Thu, 17 Dec 2026 05:34:03 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 06:01:25 +0000</lastBuildDate>
+    <item>
+      <title>Blegny Reiseführer &amp; Geschichte | Kohle unter grünen Wiesen</title>
+      <link>https://wanderingcities.com/de/belgium/blegny/</link>
+      <description>Blegny, in Belgien: Die ersten Bergleute waren Mönche der Abtei Val-Dieu, die im 15. und 16. Jahrhundert Trichter in die Felder gruben, weil die Kohle fast an der Oberfläche lag. Am 31. März 1980 schloss die Zeche Argenteau-Trembleur als letzte der Region, und schon im Juni desselben Jahres waren Touristen in der Mine. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
+
+Andere Sprachen und mehr über Blegny: https://wanderingcities.com/de/belgium/blegny/
+
+Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</description>
+      <itunes:summary>Blegny, in Belgien: Die ersten Bergleute waren Mönche der Abtei Val-Dieu, die im 15. und 16. Jahrhundert Trichter in die Felder gruben, weil die Kohle fast an der Oberfläche lag. Am 31. März 1980 schloss die Zeche Argenteau-Trembleur als letzte der Region, und schon im Juni desselben Jahres waren Touristen in der Mine. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
+
+Andere Sprachen und mehr über Blegny: https://wanderingcities.com/de/belgium/blegny/
+
+Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/de/de-blegny-1056021214-v1.mp3" length="13226949" type="audio/mpeg"/>
+      <guid isPermaLink="false">1fc50505-0cf2-5c1b-8435-528dac80e291</guid>
+      <pubDate>Thu, 17 Dec 2026 06:00:31 +0000</pubDate>
+      <itunes:duration>00:13:39</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Willebroek Reiseführer &amp; Geschichte | Stahlbrücke, Stau und Kriegsfort</title>
       <link>https://wanderingcities.com/de/belgium/willebroek/</link>
