@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-nl-3000.jpg"/>
-    <lastBuildDate>Thu, 17 Dec 2026 07:01:29 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 07:31:53 +0000</lastBuildDate>
+    <item>
+      <title>Saint-Hubert reisgids &amp; geschiedenis | Een draad tegen hondsdolheid</title>
+      <link>https://wanderingcities.com/nl/belgium/saint-hubert/</link>
+      <description>Saint-Hubert, in België, is de plek waar een kapelaan van de abdij wie door een dolle hond was gebeten een sneetje in het voorhoofd gaf en daarin een zijden draadje legde uit de stola van Sint Hubertus. In oktober 1568 plunderden Franse hugenoten de abdij, en sindsdien is het lichaam van Hubertus spoorloos. Luister de hele aflevering voor meer verhalen en tips over wat je moet zien.
+
+Andere talen en meer over Saint-Hubert: https://wanderingcities.com/nl/belgium/saint-hubert/
+
+Bronnen o.a. Wikipedia en Wikivoyage (CC BY-SA 4.0) en officiële websites over toerisme, erfgoed en musea. Het gesprek en de stemmen zijn door AI gegenereerd.</description>
+      <itunes:summary>Saint-Hubert, in België, is de plek waar een kapelaan van de abdij wie door een dolle hond was gebeten een sneetje in het voorhoofd gaf en daarin een zijden draadje legde uit de stola van Sint Hubertus. In oktober 1568 plunderden Franse hugenoten de abdij, en sindsdien is het lichaam van Hubertus spoorloos. Luister de hele aflevering voor meer verhalen en tips over wat je moet zien.
+
+Andere talen en meer over Saint-Hubert: https://wanderingcities.com/nl/belgium/saint-hubert/
+
+Bronnen o.a. Wikipedia en Wikivoyage (CC BY-SA 4.0) en officiële websites over toerisme, erfgoed en musea. Het gesprek en de stemmen zijn door AI gegenereerd.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/nl/nl-saint-hubert-1528999924-v1.mp3" length="30454669" type="audio/mpeg"/>
+      <guid isPermaLink="false">71c8cd2f-046e-57d5-9f77-425e5857795b</guid>
+      <pubDate>Thu, 17 Dec 2026 07:31:52 +0000</pubDate>
+      <itunes:duration>00:31:36</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Blegny reisgids &amp; geschiedenis | Van steenkoolput tot Werelderfgoed</title>
       <link>https://wanderingcities.com/nl/belgium/blegny/</link>

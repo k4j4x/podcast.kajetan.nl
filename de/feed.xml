@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-de-3000.jpg"/>
-    <lastBuildDate>Thu, 17 Dec 2026 07:01:29 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 07:31:53 +0000</lastBuildDate>
+    <item>
+      <title>Saint-Hubert Reiseführer &amp; Geschichte | Ein Faden gegen die Tollwut</title>
+      <link>https://wanderingcities.com/de/belgium/saint-hubert/</link>
+      <description>Saint-Hubert, in Belgien, war über Jahrhunderte das Ziel von Menschen, die ein tollwütiger Hund gebissen hatte: Ein Priester schnitt ihnen die Stirn auf und legte einen Faden aus der Stola des Heiligen Hubertus in die Wunde. Im Oktober 1568 plünderten die Hugenotten die Abtei, und der Sarg mit dem Leichnam des Hubertus verschwand spurlos. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
+
+Andere Sprachen und mehr über Saint-Hubert: https://wanderingcities.com/de/belgium/saint-hubert/
+
+Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</description>
+      <itunes:summary>Saint-Hubert, in Belgien, war über Jahrhunderte das Ziel von Menschen, die ein tollwütiger Hund gebissen hatte: Ein Priester schnitt ihnen die Stirn auf und legte einen Faden aus der Stola des Heiligen Hubertus in die Wunde. Im Oktober 1568 plünderten die Hugenotten die Abtei, und der Sarg mit dem Leichnam des Hubertus verschwand spurlos. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
+
+Andere Sprachen und mehr über Saint-Hubert: https://wanderingcities.com/de/belgium/saint-hubert/
+
+Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/de/de-saint-hubert-1528999924-v1.mp3" length="22020826" type="audio/mpeg"/>
+      <guid isPermaLink="false">6d076b57-3f0c-5207-aebf-002ce5563406</guid>
+      <pubDate>Thu, 17 Dec 2026 07:30:48 +0000</pubDate>
+      <itunes:duration>00:22:49</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Blegny Reiseführer &amp; Geschichte | Kohle unter grünen Wiesen</title>
       <link>https://wanderingcities.com/de/belgium/blegny/</link>
