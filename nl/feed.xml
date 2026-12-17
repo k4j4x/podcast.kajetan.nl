@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-nl-3000.jpg"/>
-    <lastBuildDate>Thu, 17 Dec 2026 04:18:48 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 05:34:04 +0000</lastBuildDate>
+    <item>
+      <title>Willebroek reisgids &amp; geschiedenis | Brug der Zuchten en Fort Breendonk</title>
+      <link>https://wanderingcities.com/nl/belgium/willebroek/</link>
+      <description>Willebroek, in België, heeft een ijzeren hefbrug, de Vredesbrug, die inwoners de brug der zuchten noemden omdat hij zo vaak omhoog stond dat het centrum vastliep in de file. In 1550 gaf Maria van Hongarije opdracht om een eigen kanaal te graven, zodat schepen uit Brussel de tol van Mechelen konden omzeilen. Luister de hele aflevering voor meer verhalen en tips over wat je moet zien.
+
+Andere talen en meer over Willebroek: https://wanderingcities.com/nl/belgium/willebroek/
+
+Bronnen o.a. Wikipedia en Wikivoyage (CC BY-SA 4.0) en officiële websites over toerisme, erfgoed en musea. Het gesprek en de stemmen zijn door AI gegenereerd.</description>
+      <itunes:summary>Willebroek, in België, heeft een ijzeren hefbrug, de Vredesbrug, die inwoners de brug der zuchten noemden omdat hij zo vaak omhoog stond dat het centrum vastliep in de file. In 1550 gaf Maria van Hongarije opdracht om een eigen kanaal te graven, zodat schepen uit Brussel de tol van Mechelen konden omzeilen. Luister de hele aflevering voor meer verhalen en tips over wat je moet zien.
+
+Andere talen en meer over Willebroek: https://wanderingcities.com/nl/belgium/willebroek/
+
+Bronnen o.a. Wikipedia en Wikivoyage (CC BY-SA 4.0) en officiële websites over toerisme, erfgoed en musea. Het gesprek en de stemmen zijn door AI gegenereerd.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/nl/nl-willebroek-1056186071-v1.mp3" length="22226311" type="audio/mpeg"/>
+      <guid isPermaLink="false">ea32a537-782b-554c-af44-841677907f0f</guid>
+      <pubDate>Thu, 17 Dec 2026 05:33:26 +0000</pubDate>
+      <itunes:duration>00:23:02</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>La Roche-en-Ardenne reisgids &amp; geschiedenis | Verwoest, maar niet gebroken</title>
       <link>https://wanderingcities.com/nl/belgium/la-roche-en-ardenne/</link>
@@ -2507,10 +2527,10 @@ Bronnen o.a. Wikipedia en Wikivoyage (CC BY-SA 4.0) en officiële websites over 
 Andere talen en meer over Ede: https://wanderingcities.com/nl/netherlands/ede/
 
 Bronnen o.a. Wikipedia en Wikivoyage (CC BY-SA 4.0) en officiële websites over toerisme, erfgoed en musea. Het gesprek en de stemmen zijn door AI gegenereerd.</itunes:summary>
-      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/nl/nl-ede-1528361626-v1.mp3" length="17238382" type="audio/mpeg"/>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/nl/nl-ede-1528361626-v2.mp3" length="16916971" type="audio/mpeg"/>
       <guid isPermaLink="false">5eb65356-4ddf-5bf5-85d0-569dfa06b59d</guid>
       <pubDate>Tue, 27 Oct 2026 06:03:12 +0000</pubDate>
-      <itunes:duration>00:17:50</itunes:duration>
+      <itunes:duration>00:17:30</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>

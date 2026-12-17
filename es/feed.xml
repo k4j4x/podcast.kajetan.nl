@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-es-3000.jpg"/>
-    <lastBuildDate>Thu, 17 Dec 2026 04:18:49 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 05:34:04 +0000</lastBuildDate>
+    <item>
+      <title>Willebroek: guía de viaje e historia | Canales sin peaje y estofado de caballo</title>
+      <link>https://wanderingcities.com/es/belgium/willebroek/</link>
+      <description>Willebroek, en Bélgica, tiene un tanque Sherman Firefly aparcado en la calle de Klein Willebroek, junto a un puerto deportivo lleno de veleros. En 1952 la empresa local Deniseren levantó el Puente de la Paz, un gigante de hierro que los vecinos apodan "el puente de los suspiros" por sus atascos. Escucha el episodio completo para más historias y consejos sobre qué ver.
+
+Otros idiomas y más sobre Willebroek: https://wanderingcities.com/es/belgium/willebroek/
+
+Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de turismo, patrimonio y museos. La conversación y las voces están generadas por IA.</description>
+      <itunes:summary>Willebroek, en Bélgica, tiene un tanque Sherman Firefly aparcado en la calle de Klein Willebroek, junto a un puerto deportivo lleno de veleros. En 1952 la empresa local Deniseren levantó el Puente de la Paz, un gigante de hierro que los vecinos apodan "el puente de los suspiros" por sus atascos. Escucha el episodio completo para más historias y consejos sobre qué ver.
+
+Otros idiomas y más sobre Willebroek: https://wanderingcities.com/es/belgium/willebroek/
+
+Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de turismo, patrimonio y museos. La conversación y las voces están generadas por IA.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/es/es-willebroek-1056186071-v1.mp3" length="19186818" type="audio/mpeg"/>
+      <guid isPermaLink="false">9deb00f5-4f74-502c-baa9-9ed8656eb807</guid>
+      <pubDate>Thu, 17 Dec 2026 05:31:34 +0000</pubDate>
+      <itunes:duration>00:19:51</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>La Roche-en-Ardenne: guía de viaje e historia | Explosivos bajo el ayuntamiento</title>
       <link>https://wanderingcities.com/es/belgium/la-roche-en-ardenne/</link>

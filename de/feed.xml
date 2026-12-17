@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-de-3000.jpg"/>
-    <lastBuildDate>Thu, 17 Dec 2026 04:18:48 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 05:34:03 +0000</lastBuildDate>
+    <item>
+      <title>Willebroek Reiseführer &amp; Geschichte | Stahlbrücke, Stau und Kriegsfort</title>
+      <link>https://wanderingcities.com/de/belgium/willebroek/</link>
+      <description>Willebroek, in Belgien, hat eine eiserne Hebebrücke von 1952, die Friedensbrücke, die Einheimische Seufzerbrücke nennen, weil sie hochgeht, sobald Schiffe passieren, und Autofahrer im Stau seufzen lässt. 1561 ließ Regentin Maria von Habsburg einen Kanal fertigstellen, der mit vier Schleusen 14 Meter Höhenunterschied überwand, damit Schiffe die hohen Steuern in Mechelen umgehen konnten. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
+
+Andere Sprachen und mehr über Willebroek: https://wanderingcities.com/de/belgium/willebroek/
+
+Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</description>
+      <itunes:summary>Willebroek, in Belgien, hat eine eiserne Hebebrücke von 1952, die Friedensbrücke, die Einheimische Seufzerbrücke nennen, weil sie hochgeht, sobald Schiffe passieren, und Autofahrer im Stau seufzen lässt. 1561 ließ Regentin Maria von Habsburg einen Kanal fertigstellen, der mit vier Schleusen 14 Meter Höhenunterschied überwand, damit Schiffe die hohen Steuern in Mechelen umgehen konnten. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
+
+Andere Sprachen und mehr über Willebroek: https://wanderingcities.com/de/belgium/willebroek/
+
+Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/de/de-willebroek-1056186071-v1.mp3" length="23499990" type="audio/mpeg"/>
+      <guid isPermaLink="false">1fd058b7-38a8-5868-9741-4b4193186733</guid>
+      <pubDate>Thu, 17 Dec 2026 05:30:51 +0000</pubDate>
+      <itunes:duration>00:24:21</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>La Roche-en-Ardenne Reiseführer &amp; Geschichte | Burggespenst und Trümmerfeld</title>
       <link>https://wanderingcities.com/de/belgium/la-roche-en-ardenne/</link>
