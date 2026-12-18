@@ -14,7 +14,47 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-3000.jpg"/>
-    <lastBuildDate>Fri, 18 Dec 2026 05:35:31 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 06:01:31 +0000</lastBuildDate>
+    <item>
+      <title>Beloeil Travel Guide &amp; History | Inside a Moated Belgian Palace</title>
+      <link>https://wanderingcities.com/belgium/beloeil/?lang=en</link>
+      <description>Beloeil, in Belgium, saw its castle burn at midnight on New Year's 1900, while people formed human chains through the smoke to save the library's rare books. In 1478 the French army besieged the village, but the castle held out, largely thanks to a brave squire named Monte acting as captain. Listen to the full episode for more stories and tips on what to see.
+
+Other languages and more about Beloeil: https://wanderingcities.com/belgium/beloeil/?lang=en
+
+Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, heritage and museum websites. The conversation and voices are AI-generated.</description>
+      <itunes:summary>Beloeil, in Belgium, saw its castle burn at midnight on New Year's 1900, while people formed human chains through the smoke to save the library's rare books. In 1478 the French army besieged the village, but the castle held out, largely thanks to a brave squire named Monte acting as captain. Listen to the full episode for more stories and tips on what to see.
+
+Other languages and more about Beloeil: https://wanderingcities.com/belgium/beloeil/?lang=en
+
+Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, heritage and museum websites. The conversation and voices are AI-generated.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/wandering-cities-beloeil-1056697952-v1.mp3" length="21142172" type="audio/mpeg"/>
+      <guid isPermaLink="false">8e826a58-006d-5fdc-bf21-aff5a5278675</guid>
+      <pubDate>Fri, 18 Dec 2026 06:01:31 +0000</pubDate>
+      <itunes:duration>00:21:52</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Morlanwelz Travel Guide &amp; History | From Coal Mines to Masterpieces</title>
+      <link>https://wanderingcities.com/belgium/morlanwelz/?lang=en</link>
+      <description>Morlanwelz, in Belgium, has a municipal cemetery where one section is legally French territory, and French, German and English soldiers who fell there in August 1914 were buried together. On Christmas Day 1960 the estate's 19th-century château burned down, but most of its collections were saved and moved into a new modernist museum. Listen to the full episode for more stories and tips on what to see.
+
+Other languages and more about Morlanwelz: https://wanderingcities.com/belgium/morlanwelz/?lang=en
+
+Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, heritage and museum websites. The conversation and voices are AI-generated.</description>
+      <itunes:summary>Morlanwelz, in Belgium, has a municipal cemetery where one section is legally French territory, and French, German and English soldiers who fell there in August 1914 were buried together. On Christmas Day 1960 the estate's 19th-century château burned down, but most of its collections were saved and moved into a new modernist museum. Listen to the full episode for more stories and tips on what to see.
+
+Other languages and more about Morlanwelz: https://wanderingcities.com/belgium/morlanwelz/?lang=en
+
+Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, heritage and museum websites. The conversation and voices are AI-generated.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/wandering-cities-morlanwelz-1056514399-v1.mp3" length="21818434" type="audio/mpeg"/>
+      <guid isPermaLink="false">f14ba59f-7807-5282-aa96-f18aa528c297</guid>
+      <pubDate>Fri, 18 Dec 2026 06:00:46 +0000</pubDate>
+      <itunes:duration>00:22:34</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Aachen Travel Guide &amp; History | Charlemagne's Capital to Tech Hub</title>
       <link>https://wanderingcities.com/germany/aachen/?lang=en</link>
