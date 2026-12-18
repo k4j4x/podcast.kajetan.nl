@@ -1,10 +1,10 @@
 # Wandering Cities
 
-> Quick travel guides for cities and towns in Belgium and the Netherlands (Germany coming soon), in 6 languages (English, German, Dutch, French, Spanish, Italian): what to see, a map of the highlights, the story of the city, local food, useful phrases and customs. Every city also has a free podcast episode (two hosts, with transcript).
+> Quick travel guides for cities and towns in Belgium and Germany and the Netherlands, in 6 languages (English, German, Dutch, French, Spanish, Italian): what to see, a map of the highlights, the story of the city, local food, useful phrases and customs. Every city also has a free podcast episode (two hosts, with transcript).
 
 Episodes, texts and transcripts are made with AI from cited sources (Wikipedia, Wikivoyage and official tourism, heritage and museum websites) and checked against those sources. The conversation and voices are AI-generated.
 
-Currently 159 cities, 951 episodes, 155 city maps. Each city has:
+Currently 160 cities, 953 episodes, 155 city maps. Each city has:
 - a start screen (the guide): /<country>/<city>/
 - a map of its highlights with photos and directions (most cities): /<country>/<city>/map/
 - phrases, customs and food for visitors, per country: /<country>/phrases/, /<country>/customs/, /<country>/food/

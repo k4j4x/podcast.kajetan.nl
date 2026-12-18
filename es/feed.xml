@@ -14,7 +14,7 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-es-3000.jpg"/>
-    <lastBuildDate>Fri, 18 Dec 2026 04:49:15 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 05:35:32 +0000</lastBuildDate>
     <item>
       <title>Saint-Hubert: guía de viaje e historia | Gótico oculto tras fachada clásica</title>
       <link>https://wanderingcities.com/es/belgium/saint-hubert/</link>
@@ -2549,10 +2549,10 @@ Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de 
 Otros idiomas y más sobre Ede: https://wanderingcities.com/es/netherlands/ede/
 
 Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de turismo, patrimonio y museos. La conversación y las voces están generadas por IA.</itunes:summary>
-      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/es/es-ede-1528361626-v1.mp3" length="21811568" type="audio/mpeg"/>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/es/es-ede-1528361626-v2.mp3" length="16414879" type="audio/mpeg"/>
       <guid isPermaLink="false">6ec17570-0d59-55d6-aff5-3bd4fea09764</guid>
       <pubDate>Tue, 27 Oct 2026 06:32:14 +0000</pubDate>
-      <itunes:duration>00:22:35</itunes:duration>
+      <itunes:duration>00:16:58</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>

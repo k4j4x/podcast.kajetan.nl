@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-3000.jpg"/>
-    <lastBuildDate>Fri, 18 Dec 2026 04:49:14 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 05:35:31 +0000</lastBuildDate>
+    <item>
+      <title>Aachen Travel Guide &amp; History | Charlemagne's Capital to Tech Hub</title>
+      <link>https://wanderingcities.com/germany/aachen/?lang=en</link>
+      <description>Aachen, in Germany, once had a living elephant, Abul Abbas, on its cobblestones: in 802 the merchant Isaac brought it from Baghdad as a gift for Charlemagne. In 1656, a fire that broke out in a local bakery burned over 4,000 houses to the ground, destroying almost the entire Gothic city. Listen to the full episode for more stories and tips on what to see.
+
+Other languages and more about Aachen: https://wanderingcities.com/germany/aachen/?lang=en
+
+Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, heritage and museum websites. The conversation and voices are AI-generated.</description>
+      <itunes:summary>Aachen, in Germany, once had a living elephant, Abul Abbas, on its cobblestones: in 802 the merchant Isaac brought it from Baghdad as a gift for Charlemagne. In 1656, a fire that broke out in a local bakery burned over 4,000 houses to the ground, destroying almost the entire Gothic city. Listen to the full episode for more stories and tips on what to see.
+
+Other languages and more about Aachen: https://wanderingcities.com/germany/aachen/?lang=en
+
+Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, heritage and museum websites. The conversation and voices are AI-generated.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/wandering-cities-aachen-1276805572-v1.mp3" length="22337119" type="audio/mpeg"/>
+      <guid isPermaLink="false">a47ffe40-46ea-550a-9145-1066a09d6d66</guid>
+      <pubDate>Fri, 18 Dec 2026 05:30:49 +0000</pubDate>
+      <itunes:duration>00:23:06</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Saint-Hubert Travel Guide &amp; History | The Hunt for a Missing Saint</title>
       <link>https://wanderingcities.com/belgium/saint-hubert/?lang=en</link>
@@ -29,10 +49,10 @@ Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, he
 Other languages and more about Saint-Hubert: https://wanderingcities.com/belgium/saint-hubert/?lang=en
 
 Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, heritage and museum websites. The conversation and voices are AI-generated.</itunes:summary>
-      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/wandering-cities-saint-hubert-1528999924-v1.mp3" length="25139119" type="audio/mpeg"/>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/wandering-cities-saint-hubert-1528999924-v2.mp3" length="21718123" type="audio/mpeg"/>
       <guid isPermaLink="false">51423800-3cd3-5435-8b08-2e3aac0f55b7</guid>
       <pubDate>Wed, 16 Dec 2026 07:31:37 +0000</pubDate>
-      <itunes:duration>00:26:01</itunes:duration>
+      <itunes:duration>00:22:28</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
@@ -3074,10 +3094,10 @@ Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, he
 Other languages and more about Ede: https://wanderingcities.com/netherlands/ede/?lang=en
 
 Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, heritage and museum websites. The conversation and voices are AI-generated.</itunes:summary>
-      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/wandering-cities-ede-1528361626-v1.mp3" length="21855197" type="audio/mpeg"/>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/wandering-cities-ede-1528361626-v2.mp3" length="21516246" type="audio/mpeg"/>
       <guid isPermaLink="false">48ae0ab9-df47-5b85-9889-f371f5c09c06</guid>
       <pubDate>Mon, 05 Oct 2026 09:34:58 +0000</pubDate>
-      <itunes:duration>00:22:36</itunes:duration>
+      <itunes:duration>00:22:15</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>

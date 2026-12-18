@@ -14,7 +14,7 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-de-3000.jpg"/>
-    <lastBuildDate>Fri, 18 Dec 2026 04:49:14 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 05:35:31 +0000</lastBuildDate>
     <item>
       <title>Saint-Hubert Reiseführer &amp; Geschichte | Ein Faden gegen die Tollwut</title>
       <link>https://wanderingcities.com/de/belgium/saint-hubert/</link>
@@ -2570,10 +2570,10 @@ Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites 
 Andere Sprachen und mehr über Ede: https://wanderingcities.com/de/netherlands/ede/
 
 Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</itunes:summary>
-      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/de/de-ede-1528361626-v2.mp3" length="23793803" type="audio/mpeg"/>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/de/de-ede-1528361626-v3.mp3" length="24610495" type="audio/mpeg"/>
       <guid isPermaLink="false">2043a3ae-e573-53a5-90ee-0da5a3b7f315</guid>
       <pubDate>Tue, 27 Oct 2026 06:02:06 +0000</pubDate>
-      <itunes:duration>00:24:39</itunes:duration>
+      <itunes:duration>00:25:31</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>

@@ -37,11 +37,12 @@ window.WC={lang:"es",alt:{"en": "/", "de": "/de/", "nl": "/nl/", "fr": "/fr/", "
 <form class="search" role="search" onsubmit="return false"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M16.5 16.5L21 21" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
 <input id="q" type="search" placeholder="Buscar una ciudad…" aria-label="Buscar una ciudad" autocomplete="off">
 <label class="lsel"><span class="vh">Idioma</span><select id="lang" aria-label="Idioma"><option value="">🌐 Todos</option><option value="en">English</option><option value="de">Deutsch</option><option value="nl">Nederlands</option><option value="fr">Français</option><option value="es">Español</option><option value="it">Italiano</option></select></label>
-<label class="lsel"><span class="vh">País</span><select id="country" aria-label="País"><option value="">Todos los países</option><option value="Belgium">Bélgica</option><option value="Netherlands">Países Bajos</option></select></label>
+<label class="lsel"><span class="vh">País</span><select id="country" aria-label="País"><option value="">Todos los países</option><option value="Belgium">Bélgica</option><option value="Germany">Alemania</option><option value="Netherlands">Países Bajos</option></select></label>
 </form>
 <p class="maker">Hecho por Kajetan Studio · <a href="/es/about/">Sobre este proyecto</a></p>
 <h2 class="pick">Elige una ciudad <small id="count"></small></h2>
 <ul id="list" class="cards">
+<li><a href="/germany/aachen/"><span class="pic"><span class="ini" style="background:#e2683c">A</span></span><b>Aquisgrán</b></a></li>
 <li><a href="/es/belgium/aalst/"><span class="pic"><img src="/city-art/1056695813.jpg" alt="Dibujo de Aalst" loading="lazy" width="300" height="300"></span><b>Aalst</b></a></li>
 <li><a href="/es/netherlands/alkmaar/"><span class="pic"><img src="/city-art/1528566376.jpg" alt="Dibujo de Alkmaar" loading="lazy" width="300" height="300"></span><b>Alkmaar</b></a></li>
 <li><a href="/es/netherlands/almelo/"><span class="pic"><img src="/city-art/1528084436.jpg" alt="Dibujo de Almelo" loading="lazy" width="300" height="300"></span><b>Almelo</b></a></li>
@@ -60,7 +61,7 @@ window.WC={lang:"es",alt:{"en": "/", "de": "/de/", "nl": "/nl/", "fr": "/fr/", "
 <li><a href="/es/netherlands/bergen-op-zoom/"><span class="pic"><img src="/city-art/1528854489.jpg" alt="Dibujo de Bergen op Zoom" loading="lazy" width="300" height="300"></span><b>Bergen op Zoom</b></a></li>
 <li><a href="/es/belgium/beveren/"><span class="pic"><img src="/city-art/1056581431.jpg" alt="Dibujo de Beveren" loading="lazy" width="300" height="300"></span><b>Beveren</b></a></li>
 <li><a href="/es/belgium/binche/"><span class="pic"><img src="/city-art/1056520553.jpg" alt="Dibujo de Binche" loading="lazy" width="300" height="300"></span><b>Binche</b></a></li>
-<li><a href="/es/belgium/blegny/"><span class="pic"><span class="ini" style="background:#e2683c">B</span></span><b>Blegny</b></a></li>
+<li><a href="/es/belgium/blegny/"><span class="pic"><span class="ini" style="background:#1f5554">B</span></span><b>Blegny</b></a></li>
 <li><a href="/es/belgium/bouillon/"><span class="pic"><img src="/city-art/1528999916.jpg" alt="Dibujo de Bouillon" loading="lazy" width="300" height="300"></span><b>Bouillon</b></a></li>
 <li><a href="/es/netherlands/breda/"><span class="pic"><img src="/city-art/1528921549.jpg" alt="Dibujo de Breda" loading="lazy" width="300" height="300"></span><b>Breda</b></a></li>
 <li><a href="/es/netherlands/brielle/"><span class="pic"><img src="/city-art/1528923467.jpg" alt="Dibujo de Brielle" loading="lazy" width="300" height="300"></span><b>Brielle</b></a></li>
@@ -116,7 +117,7 @@ window.WC={lang:"es",alt:{"en": "/", "de": "/de/", "nl": "/nl/", "fr": "/fr/", "
 <li><a href="/es/belgium/huy/"><span class="pic"><img src="/city-art/1056597064.jpg" alt="Dibujo de Huy" loading="lazy" width="300" height="300"></span><b>Huy</b></a></li>
 <li><a href="/es/netherlands/kaatsheuvel/"><span class="pic"><img src="/city-art/1528956627.jpg" alt="Dibujo de Kaatsheuvel" loading="lazy" width="300" height="300"></span><b>Kaatsheuvel</b></a></li>
 <li><a href="/es/netherlands/kampen/"><span class="pic"><img src="/city-art/1528270646.jpg" alt="Dibujo de Kampen" loading="lazy" width="300" height="300"></span><b>Kampen</b></a></li>
-<li><a href="/netherlands/kerkrade/"><span class="pic"><span class="ini" style="background:#d98a2b">K</span></span><b>Kerkrade</b></a></li>
+<li><a href="/netherlands/kerkrade/"><span class="pic"><span class="ini" style="background:#2f6f6a">K</span></span><b>Kerkrade</b></a></li>
 <li><a href="/es/netherlands/kinderdijk/"><span class="pic"><img src="/city-art/1528999902.jpg" alt="Dibujo de Kinderdijk" loading="lazy" width="300" height="300"></span><b>Kinderdijk</b></a></li>
 <li><a href="/es/belgium/knokke-heist/"><span class="pic"><img src="/city-art/1056022450.jpg" alt="Dibujo de Knokke-Heist" loading="lazy" width="300" height="300"></span><b>Knokke-Heist</b></a></li>
 <li><a href="/es/belgium/koksijde/"><span class="pic"><img src="/city-art/1056544281.jpg" alt="Dibujo de Koksijde" loading="lazy" width="300" height="300"></span><b>Koksijde</b></a></li>
@@ -153,7 +154,7 @@ window.WC={lang:"es",alt:{"en": "/", "de": "/de/", "nl": "/nl/", "fr": "/fr/", "
 <li><a href="/es/netherlands/roermond/"><span class="pic"><img src="/city-art/1528173066.jpg" alt="Dibujo de Roermond" loading="lazy" width="300" height="300"></span><b>Roermond</b></a></li>
 <li><a href="/es/netherlands/roosendaal/"><span class="pic"><img src="/city-art/1528671703.jpg" alt="Dibujo de Roosendaal" loading="lazy" width="300" height="300"></span><b>Roosendaal</b></a></li>
 <li><a href="/es/netherlands/rotterdam/"><span class="pic"><img src="/city-art/1528892850.jpg" alt="Dibujo de Rotterdam" loading="lazy" width="300" height="300"></span><b>Rotterdam</b></a></li>
-<li><a href="/es/belgium/saint-hubert/"><span class="pic"><span class="ini" style="background:#2f6f6a">S</span></span><b>Saint-Hubert</b></a></li>
+<li><a href="/es/belgium/saint-hubert/"><span class="pic"><span class="ini" style="background:#c4502f">S</span></span><b>Saint-Hubert</b></a></li>
 <li><a href="/es/belgium/scherpenheuvel/"><span class="pic"><img src="/city-art/1056346547.jpg" alt="Dibujo de Scherpenheuvel" loading="lazy" width="300" height="300"></span><b>Scherpenheuvel</b></a></li>
 <li><a href="/es/netherlands/scheveningen/"><span class="pic"><img src="/city-art/1528986041.jpg" alt="Dibujo de Scheveningen" loading="lazy" width="300" height="300"></span><b>Scheveningen</b></a></li>
 <li><a href="/es/netherlands/schiedam/"><span class="pic"><img src="/city-art/1528910170.jpg" alt="Dibujo de Schiedam" loading="lazy" width="300" height="300"></span><b>Schiedam</b></a></li>
@@ -189,7 +190,7 @@ window.WC={lang:"es",alt:{"en": "/", "de": "/de/", "nl": "/nl/", "fr": "/fr/", "
 <li><a href="/es/netherlands/weert/"><span class="pic"><img src="/city-art/1528448216.jpg" alt="Dibujo de Weert" loading="lazy" width="300" height="300"></span><b>Weert</b></a></li>
 <li><a href="/es/netherlands/weesp/"><span class="pic"><img src="/city-art/1528983358.jpg" alt="Dibujo de Weesp" loading="lazy" width="300" height="300"></span><b>Weesp</b></a></li>
 <li><a href="/es/netherlands/westerbork/"><span class="pic"><img src="/city-art/1528999914.jpg" alt="Dibujo de Westerbork" loading="lazy" width="300" height="300"></span><b>Westerbork</b></a></li>
-<li><a href="/es/belgium/willebroek/"><span class="pic"><span class="ini" style="background:#2f6f6a">W</span></span><b>Willebroek</b></a></li>
+<li><a href="/es/belgium/willebroek/"><span class="pic"><span class="ini" style="background:#c4502f">W</span></span><b>Willebroek</b></a></li>
 <li><a href="/es/netherlands/woerden/"><span class="pic"><img src="/city-art/1528805215.jpg" alt="Dibujo de Woerden" loading="lazy" width="300" height="300"></span><b>Woerden</b></a></li>
 <li><a href="/es/belgium/ypres/"><span class="pic"><img src="/city-art/1056744519.jpg" alt="Dibujo de Ypres" loading="lazy" width="300" height="300"></span><b>Ypres</b></a></li>
 <li><a href="/es/netherlands/zaanstad/"><span class="pic"><img src="/city-art/1528395473.jpg" alt="Dibujo de Zaanstad" loading="lazy" width="300" height="300"></span><b>Zaanstad</b></a></li>
