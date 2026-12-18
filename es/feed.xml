@@ -14,10 +14,11 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-es-3000.jpg"/>
-    <lastBuildDate>Fri, 18 Dec 2026 01:32:57 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 04:49:15 +0000</lastBuildDate>
     <item>
       <title>Saint-Hubert: guía de viaje e historia | Gótico oculto tras fachada clásica</title>
       <link>https://wanderingcities.com/es/belgium/saint-hubert/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/saint-hubert/transcript-es.txt" type="text/plain" language="es"/>
       <description>Saint-Hubert, en Bélgica, trataba la rabia con un corte en la frente del paciente: el capellán de la abadía metía en la herida un hilo de la Santa Estola. En el año 825 el cuerpo de San Huberto fue trasladado a un monasterio en Andash, y el pueblo acabó tomando el nombre del santo. Escucha el episodio completo para más historias y consejos sobre qué ver.
 
 Otros idiomas y más sobre Saint-Hubert: https://wanderingcities.com/es/belgium/saint-hubert/
@@ -38,6 +39,7 @@ Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de 
     <item>
       <title>Blegny: guía de viaje e historia | De mina y fortaleza a patrimonio</title>
       <link>https://wanderingcities.com/es/belgium/blegny/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/blegny/transcript-es.txt" type="text/plain" language="es"/>
       <description>Blegny, en Bélgica, tiene el fuerte de Barchón, donde 390 hombres se asfixiaban con el humo de su propia pólvora negra cada vez que disparaban sus cañones. La mina de Trembleur cerró el 31 de marzo de 1980 y en junio de ese mismo año ya recibía visitantes, con antiguos mineros como guías. Escucha el episodio completo para más historias y consejos sobre qué ver.
 
 Otros idiomas y más sobre Blegny: https://wanderingcities.com/es/belgium/blegny/
@@ -58,6 +60,7 @@ Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de 
     <item>
       <title>Willebroek: guía de viaje e historia | Canales sin peaje y estofado de caballo</title>
       <link>https://wanderingcities.com/es/belgium/willebroek/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/willebroek/transcript-es.txt" type="text/plain" language="es"/>
       <description>Willebroek, en Bélgica, tiene un tanque Sherman Firefly aparcado en la calle de Klein Willebroek, junto a un puerto deportivo lleno de veleros. En 1952 la empresa local Deniseren levantó el Puente de la Paz, un gigante de hierro que los vecinos apodan "el puente de los suspiros" por sus atascos. Escucha el episodio completo para más historias y consejos sobre qué ver.
 
 Otros idiomas y más sobre Willebroek: https://wanderingcities.com/es/belgium/willebroek/

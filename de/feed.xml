@@ -14,10 +14,11 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-de-3000.jpg"/>
-    <lastBuildDate>Fri, 18 Dec 2026 01:32:57 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 04:49:14 +0000</lastBuildDate>
     <item>
       <title>Saint-Hubert Reiseführer &amp; Geschichte | Ein Faden gegen die Tollwut</title>
       <link>https://wanderingcities.com/de/belgium/saint-hubert/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/saint-hubert/transcript-de.txt" type="text/plain" language="de"/>
       <description>Saint-Hubert, in Belgien, war über Jahrhunderte das Ziel von Menschen, die ein tollwütiger Hund gebissen hatte: Ein Priester schnitt ihnen die Stirn auf und legte einen Faden aus der Stola des Heiligen Hubertus in die Wunde. Im Oktober 1568 plünderten die Hugenotten die Abtei, und der Sarg mit dem Leichnam des Hubertus verschwand spurlos. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
 
 Andere Sprachen und mehr über Saint-Hubert: https://wanderingcities.com/de/belgium/saint-hubert/
@@ -38,6 +39,7 @@ Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites 
     <item>
       <title>Blegny Reiseführer &amp; Geschichte | Kohle unter grünen Wiesen</title>
       <link>https://wanderingcities.com/de/belgium/blegny/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/blegny/transcript-de.txt" type="text/plain" language="de"/>
       <description>Blegny, in Belgien: Die ersten Bergleute waren Mönche der Abtei Val-Dieu, die im 15. und 16. Jahrhundert Trichter in die Felder gruben, weil die Kohle fast an der Oberfläche lag. Am 31. März 1980 schloss die Zeche Argenteau-Trembleur als letzte der Region, und schon im Juni desselben Jahres waren Touristen in der Mine. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
 
 Andere Sprachen und mehr über Blegny: https://wanderingcities.com/de/belgium/blegny/
@@ -58,6 +60,7 @@ Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites 
     <item>
       <title>Willebroek Reiseführer &amp; Geschichte | Stahlbrücke, Stau und Kriegsfort</title>
       <link>https://wanderingcities.com/de/belgium/willebroek/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/willebroek/transcript-de.txt" type="text/plain" language="de"/>
       <description>Willebroek, in Belgien, hat eine eiserne Hebebrücke von 1952, die Friedensbrücke, die Einheimische Seufzerbrücke nennen, weil sie hochgeht, sobald Schiffe passieren, und Autofahrer im Stau seufzen lässt. 1561 ließ Regentin Maria von Habsburg einen Kanal fertigstellen, der mit vier Schleusen 14 Meter Höhenunterschied überwand, damit Schiffe die hohen Steuern in Mechelen umgehen konnten. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
 
 Andere Sprachen und mehr über Willebroek: https://wanderingcities.com/de/belgium/willebroek/

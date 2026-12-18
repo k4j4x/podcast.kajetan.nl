@@ -14,10 +14,11 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-fr-3000.jpg"/>
-    <lastBuildDate>Fri, 18 Dec 2026 01:32:57 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 04:49:15 +0000</lastBuildDate>
     <item>
       <title>Saint-Hubert : guide de voyage et histoire | La légende du cerf face aux faits</title>
       <link>https://wanderingcities.com/fr/belgium/saint-hubert/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/saint-hubert/transcript-fr.txt" type="text/plain" language="fr"/>
       <description>Saint-Hubert, en Belgique, garde dans les combles de son église une roue en bois de 4 mètres où des ouvriers marchaient pour hisser des blocs de pierre de 3 tonnes. Le 30 septembre 825, les restes d'Hubert furent transférés au monastère d'Andage, et le village finit par prendre le nom de Saint-Hubert. Écoutez l'épisode complet pour plus d'histoires et de conseils sur ce qu'il faut voir.
 
 Autres langues et plus sur Saint-Hubert : https://wanderingcities.com/fr/belgium/saint-hubert/
@@ -38,6 +39,7 @@ Sources, entre autres : Wikipédia et Wikivoyage (CC BY-SA 4.0) ainsi que les si
     <item>
       <title>Blegny : guide de voyage et histoire | Une mine sauvée en deux mois</title>
       <link>https://wanderingcities.com/fr/belgium/blegny/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/blegny/transcript-fr.txt" type="text/plain" language="fr"/>
       <description>Blegny, en Belgique, compte le fort de Barchon, où des enfants de 3 à 16 ans franchissent des ponts de singe là où des soldats étouffaient sous les gaz de leur propre poudre noire. La mine a fermé le 31 mars 1980 et, dès juin, les premiers touristes descendaient dans ses cages d'ascenseur. Écoutez l'épisode complet pour plus d'histoires et de conseils sur ce qu'il faut voir.
 
 Autres langues et plus sur Blegny : https://wanderingcities.com/fr/belgium/blegny/
@@ -58,6 +60,7 @@ Sources, entre autres : Wikipédia et Wikivoyage (CC BY-SA 4.0) ainsi que les si
     <item>
       <title>Willebroeck : guide de voyage et histoire | Du canal sans péage au Fort Breendonk</title>
       <link>https://wanderingcities.com/fr/belgium/willebroek/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/willebroek/transcript-fr.txt" type="text/plain" language="fr"/>
       <description>Willebroeck, en Belgique, a un char Sherman Firefly britannique posé à quelques mètres de son ancienne maison éclusière, qui affiche en fer forgé la date 1608. En 1860, Louis Denayer achète des terrains le long du canal pour fabriquer du papier de paille ; ses chaudières à vapeur deviennent plus rentables que le papier. Écoutez l'épisode complet pour plus d'histoires et de conseils sur ce qu'il faut voir.
 
 Autres langues et plus sur Willebroek : https://wanderingcities.com/fr/belgium/willebroek/

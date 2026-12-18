@@ -14,10 +14,11 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-nl-3000.jpg"/>
-    <lastBuildDate>Fri, 18 Dec 2026 01:32:57 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 04:49:15 +0000</lastBuildDate>
     <item>
       <title>Saint-Hubert reisgids &amp; geschiedenis | Een draad tegen hondsdolheid</title>
       <link>https://wanderingcities.com/nl/belgium/saint-hubert/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/saint-hubert/transcript-nl.txt" type="text/plain" language="nl"/>
       <description>Saint-Hubert, in België, is de plek waar een kapelaan van de abdij wie door een dolle hond was gebeten een sneetje in het voorhoofd gaf en daarin een zijden draadje legde uit de stola van Sint Hubertus. In oktober 1568 plunderden Franse hugenoten de abdij, en sindsdien is het lichaam van Hubertus spoorloos. Luister de hele aflevering voor meer verhalen en tips over wat je moet zien.
 
 Andere talen en meer over Saint-Hubert: https://wanderingcities.com/nl/belgium/saint-hubert/
@@ -38,6 +39,7 @@ Bronnen o.a. Wikipedia en Wikivoyage (CC BY-SA 4.0) en officiële websites over 
     <item>
       <title>Blegny reisgids &amp; geschiedenis | Van steenkoolput tot Werelderfgoed</title>
       <link>https://wanderingcities.com/nl/belgium/blegny/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/blegny/transcript-nl.txt" type="text/plain" language="nl"/>
       <description>Blegny, in België, delfden in de 15e en 16e eeuw de monniken van de Abdij van Valdieu steenkool, waar de lagen als donkere aderen uit de aarde piepten. In juni 1980, een week of acht nadat de mijn sloot, liepen de eerste toeristen al binnen en roken ze het zweet en steenkoolstof nog. Luister de hele aflevering voor meer verhalen en tips over wat je moet zien.
 
 Andere talen en meer over Blegny: https://wanderingcities.com/nl/belgium/blegny/
@@ -58,6 +60,7 @@ Bronnen o.a. Wikipedia en Wikivoyage (CC BY-SA 4.0) en officiële websites over 
     <item>
       <title>Willebroek reisgids &amp; geschiedenis | Brug der Zuchten en Fort Breendonk</title>
       <link>https://wanderingcities.com/nl/belgium/willebroek/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/willebroek/transcript-nl.txt" type="text/plain" language="nl"/>
       <description>Willebroek, in België, heeft een ijzeren hefbrug, de Vredesbrug, die inwoners de brug der zuchten noemden omdat hij zo vaak omhoog stond dat het centrum vastliep in de file. In 1550 gaf Maria van Hongarije opdracht om een eigen kanaal te graven, zodat schepen uit Brussel de tol van Mechelen konden omzeilen. Luister de hele aflevering voor meer verhalen en tips over wat je moet zien.
 
 Andere talen en meer over Willebroek: https://wanderingcities.com/nl/belgium/willebroek/
