@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-es-3000.jpg"/>
-    <lastBuildDate>Sat, 19 Dec 2026 06:31:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 07:01:35 +0000</lastBuildDate>
+    <item>
+      <title>Morlanwelz: guía de viaje e historia | Cuando el carbón salvó el arte</title>
+      <link>https://wanderingcities.com/es/belgium/morlanwelz/</link>
+      <description>Morlanwelz, en Bélgica, es donde Abel Warocqué diseñó un ascensor de plataformas para bajar a decenas de mineros a la vez, y se negó a patentarlo. En 1917 murió sin descendencia Raúl Warocqué, que legó su dominio y sus colecciones al estado belga a condición de que se mantuviera abierto al público para siempre. Escucha el episodio completo para más historias y consejos sobre qué ver.
+
+Otros idiomas y más sobre Morlanwelz: https://wanderingcities.com/es/belgium/morlanwelz/
+
+Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de turismo, patrimonio y museos. La conversación y las voces están generadas por IA.</description>
+      <itunes:summary>Morlanwelz, en Bélgica, es donde Abel Warocqué diseñó un ascensor de plataformas para bajar a decenas de mineros a la vez, y se negó a patentarlo. En 1917 murió sin descendencia Raúl Warocqué, que legó su dominio y sus colecciones al estado belga a condición de que se mantuviera abierto al público para siempre. Escucha el episodio completo para más historias y consejos sobre qué ver.
+
+Otros idiomas y más sobre Morlanwelz: https://wanderingcities.com/es/belgium/morlanwelz/
+
+Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de turismo, patrimonio y museos. La conversación y las voces están generadas por IA.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/es/es-morlanwelz-1056514399-v1.mp3" length="22324420" type="audio/mpeg"/>
+      <guid isPermaLink="false">649a3301-eb6c-5d95-8bc8-08d5695d8136</guid>
+      <pubDate>Sat, 19 Dec 2026 07:00:49 +0000</pubDate>
+      <itunes:duration>00:23:07</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Aquisgrán: guía de viaje e historia | De Carlomagno a cuna de Europa</title>
       <link>https://wanderingcities.com/es/germany/aachen/</link>
