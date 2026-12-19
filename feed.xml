@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-3000.jpg"/>
-    <lastBuildDate>Sat, 19 Dec 2026 08:01:33 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 08:31:19 +0000</lastBuildDate>
+    <item>
+      <title>Düsseldorf Travel Guide &amp; History | More Than 260 Altstadt Bars</title>
+      <link>https://wanderingcities.com/germany/dusseldorf/?lang=en</link>
+      <description>Düsseldorf, in Germany, has old-town pubs where waiters in blue aprons swap your empty beer glass for a full one without asking, until you put your cardboard coaster on top. In 1815 a fire damaged St. Lambertus church, and the tower roof, rebuilt with wet timber, warped into a twist as it dried. Listen to the full episode for more stories and tips on what to see.
+
+Other languages and more about Düsseldorf: https://wanderingcities.com/germany/dusseldorf/?lang=en
+
+Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, heritage and museum websites. The conversation and voices are AI-generated.</description>
+      <itunes:summary>Düsseldorf, in Germany, has old-town pubs where waiters in blue aprons swap your empty beer glass for a full one without asking, until you put your cardboard coaster on top. In 1815 a fire damaged St. Lambertus church, and the tower roof, rebuilt with wet timber, warped into a twist as it dried. Listen to the full episode for more stories and tips on what to see.
+
+Other languages and more about Düsseldorf: https://wanderingcities.com/germany/dusseldorf/?lang=en
+
+Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, heritage and museum websites. The conversation and voices are AI-generated.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/wandering-cities-d%C3%BCsseldorf-1276615258-v1.mp3" length="21771267" type="audio/mpeg"/>
+      <guid isPermaLink="false">72706226-0ee4-5ad7-a266-86adb2c76ece</guid>
+      <pubDate>Sat, 19 Dec 2026 08:31:19 +0000</pubDate>
+      <itunes:duration>00:22:31</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Beloeil Travel Guide &amp; History | Inside a Moated Belgian Palace</title>
       <link>https://wanderingcities.com/belgium/beloeil/?lang=en</link>
