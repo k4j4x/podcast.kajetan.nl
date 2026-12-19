@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-de-3000.jpg"/>
-    <lastBuildDate>Sat, 19 Dec 2026 03:52:48 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 05:34:38 +0000</lastBuildDate>
+    <item>
+      <title>Aachen Reiseführer &amp; Geschichte | Vom Schwefelwasser zur Kaiserstadt</title>
+      <link>https://wanderingcities.com/de/germany/aachen/</link>
+      <description>Aachen, in Deutschland, hat am Dom die bronzene Wolfstür: Wer in einen der Löwenköpfe am rechten Türflügel greift, fühlt den Daumen des Teufels, den er sich einklemmte, als die Aachener ihm statt einer Seele eine Wölfin schickten. 1978 wurde der Aachener Dom das allererste deutsche UNESCO-Welterbe. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
+
+Andere Sprachen und mehr über Aachen: https://wanderingcities.com/de/germany/aachen/
+
+Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</description>
+      <itunes:summary>Aachen, in Deutschland, hat am Dom die bronzene Wolfstür: Wer in einen der Löwenköpfe am rechten Türflügel greift, fühlt den Daumen des Teufels, den er sich einklemmte, als die Aachener ihm statt einer Seele eine Wölfin schickten. 1978 wurde der Aachener Dom das allererste deutsche UNESCO-Welterbe. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
+
+Andere Sprachen und mehr über Aachen: https://wanderingcities.com/de/germany/aachen/
+
+Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/de/de-aachen-1276805572-v1.mp3" length="22702101" type="audio/mpeg"/>
+      <guid isPermaLink="false">38cf764b-e144-5ae7-a74b-eae2cc112474</guid>
+      <pubDate>Sat, 19 Dec 2026 05:31:35 +0000</pubDate>
+      <itunes:duration>00:23:31</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Saint-Hubert Reiseführer &amp; Geschichte | Ein Faden gegen die Tollwut</title>
       <link>https://wanderingcities.com/de/belgium/saint-hubert/</link>

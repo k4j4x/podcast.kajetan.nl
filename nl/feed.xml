@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-nl-3000.jpg"/>
-    <lastBuildDate>Sat, 19 Dec 2026 03:52:48 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 05:34:38 +0000</lastBuildDate>
+    <item>
+      <title>Aken reisgids &amp; geschiedenis | Van zwavelwater tot keizersstad</title>
+      <link>https://wanderingcities.com/nl/germany/aachen/</link>
+      <description>Aken, in Duitsland, heeft op de Loosberg een bronzen duivel waarvan de kunstenares de duim vergat, dus zaagden studenten 's nachts zijn wijsvinger eraf. In 1804 stemde Napoleon ermee in het bronzen Karel de Grote-beeld terug te sturen, dat Franse revolutionaire troepen als oorlogsbuit naar Parijs hadden gesleept. Luister de hele aflevering voor meer verhalen en tips over wat je moet zien.
+
+Andere talen en meer over Aachen: https://wanderingcities.com/nl/germany/aachen/
+
+Bronnen o.a. Wikipedia en Wikivoyage (CC BY-SA 4.0) en officiële websites over toerisme, erfgoed en musea. Het gesprek en de stemmen zijn door AI gegenereerd.</description>
+      <itunes:summary>Aken, in Duitsland, heeft op de Loosberg een bronzen duivel waarvan de kunstenares de duim vergat, dus zaagden studenten 's nachts zijn wijsvinger eraf. In 1804 stemde Napoleon ermee in het bronzen Karel de Grote-beeld terug te sturen, dat Franse revolutionaire troepen als oorlogsbuit naar Parijs hadden gesleept. Luister de hele aflevering voor meer verhalen en tips over wat je moet zien.
+
+Andere talen en meer over Aachen: https://wanderingcities.com/nl/germany/aachen/
+
+Bronnen o.a. Wikipedia en Wikivoyage (CC BY-SA 4.0) en officiële websites over toerisme, erfgoed en musea. Het gesprek en de stemmen zijn door AI gegenereerd.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/nl/nl-aachen-1276805572-v1.mp3" length="24311082" type="audio/mpeg"/>
+      <guid isPermaLink="false">7fbd64b3-cbfc-5982-b6ad-5c8513b450f9</guid>
+      <pubDate>Sat, 19 Dec 2026 05:33:54 +0000</pubDate>
+      <itunes:duration>00:25:12</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Saint-Hubert reisgids &amp; geschiedenis | Een draad tegen hondsdolheid</title>
       <link>https://wanderingcities.com/nl/belgium/saint-hubert/</link>

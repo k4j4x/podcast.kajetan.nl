@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-es-3000.jpg"/>
-    <lastBuildDate>Sat, 19 Dec 2026 03:52:48 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 05:34:39 +0000</lastBuildDate>
+    <item>
+      <title>Aquisgrán: guía de viaje e historia | De Carlomagno a cuna de Europa</title>
+      <link>https://wanderingcities.com/es/germany/aachen/</link>
+      <description>Aquisgrán, en Alemania, tiene en la colina de Losberg un diablo de bronce al que unos estudiantes de ingeniería cortaron un dedo con una sierra: querían quitarle el pulgar y le quitaron el índice. En 1978, su catedral fue el primer sitio de Alemania declarado patrimonio de la humanidad por la UNESCO. Escucha el episodio completo para más historias y consejos sobre qué ver.
+
+Otros idiomas y más sobre Aachen: https://wanderingcities.com/es/germany/aachen/
+
+Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de turismo, patrimonio y museos. La conversación y las voces están generadas por IA.</description>
+      <itunes:summary>Aquisgrán, en Alemania, tiene en la colina de Losberg un diablo de bronce al que unos estudiantes de ingeniería cortaron un dedo con una sierra: querían quitarle el pulgar y le quitaron el índice. En 1978, su catedral fue el primer sitio de Alemania declarado patrimonio de la humanidad por la UNESCO. Escucha el episodio completo para más historias y consejos sobre qué ver.
+
+Otros idiomas y más sobre Aachen: https://wanderingcities.com/es/germany/aachen/
+
+Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de turismo, patrimonio y museos. La conversación y las voces están generadas por IA.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/es/es-aachen-1276805572-v1.mp3" length="24449322" type="audio/mpeg"/>
+      <guid isPermaLink="false">17111b83-1d2d-5e07-9248-4a2bc239a1fe</guid>
+      <pubDate>Sat, 19 Dec 2026 05:32:27 +0000</pubDate>
+      <itunes:duration>00:25:20</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Saint-Hubert: guía de viaje e historia | Gótico oculto tras fachada clásica</title>
       <link>https://wanderingcities.com/es/belgium/saint-hubert/</link>
