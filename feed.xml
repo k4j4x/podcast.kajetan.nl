@@ -14,10 +14,11 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-3000.jpg"/>
-    <lastBuildDate>Sat, 19 Dec 2026 01:56:25 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 03:52:47 +0000</lastBuildDate>
     <item>
       <title>Beloeil Travel Guide &amp; History | Inside a Moated Belgian Palace</title>
       <link>https://wanderingcities.com/belgium/beloeil/?lang=en</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/beloeil/transcript-en.txt" type="text/plain" language="en"/>
       <description>Beloeil, in Belgium, saw its castle burn at midnight on New Year's 1900, while people formed human chains through the smoke to save the library's rare books. In 1478 the French army besieged the village, but the castle held out, largely thanks to a brave squire named Monte acting as captain. Listen to the full episode for more stories and tips on what to see.
 
 Other languages and more about Beloeil: https://wanderingcities.com/belgium/beloeil/?lang=en
@@ -38,6 +39,7 @@ Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, he
     <item>
       <title>Morlanwelz Travel Guide &amp; History | From Coal Mines to Masterpieces</title>
       <link>https://wanderingcities.com/belgium/morlanwelz/?lang=en</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/morlanwelz/transcript-en.txt" type="text/plain" language="en"/>
       <description>Morlanwelz, in Belgium, has a municipal cemetery where one section is legally French territory, and French, German and English soldiers who fell there in August 1914 were buried together. On Christmas Day 1960 the estate's 19th-century château burned down, but most of its collections were saved and moved into a new modernist museum. Listen to the full episode for more stories and tips on what to see.
 
 Other languages and more about Morlanwelz: https://wanderingcities.com/belgium/morlanwelz/?lang=en
@@ -58,6 +60,7 @@ Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, he
     <item>
       <title>Aachen Travel Guide &amp; History | Charlemagne's Capital to Tech Hub</title>
       <link>https://wanderingcities.com/germany/aachen/?lang=en</link>
+      <podcast:transcript url="https://wanderingcities.com/germany/aachen/transcript-en.txt" type="text/plain" language="en"/>
       <description>Aachen, in Germany, once had a living elephant, Abul Abbas, on its cobblestones: in 802 the merchant Isaac brought it from Baghdad as a gift for Charlemagne. In 1656, a fire that broke out in a local bakery burned over 4,000 houses to the ground, destroying almost the entire Gothic city. Listen to the full episode for more stories and tips on what to see.
 
 Other languages and more about Aachen: https://wanderingcities.com/germany/aachen/?lang=en
