@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-nl-3000.jpg"/>
-    <lastBuildDate>Sat, 19 Dec 2026 07:01:35 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 07:31:27 +0000</lastBuildDate>
+    <item>
+      <title>Beloeil reisgids &amp; geschiedenis | Het Belgische Versailles en zijn hagen</title>
+      <link>https://wanderingcities.com/nl/belgium/beloeil/</link>
+      <description>Beloeil, in België, zag op oudejaarsavond 1900 zijn kasteel in vlammen opgaan, terwijl mensen een menselijke keten vormden om meer dan 20.000 zeldzame boeken uit het vuur te slepen. Architect Ernst Sanson bouwde tussen 1901 en 1906 een nieuw kasteel op de originele fundamenten, en de geredde bibliotheek kwam terug op haar oude plek. Luister de hele aflevering voor meer verhalen en tips over wat je moet zien.
+
+Andere talen en meer over Beloeil: https://wanderingcities.com/nl/belgium/beloeil/
+
+Bronnen o.a. Wikipedia en Wikivoyage (CC BY-SA 4.0) en officiële websites over toerisme, erfgoed en musea. Het gesprek en de stemmen zijn door AI gegenereerd.</description>
+      <itunes:summary>Beloeil, in België, zag op oudejaarsavond 1900 zijn kasteel in vlammen opgaan, terwijl mensen een menselijke keten vormden om meer dan 20.000 zeldzame boeken uit het vuur te slepen. Architect Ernst Sanson bouwde tussen 1901 en 1906 een nieuw kasteel op de originele fundamenten, en de geredde bibliotheek kwam terug op haar oude plek. Luister de hele aflevering voor meer verhalen en tips over wat je moet zien.
+
+Andere talen en meer over Beloeil: https://wanderingcities.com/nl/belgium/beloeil/
+
+Bronnen o.a. Wikipedia en Wikivoyage (CC BY-SA 4.0) en officiële websites over toerisme, erfgoed en musea. Het gesprek en de stemmen zijn door AI gegenereerd.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/nl/nl-beloeil-1056697952-v1.mp3" length="17467011" type="audio/mpeg"/>
+      <guid isPermaLink="false">148cf3b4-785a-59b6-8ef7-327c957fd330</guid>
+      <pubDate>Sat, 19 Dec 2026 07:31:26 +0000</pubDate>
+      <itunes:duration>00:18:04</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Morlanwelz reisgids &amp; geschiedenis | Van steenkool tot adellijke pracht</title>
       <link>https://wanderingcities.com/nl/belgium/morlanwelz/</link>
