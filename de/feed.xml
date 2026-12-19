@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-de-3000.jpg"/>
-    <lastBuildDate>Sat, 19 Dec 2026 05:34:38 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 06:01:31 +0000</lastBuildDate>
+    <item>
+      <title>Morlanwelz Reiseführer &amp; Geschichte | Vom Jagdschloss zur Kohledynastie</title>
+      <link>https://wanderingcities.com/de/belgium/morlanwelz/</link>
+      <description>Morlanwelz, in Belgien, hat im Ortsteil Carnier einen französischen Militärfriedhof für 247 Soldaten des Ersten Weltkriegs, angelegt im November 1917 mitten in der deutschen Besatzung und bezahlt von der belgischen Gemeinde selbst. 1794 brannten französische Revolutionstruppen Marimont nieder, wo Prinz Karl von Lothringen in den 1750er Jahren einen neoklassizistischen Palast errichten ließ. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
+
+Andere Sprachen und mehr über Morlanwelz: https://wanderingcities.com/de/belgium/morlanwelz/
+
+Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</description>
+      <itunes:summary>Morlanwelz, in Belgien, hat im Ortsteil Carnier einen französischen Militärfriedhof für 247 Soldaten des Ersten Weltkriegs, angelegt im November 1917 mitten in der deutschen Besatzung und bezahlt von der belgischen Gemeinde selbst. 1794 brannten französische Revolutionstruppen Marimont nieder, wo Prinz Karl von Lothringen in den 1750er Jahren einen neoklassizistischen Palast errichten ließ. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
+
+Andere Sprachen und mehr über Morlanwelz: https://wanderingcities.com/de/belgium/morlanwelz/
+
+Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/de/de-morlanwelz-1056514399-v1.mp3" length="23632903" type="audio/mpeg"/>
+      <guid isPermaLink="false">1e349e80-f97a-50b1-9f0c-9baa2a7aa81f</guid>
+      <pubDate>Sat, 19 Dec 2026 06:00:52 +0000</pubDate>
+      <itunes:duration>00:24:29</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Aachen Reiseführer &amp; Geschichte | Vom Schwefelwasser zur Kaiserstadt</title>
       <link>https://wanderingcities.com/de/germany/aachen/</link>
