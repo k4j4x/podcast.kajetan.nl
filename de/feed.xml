@@ -14,7 +14,47 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-de-3000.jpg"/>
-    <lastBuildDate>Sun, 20 Dec 2026 05:03:34 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 05:36:21 +0000</lastBuildDate>
+    <item>
+      <title>Brugelette Reiseführer &amp; Geschichte | Klosterruinen treffen Tropendschungel</title>
+      <link>https://wanderingcities.com/de/belgium/brugelette/</link>
+      <description>Brugelette, in Belgien, hat im Park des Schlosses von Attre einen 33 Meter hohen künstlichen Felsen von 1788, von dem aus Erzherzogin Marie-Christine einmal im Jahr Kaninchen jagte. 1783 löste Kaiser Josef II. die Abtei Cambron per Dekret auf, und 1789 wurden die letzten Mönche vertrieben. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
+
+Andere Sprachen und mehr über Brugelette: https://wanderingcities.com/de/belgium/brugelette/
+
+Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</description>
+      <itunes:summary>Brugelette, in Belgien, hat im Park des Schlosses von Attre einen 33 Meter hohen künstlichen Felsen von 1788, von dem aus Erzherzogin Marie-Christine einmal im Jahr Kaninchen jagte. 1783 löste Kaiser Josef II. die Abtei Cambron per Dekret auf, und 1789 wurden die letzten Mönche vertrieben. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
+
+Andere Sprachen und mehr über Brugelette: https://wanderingcities.com/de/belgium/brugelette/
+
+Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/de/de-brugelette-1528999921-v1.mp3" length="23088310" type="audio/mpeg"/>
+      <guid isPermaLink="false">3132683d-23b0-5267-b188-64a164afc7bf</guid>
+      <pubDate>Sun, 20 Dec 2026 05:36:20 +0000</pubDate>
+      <itunes:duration>00:23:55</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Düsseldorf Reiseführer &amp; Geschichte | Altbier trifft auf Little Tokyo</title>
+      <link>https://wanderingcities.com/de/germany/dusseldorf/</link>
+      <description>Düsseldorf in Deutschland hat am Marktplatz ein kleines Denkmal für einen namenlosen Gießerjungen, der laut Legende Silberbesteck, Münzen und Türbeschläge bei den Bürgern sammelte, als beim Guss von Jan Wellems Reiterstandbild das Metall ausging. Nach der Schlacht von Worringen erhob der Graf von Berg Düsseldorf am 14. August 1288 zur Stadt. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
+
+Andere Sprachen und mehr über Düsseldorf: https://wanderingcities.com/de/germany/dusseldorf/
+
+Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</description>
+      <itunes:summary>Düsseldorf in Deutschland hat am Marktplatz ein kleines Denkmal für einen namenlosen Gießerjungen, der laut Legende Silberbesteck, Münzen und Türbeschläge bei den Bürgern sammelte, als beim Guss von Jan Wellems Reiterstandbild das Metall ausging. Nach der Schlacht von Worringen erhob der Graf von Berg Düsseldorf am 14. August 1288 zur Stadt. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
+
+Andere Sprachen und mehr über Düsseldorf: https://wanderingcities.com/de/germany/dusseldorf/
+
+Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/de/de-dusseldorf-1276615258-v1.mp3" length="24372268" type="audio/mpeg"/>
+      <guid isPermaLink="false">0d7796c1-02d8-528e-97fa-d1e3932ca4e3</guid>
+      <pubDate>Sun, 20 Dec 2026 05:31:57 +0000</pubDate>
+      <itunes:duration>00:25:16</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Belœil Reiseführer &amp; Geschichte | Gerettete Bücher und schwarzer Marmor</title>
       <link>https://wanderingcities.com/de/belgium/beloeil/</link>
