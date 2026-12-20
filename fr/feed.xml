@@ -14,10 +14,11 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-fr-3000.jpg"/>
-    <lastBuildDate>Sun, 20 Dec 2026 01:37:49 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 05:03:34 +0000</lastBuildDate>
     <item>
       <title>Belœil : guide de voyage et histoire | Du marbre noir au Versailles belge</title>
       <link>https://wanderingcities.com/fr/belgium/beloeil/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/beloeil/transcript-fr.txt" type="text/plain" language="fr"/>
       <description>Belœil, en Belgique, porte un nom qui, en picard, désigne une simple barrière en bois, et pourtant un prince y recevait Voltaire et Casanova dans des salons dorés. Lors du réveillon de 1900, un incendie a ravagé le corps principal du château, reconstruit à l'identique entre 1901 et 1906. Écoutez l'épisode complet pour plus d'histoires et de conseils sur ce qu'il faut voir.
 
 Autres langues et plus sur Beloeil : https://wanderingcities.com/fr/belgium/beloeil/
@@ -38,6 +39,7 @@ Sources, entre autres : Wikipédia et Wikivoyage (CC BY-SA 4.0) ainsi que les si
     <item>
       <title>Morlanwelz : guide de voyage et histoire | Des palais royaux aux mines de charbon</title>
       <link>https://wanderingcities.com/fr/belgium/morlanwelz/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/morlanwelz/transcript-fr.txt" type="text/plain" language="fr"/>
       <description>Morlanwelz, en Belgique, cache dans le parc de Mariemont les Bourgeois de Calais de Rodin, au-dessus de galeries de charbon aujourd'hui inondées. Décidé le 8 novembre 1917, sous l'occupation allemande, le cimetière de Collarmont, dont la commune de Carnières a payé le terrain, accueille 247 soldats français d'août 1914. Écoutez l'épisode complet pour plus d'histoires et de conseils sur ce qu'il faut voir.
 
 Autres langues et plus sur Morlanwelz : https://wanderingcities.com/fr/belgium/morlanwelz/
@@ -58,6 +60,7 @@ Sources, entre autres : Wikipédia et Wikivoyage (CC BY-SA 4.0) ainsi que les si
     <item>
       <title>Aix-la-Chapelle : guide de voyage et histoire | Des eaux thermales à la cité impériale</title>
       <link>https://wanderingcities.com/fr/germany/aachen/</link>
+      <podcast:transcript url="https://wanderingcities.com/germany/aachen/transcript-fr.txt" type="text/plain" language="fr"/>
       <description>Aix-la-Chapelle, en Allemagne, a vu arriver en 802 un éléphant d'Asie vivant, Abou Labas, ramené de Bagdad par un marchand nommé Isaac. Ce n'est pas Napoléon qui a emporté à Paris la statue de Charlemagne, mais les troupes révolutionnaires françaises entre 1792 et 1794 ; vers 1804, c'est lui qui a ordonné de la rendre. Écoutez l'épisode complet pour plus d'histoires et de conseils sur ce qu'il faut voir.
 
 Autres langues et plus sur Aachen : https://wanderingcities.com/fr/germany/aachen/

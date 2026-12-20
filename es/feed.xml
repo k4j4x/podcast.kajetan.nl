@@ -14,10 +14,11 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-es-3000.jpg"/>
-    <lastBuildDate>Sun, 20 Dec 2026 01:37:49 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 05:03:35 +0000</lastBuildDate>
     <item>
       <title>Beloeil: guía de viaje e historia | El Versalles belga y sus jardines</title>
       <link>https://wanderingcities.com/es/belgium/beloeil/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/beloeil/transcript-es.txt" type="text/plain" language="es"/>
       <description>Beloeil, en Bélgica, vivió una Nochevieja de 1900 en la que el palacio ardía y sirvientes, vecinos y guardias formaron cadenas humanas para sacar entre el humo muebles y 20.000 libros raros. El 6 de abril de 1394 la familia de Ligne adquirió Beloeil gracias a la herencia de Catherine de Conde. Escucha el episodio completo para más historias y consejos sobre qué ver.
 
 Otros idiomas y más sobre Beloeil: https://wanderingcities.com/es/belgium/beloeil/
@@ -38,6 +39,7 @@ Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de 
     <item>
       <title>Morlanwelz: guía de viaje e historia | Cuando el carbón salvó el arte</title>
       <link>https://wanderingcities.com/es/belgium/morlanwelz/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/morlanwelz/transcript-es.txt" type="text/plain" language="es"/>
       <description>Morlanwelz, en Bélgica, es donde Abel Warocqué diseñó un ascensor de plataformas para bajar a decenas de mineros a la vez, y se negó a patentarlo. En 1917 murió sin descendencia Raúl Warocqué, que legó su dominio y sus colecciones al estado belga a condición de que se mantuviera abierto al público para siempre. Escucha el episodio completo para más historias y consejos sobre qué ver.
 
 Otros idiomas y más sobre Morlanwelz: https://wanderingcities.com/es/belgium/morlanwelz/
@@ -58,6 +60,7 @@ Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de 
     <item>
       <title>Aquisgrán: guía de viaje e historia | De Carlomagno a cuna de Europa</title>
       <link>https://wanderingcities.com/es/germany/aachen/</link>
+      <podcast:transcript url="https://wanderingcities.com/germany/aachen/transcript-es.txt" type="text/plain" language="es"/>
       <description>Aquisgrán, en Alemania, tiene en la colina de Losberg un diablo de bronce al que unos estudiantes de ingeniería cortaron un dedo con una sierra: querían quitarle el pulgar y le quitaron el índice. En 1978, su catedral fue el primer sitio de Alemania declarado patrimonio de la humanidad por la UNESCO. Escucha el episodio completo para más historias y consejos sobre qué ver.
 
 Otros idiomas y más sobre Aachen: https://wanderingcities.com/es/germany/aachen/

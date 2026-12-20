@@ -14,10 +14,11 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-it-3000.jpg"/>
-    <lastBuildDate>Sun, 20 Dec 2026 01:37:49 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 05:03:35 +0000</lastBuildDate>
     <item>
       <title>Belœil: guida di viaggio e storia | Ventimila libri salvati dalle fiamme</title>
       <link>https://wanderingcities.com/it/belgium/beloeil/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/beloeil/transcript-it.txt" type="text/plain" language="it"/>
       <description>Belœil, in Belgio, la notte di Capodanno del 1900 il castello brucia e la gente del posto, invece dell'argenteria, salva la biblioteca: 20.000 volumi. Il castello di oggi è stato ricostruito dal 1901 al 1906 dall'architetto francese Ernest Sanson, sulle vecchie fondamenta. Ascolta l'episodio completo per altre storie e consigli su cosa vedere.
 
 Altre lingue e altro su Beloeil: https://wanderingcities.com/it/belgium/beloeil/
@@ -38,6 +39,7 @@ Fonti, tra le altre: Wikipedia e Wikivoyage (CC BY-SA 4.0) e siti ufficiali di t
     <item>
       <title>Morlanwelz: guida di viaggio e storia | Dalla Sicilia alle miniere di Mariemont</title>
       <link>https://wanderingcities.com/it/belgium/morlanwelz/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/morlanwelz/transcript-it.txt" type="text/plain" language="it"/>
       <description>Morlanwelz, in Belgio, ha un carnevale dove i nipoti dei minatori arrivati da Villa Rosa, in Sicilia, sfilano come Gill, con piume di struzzo e zoccoli di legno che battono sul pavè. Nel 1917, sotto l'occupazione tedesca, il Comune di Carnier pagò il terreno per il cimitero di Collarmot, dove riposano 247 soldati francesi. Ascolta l'episodio completo per altre storie e consigli su cosa vedere.
 
 Altre lingue e altro su Morlanwelz: https://wanderingcities.com/it/belgium/morlanwelz/
@@ -58,6 +60,7 @@ Fonti, tra le altre: Wikipedia e Wikivoyage (CC BY-SA 4.0) e siti ufficiali di t
     <item>
       <title>Aquisgrana: guida di viaggio e storia | Dalle acque termali agli imperatori</title>
       <link>https://wanderingcities.com/it/germany/aachen/</link>
+      <podcast:transcript url="https://wanderingcities.com/germany/aachen/transcript-it.txt" type="text/plain" language="it"/>
       <description>Aquisgrana, in Germania, ha una statua in bronzo del diavolo a cui manca il pollice destro: quando l'artista tornò ad aggiungerlo, gli studenti universitari lo tagliarono via con un seghetto. Nel 1656 un incendio partito dal retrobottega di un panettiere bruciò quasi l'80% della città. Ascolta l'episodio completo per altre storie e consigli su cosa vedere.
 
 Altre lingue e altro su Aachen: https://wanderingcities.com/it/germany/aachen/

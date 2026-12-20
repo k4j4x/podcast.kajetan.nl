@@ -14,10 +14,11 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-de-3000.jpg"/>
-    <lastBuildDate>Sun, 20 Dec 2026 01:37:48 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 05:03:34 +0000</lastBuildDate>
     <item>
       <title>Belœil Reiseführer &amp; Geschichte | Gerettete Bücher und schwarzer Marmor</title>
       <link>https://wanderingcities.com/de/belgium/beloeil/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/beloeil/transcript-de.txt" type="text/plain" language="de"/>
       <description>Belœil, in Belgien, in einer eisigen Winternacht im Jahr 1900: Das Schloss brennt, und statt Gold oder Schmuck tragen die Menschen hastig Kisten mit 20.000 seltenen Büchern aus der Bibliothek in die Kälte. Im Jahr 1394 kam der Ort durch ein Erbe in den Besitz der Familie de Ligne. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
 
 Andere Sprachen und mehr über Beloeil: https://wanderingcities.com/de/belgium/beloeil/
@@ -38,6 +39,7 @@ Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites 
     <item>
       <title>Morlanwelz Reiseführer &amp; Geschichte | Vom Jagdschloss zur Kohledynastie</title>
       <link>https://wanderingcities.com/de/belgium/morlanwelz/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/morlanwelz/transcript-de.txt" type="text/plain" language="de"/>
       <description>Morlanwelz, in Belgien, hat im Ortsteil Carnier einen französischen Militärfriedhof für 247 Soldaten des Ersten Weltkriegs, angelegt im November 1917 mitten in der deutschen Besatzung und bezahlt von der belgischen Gemeinde selbst. 1794 brannten französische Revolutionstruppen Marimont nieder, wo Prinz Karl von Lothringen in den 1750er Jahren einen neoklassizistischen Palast errichten ließ. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
 
 Andere Sprachen und mehr über Morlanwelz: https://wanderingcities.com/de/belgium/morlanwelz/
@@ -58,6 +60,7 @@ Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites 
     <item>
       <title>Aachen Reiseführer &amp; Geschichte | Vom Schwefelwasser zur Kaiserstadt</title>
       <link>https://wanderingcities.com/de/germany/aachen/</link>
+      <podcast:transcript url="https://wanderingcities.com/germany/aachen/transcript-de.txt" type="text/plain" language="de"/>
       <description>Aachen, in Deutschland, hat am Dom die bronzene Wolfstür: Wer in einen der Löwenköpfe am rechten Türflügel greift, fühlt den Daumen des Teufels, den er sich einklemmte, als die Aachener ihm statt einer Seele eine Wölfin schickten. 1978 wurde der Aachener Dom das allererste deutsche UNESCO-Welterbe. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
 
 Andere Sprachen und mehr über Aachen: https://wanderingcities.com/de/germany/aachen/

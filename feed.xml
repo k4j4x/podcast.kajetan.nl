@@ -14,10 +14,11 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-3000.jpg"/>
-    <lastBuildDate>Sun, 20 Dec 2026 01:37:48 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 05:03:33 +0000</lastBuildDate>
     <item>
       <title>Brugelette Travel Guide &amp; History | Fake Mountains and Giant Weddings</title>
       <link>https://wanderingcities.com/belgium/brugelette/?lang=en</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/brugelette/transcript-en.txt" type="text/plain" language="en"/>
       <description>Brugelette, in Belgium, marries off its giants: on the second weekend of September, the mayor and the parish priest wed the papier-mâché giants Torianne and Torine at a fountain. In 1782, a 33-metre artificial stone mountain was built in the castle park so Archduchess Marie Christine could watch the hunts from the top. Listen to the full episode for more stories and tips on what to see.
 
 Other languages and more about Brugelette: https://wanderingcities.com/belgium/brugelette/?lang=en
@@ -38,6 +39,7 @@ Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, he
     <item>
       <title>Baarle-Hertog Travel Guide &amp; History | A Border Through Your Front Door</title>
       <link>https://wanderingcities.com/belgium/baarle-hertog/?lang=en</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/baarle-hertog/transcript-en.txt" type="text/plain" language="en"/>
       <description>Baarle-Hertog, in Belgium, is where an elderly woman told she legally lived in the Netherlands bricked up her front door and moved it a few feet down the wall, onto Belgian soil. In 1843 a treaty between Belgium and the Netherlands locked in the medieval patchwork, leaving 22 Belgian enclaves surrounded by the Netherlands. Listen to the full episode for more stories and tips on what to see.
 
 Other languages and more about Baarle-Hertog: https://wanderingcities.com/belgium/baarle-hertog/?lang=en
@@ -58,6 +60,7 @@ Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, he
     <item>
       <title>Düsseldorf Travel Guide &amp; History | More Than 260 Altstadt Bars</title>
       <link>https://wanderingcities.com/germany/dusseldorf/?lang=en</link>
+      <podcast:transcript url="https://wanderingcities.com/germany/dusseldorf/transcript-en.txt" type="text/plain" language="en"/>
       <description>Düsseldorf, in Germany, has old-town pubs where waiters in blue aprons swap your empty beer glass for a full one without asking, until you put your cardboard coaster on top. In 1815 a fire damaged St. Lambertus church, and the tower roof, rebuilt with wet timber, warped into a twist as it dried. Listen to the full episode for more stories and tips on what to see.
 
 Other languages and more about Düsseldorf: https://wanderingcities.com/germany/dusseldorf/?lang=en

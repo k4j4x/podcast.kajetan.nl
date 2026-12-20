@@ -14,10 +14,11 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-nl-3000.jpg"/>
-    <lastBuildDate>Sun, 20 Dec 2026 01:37:48 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 05:03:34 +0000</lastBuildDate>
     <item>
       <title>Beloeil reisgids &amp; geschiedenis | Het Belgische Versailles en zijn hagen</title>
       <link>https://wanderingcities.com/nl/belgium/beloeil/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/beloeil/transcript-nl.txt" type="text/plain" language="nl"/>
       <description>Beloeil, in België, zag op oudejaarsavond 1900 zijn kasteel in vlammen opgaan, terwijl mensen een menselijke keten vormden om meer dan 20.000 zeldzame boeken uit het vuur te slepen. Architect Ernst Sanson bouwde tussen 1901 en 1906 een nieuw kasteel op de originele fundamenten, en de geredde bibliotheek kwam terug op haar oude plek. Luister de hele aflevering voor meer verhalen en tips over wat je moet zien.
 
 Andere talen en meer over Beloeil: https://wanderingcities.com/nl/belgium/beloeil/
@@ -38,6 +39,7 @@ Bronnen o.a. Wikipedia en Wikivoyage (CC BY-SA 4.0) en officiële websites over 
     <item>
       <title>Morlanwelz reisgids &amp; geschiedenis | Van steenkool tot adellijke pracht</title>
       <link>https://wanderingcities.com/nl/belgium/morlanwelz/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/morlanwelz/transcript-nl.txt" type="text/plain" language="nl"/>
       <description>Morlanwelz, in België, wilde ooit een kuuroord worden: adellijke gasten dronken er op een nuchtere maag tot 4 liter koud ijzerwater per dag en moesten daarna door de tuinen wandelen om te zweten. In 1917 liet Raoul Warocqué zijn hele landgoed na aan de Belgische staat, op voorwaarde dat het een openbaar museum werd. Luister de hele aflevering voor meer verhalen en tips over wat je moet zien.
 
 Andere talen en meer over Morlanwelz: https://wanderingcities.com/nl/belgium/morlanwelz/
@@ -58,6 +60,7 @@ Bronnen o.a. Wikipedia en Wikivoyage (CC BY-SA 4.0) en officiële websites over 
     <item>
       <title>Aken reisgids &amp; geschiedenis | Van zwavelwater tot keizersstad</title>
       <link>https://wanderingcities.com/nl/germany/aachen/</link>
+      <podcast:transcript url="https://wanderingcities.com/germany/aachen/transcript-nl.txt" type="text/plain" language="nl"/>
       <description>Aken, in Duitsland, heeft op de Loosberg een bronzen duivel waarvan de kunstenares de duim vergat, dus zaagden studenten 's nachts zijn wijsvinger eraf. In 1804 stemde Napoleon ermee in het bronzen Karel de Grote-beeld terug te sturen, dat Franse revolutionaire troepen als oorlogsbuit naar Parijs hadden gesleept. Luister de hele aflevering voor meer verhalen en tips over wat je moet zien.
 
 Andere talen en meer over Aachen: https://wanderingcities.com/nl/germany/aachen/
