@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-nl-3000.jpg"/>
-    <lastBuildDate>Sun, 20 Dec 2026 05:36:21 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 06:01:28 +0000</lastBuildDate>
+    <item>
+      <title>Brugelette reisgids &amp; geschiedenis | Monniken, kunstrotsen en Pairi Daiza</title>
+      <link>https://wanderingcities.com/nl/belgium/brugelette/</link>
+      <description>Brugelette, in België, heeft een 33 meter hoge kunstmatige rots, Le Rocher, gebouwd zodat aartshertogin Maria Christina kon toekijken hoe anderen konijnen voor haar opjoegen. In 1789 werd de abdij van Cambron opgeheven en deels verwoest; op die gronden ligt nu een park van 80 hectare. Luister de hele aflevering voor meer verhalen en tips over wat je moet zien.
+
+Andere talen en meer over Brugelette: https://wanderingcities.com/nl/belgium/brugelette/
+
+Bronnen o.a. Wikipedia en Wikivoyage (CC BY-SA 4.0) en officiële websites over toerisme, erfgoed en musea. Het gesprek en de stemmen zijn door AI gegenereerd.</description>
+      <itunes:summary>Brugelette, in België, heeft een 33 meter hoge kunstmatige rots, Le Rocher, gebouwd zodat aartshertogin Maria Christina kon toekijken hoe anderen konijnen voor haar opjoegen. In 1789 werd de abdij van Cambron opgeheven en deels verwoest; op die gronden ligt nu een park van 80 hectare. Luister de hele aflevering voor meer verhalen en tips over wat je moet zien.
+
+Andere talen en meer over Brugelette: https://wanderingcities.com/nl/belgium/brugelette/
+
+Bronnen o.a. Wikipedia en Wikivoyage (CC BY-SA 4.0) en officiële websites over toerisme, erfgoed en musea. Het gesprek en de stemmen zijn door AI gegenereerd.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/nl/nl-brugelette-1528999921-v1.mp3" length="22322861" type="audio/mpeg"/>
+      <guid isPermaLink="false">26193c95-b16e-51f2-b8f0-4a58718b6a5a</guid>
+      <pubDate>Sun, 20 Dec 2026 06:01:27 +0000</pubDate>
+      <itunes:duration>00:23:08</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Düsseldorf reisgids &amp; geschiedenis | Een metropool die een dorp bleef heten</title>
       <link>https://wanderingcities.com/nl/germany/dusseldorf/</link>

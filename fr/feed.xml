@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-fr-3000.jpg"/>
-    <lastBuildDate>Sun, 20 Dec 2026 05:36:21 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 06:01:28 +0000</lastBuildDate>
+    <item>
+      <title>Brugelette : guide de voyage et histoire | Fausses ruines et jungle tropicale</title>
+      <link>https://wanderingcities.com/fr/belgium/brugelette/</link>
+      <description>Brugelette, en Belgique, cache dans le parc du château d'Attre un rocher artificiel de 33 mètres, une fausse ruine d'où l'on dirigeait les rabatteurs pendant la chasse au lapin. En 1789, l'empereur Joseph fait classer l'abbaye de Cambron comme inutile : les moines sont expulsés et les bâtiments vendus. Écoutez l'épisode complet pour plus d'histoires et de conseils sur ce qu'il faut voir.
+
+Autres langues et plus sur Brugelette : https://wanderingcities.com/fr/belgium/brugelette/
+
+Sources, entre autres : Wikipédia et Wikivoyage (CC BY-SA 4.0) ainsi que les sites officiels du tourisme, du patrimoine et des musées. La conversation et les voix sont générées par IA.</description>
+      <itunes:summary>Brugelette, en Belgique, cache dans le parc du château d'Attre un rocher artificiel de 33 mètres, une fausse ruine d'où l'on dirigeait les rabatteurs pendant la chasse au lapin. En 1789, l'empereur Joseph fait classer l'abbaye de Cambron comme inutile : les moines sont expulsés et les bâtiments vendus. Écoutez l'épisode complet pour plus d'histoires et de conseils sur ce qu'il faut voir.
+
+Autres langues et plus sur Brugelette : https://wanderingcities.com/fr/belgium/brugelette/
+
+Sources, entre autres : Wikipédia et Wikivoyage (CC BY-SA 4.0) ainsi que les sites officiels du tourisme, du patrimoine et des musées. La conversation et les voix sont générées par IA.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/fr/fr-brugelette-1528999921-v1.mp3" length="18473999" type="audio/mpeg"/>
+      <guid isPermaLink="false">5f7b4fcd-efd6-51e6-8bac-6ad972ae8710</guid>
+      <pubDate>Sun, 20 Dec 2026 06:00:40 +0000</pubDate>
+      <itunes:duration>00:19:07</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Düsseldorf : guide de voyage et histoire | Entre Altbier et Little Tokyo</title>
       <link>https://wanderingcities.com/fr/germany/dusseldorf/</link>
