@@ -14,7 +14,47 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-3000.jpg"/>
-    <lastBuildDate>Sun, 20 Dec 2026 08:01:31 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 08:31:31 +0000</lastBuildDate>
+    <item>
+      <title>Münster Travel Guide &amp; History | Three Cages on a Church Tower</title>
+      <link>https://wanderingcities.com/germany/munster/?lang=en</link>
+      <description>Münster, in Germany, still has three rusted iron cages hanging near the clock on its main church tower, where the corpses of the tortured Anabaptist leaders were hung nearly 500 years ago. In 1648, the Peace of Westphalia was signed in Münster's town hall, ending the Thirty Years' War and the Eighty Years' War. Listen to the full episode for more stories and tips on what to see.
+
+Other languages and more about Münster: https://wanderingcities.com/germany/munster/?lang=en
+
+Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, heritage and museum websites. The conversation and voices are AI-generated.</description>
+      <itunes:summary>Münster, in Germany, still has three rusted iron cages hanging near the clock on its main church tower, where the corpses of the tortured Anabaptist leaders were hung nearly 500 years ago. In 1648, the Peace of Westphalia was signed in Münster's town hall, ending the Thirty Years' War and the Eighty Years' War. Listen to the full episode for more stories and tips on what to see.
+
+Other languages and more about Münster: https://wanderingcities.com/germany/munster/?lang=en
+
+Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, heritage and museum websites. The conversation and voices are AI-generated.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/wandering-cities-m%C3%BCnster-1276714504-v1.mp3" length="20620205" type="audio/mpeg"/>
+      <guid isPermaLink="false">84f70834-8f90-59f4-807f-76c0244aea23</guid>
+      <pubDate>Sun, 20 Dec 2026 08:31:31 +0000</pubDate>
+      <itunes:duration>00:21:19</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Monschau Travel Guide &amp; History | When Collapse Saved a Town</title>
+      <link>https://wanderingcities.com/germany/monschau/?lang=en</link>
+      <description>Monschau, in Germany, has a castle whose owners ripped the roofs off in the 1830s, because without an intact roof it counted as a ruin and paid no property tax. In 1768 a cloth tycoon built the Red House, whose free-floating oak spiral staircase has 21 carved scenes of cloth making. Listen to the full episode for more stories and tips on what to see.
+
+Other languages and more about Monschau: https://wanderingcities.com/germany/monschau/?lang=en
+
+Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, heritage and museum websites. The conversation and voices are AI-generated.</description>
+      <itunes:summary>Monschau, in Germany, has a castle whose owners ripped the roofs off in the 1830s, because without an intact roof it counted as a ruin and paid no property tax. In 1768 a cloth tycoon built the Red House, whose free-floating oak spiral staircase has 21 carved scenes of cloth making. Listen to the full episode for more stories and tips on what to see.
+
+Other languages and more about Monschau: https://wanderingcities.com/germany/monschau/?lang=en
+
+Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, heritage and museum websites. The conversation and voices are AI-generated.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/wandering-cities-monschau-1276023228-v1.mp3" length="20902261" type="audio/mpeg"/>
+      <guid isPermaLink="false">9e0be7aa-56a4-582d-a466-b9c0bd3d38f1</guid>
+      <pubDate>Sun, 20 Dec 2026 08:30:45 +0000</pubDate>
+      <itunes:duration>00:21:37</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Duisburg Travel Guide &amp; History | Outbridging Venice and Paris</title>
       <link>https://wanderingcities.com/germany/duisburg/?lang=en</link>
