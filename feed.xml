@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-3000.jpg"/>
-    <lastBuildDate>Sun, 20 Dec 2026 07:31:16 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 08:01:31 +0000</lastBuildDate>
+    <item>
+      <title>Duisburg Travel Guide &amp; History | Outbridging Venice and Paris</title>
+      <link>https://wanderingcities.com/germany/duisburg/?lang=en</link>
+      <description>Duisburg, in Germany, keeps its inland waterways museum inside an old art nouveau swimming pool, where you walk along the dry deep end beneath ship models hanging from the ceiling. In 883 the city first appears in writing, when Vikings made it their winter camp because the river bend sheltered their longships. Listen to the full episode for more stories and tips on what to see.
+
+Other languages and more about Duisburg: https://wanderingcities.com/germany/duisburg/?lang=en
+
+Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, heritage and museum websites. The conversation and voices are AI-generated.</description>
+      <itunes:summary>Duisburg, in Germany, keeps its inland waterways museum inside an old art nouveau swimming pool, where you walk along the dry deep end beneath ship models hanging from the ceiling. In 883 the city first appears in writing, when Vikings made it their winter camp because the river bend sheltered their longships. Listen to the full episode for more stories and tips on what to see.
+
+Other languages and more about Duisburg: https://wanderingcities.com/germany/duisburg/?lang=en
+
+Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, heritage and museum websites. The conversation and voices are AI-generated.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/wandering-cities-duisburg-1276977172-v1.mp3" length="22572845" type="audio/mpeg"/>
+      <guid isPermaLink="false">d677ee54-7bc0-5329-957e-28eda00e6d24</guid>
+      <pubDate>Sun, 20 Dec 2026 08:00:49 +0000</pubDate>
+      <itunes:duration>00:23:21</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Brugelette Travel Guide &amp; History | Fake Mountains and Giant Weddings</title>
       <link>https://wanderingcities.com/belgium/brugelette/?lang=en</link>
