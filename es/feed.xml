@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-es-3000.jpg"/>
-    <lastBuildDate>Sun, 20 Dec 2026 07:01:41 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 07:31:18 +0000</lastBuildDate>
+    <item>
+      <title>Baarle-Hertog: guía de viaje e historia | Un pueblo dividido entre dos países</title>
+      <link>https://wanderingcities.com/es/belgium/baarle-hertog/</link>
+      <description>Baarle-Hertog, en Bélgica, tiene una casa partida por la frontera con dos números en la fachada, uno pegado al otro: el 19 de los Países Bajos y el 2 de Bélgica. Desde 2022, el municipio belga tiene empadronados más residentes neerlandeses que belgas, y todos conservan su pasaporte de los Países Bajos. Escucha el episodio completo para más historias y consejos sobre qué ver.
+
+Otros idiomas y más sobre Baarle-Hertog: https://wanderingcities.com/es/belgium/baarle-hertog/
+
+Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de turismo, patrimonio y museos. La conversación y las voces están generadas por IA.</description>
+      <itunes:summary>Baarle-Hertog, en Bélgica, tiene una casa partida por la frontera con dos números en la fachada, uno pegado al otro: el 19 de los Países Bajos y el 2 de Bélgica. Desde 2022, el municipio belga tiene empadronados más residentes neerlandeses que belgas, y todos conservan su pasaporte de los Países Bajos. Escucha el episodio completo para más historias y consejos sobre qué ver.
+
+Otros idiomas y más sobre Baarle-Hertog: https://wanderingcities.com/es/belgium/baarle-hertog/
+
+Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de turismo, patrimonio y museos. La conversación y las voces están generadas por IA.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/es/es-baarle-hertog-1528999920-v1.mp3" length="22108769" type="audio/mpeg"/>
+      <guid isPermaLink="false">1455f8b0-746b-5b89-a3b1-ddc9609df9f3</guid>
+      <pubDate>Sun, 20 Dec 2026 07:30:47 +0000</pubDate>
+      <itunes:duration>00:22:54</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Brugelette: guía de viaje e historia | Monjes, castillos y pandas gigantes</title>
       <link>https://wanderingcities.com/es/belgium/brugelette/</link>
