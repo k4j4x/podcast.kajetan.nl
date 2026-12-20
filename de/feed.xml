@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-de-3000.jpg"/>
-    <lastBuildDate>Sun, 20 Dec 2026 06:31:29 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 07:01:40 +0000</lastBuildDate>
+    <item>
+      <title>Baarle-Hertog Reiseführer &amp; Geschichte | Wo 30 Enklaven ein Dorf teilen</title>
+      <link>https://wanderingcities.com/de/belgium/baarle-hertog/</link>
+      <description>Baarle-Hertog, in Belgien: Am Ramseweg 10 ließ eine ältere Dame nach einer Grenzvermessung ihre Haustür zumauern und auf der anderen Hausseite neu einbauen, damit sie wieder in den Niederlanden lag. Im Vertrag von 1843 schrieben Belgien und die Niederlande die Grenze Parzelle für Parzelle so fest, wie sie seit 1198 bestand. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
+
+Andere Sprachen und mehr über Baarle-Hertog: https://wanderingcities.com/de/belgium/baarle-hertog/
+
+Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</description>
+      <itunes:summary>Baarle-Hertog, in Belgien: Am Ramseweg 10 ließ eine ältere Dame nach einer Grenzvermessung ihre Haustür zumauern und auf der anderen Hausseite neu einbauen, damit sie wieder in den Niederlanden lag. Im Vertrag von 1843 schrieben Belgien und die Niederlande die Grenze Parzelle für Parzelle so fest, wie sie seit 1198 bestand. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
+
+Andere Sprachen und mehr über Baarle-Hertog: https://wanderingcities.com/de/belgium/baarle-hertog/
+
+Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/de/de-baarle-hertog-1528999920-v1.mp3" length="23528413" type="audio/mpeg"/>
+      <guid isPermaLink="false">3175aefe-9167-576b-bce3-6c443461509f</guid>
+      <pubDate>Sun, 20 Dec 2026 07:00:51 +0000</pubDate>
+      <itunes:duration>00:24:23</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Brugelette Reiseführer &amp; Geschichte | Klosterruinen treffen Tropendschungel</title>
       <link>https://wanderingcities.com/de/belgium/brugelette/</link>
