@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-fr-3000.jpg"/>
-    <lastBuildDate>Mon, 21 Dec 2026 04:59:15 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 05:34:35 +0000</lastBuildDate>
+    <item>
+      <title>Duisbourg : guide de voyage et histoire | Plus de ponts que Venise et Paris</title>
+      <link>https://wanderingcities.com/fr/germany/duisburg/</link>
+      <description>Duisbourg, en Allemagne, a perdu son fleuve vers l'an 1000 : le Rhin a glissé vers l'ouest, et devant les quais des marchands sont apparus du sable, de la boue, puis de l'herbe. L'aciérie géante du Landschaftspark Duisburg-Nord, fermée en 1985, est devenue un parc public ouvert jour et nuit. Écoutez l'épisode complet pour plus d'histoires et de conseils sur ce qu'il faut voir.
+
+Autres langues et plus sur Duisburg : https://wanderingcities.com/fr/germany/duisburg/
+
+Sources, entre autres : Wikipédia et Wikivoyage (CC BY-SA 4.0) ainsi que les sites officiels du tourisme, du patrimoine et des musées. La conversation et les voix sont générées par IA.</description>
+      <itunes:summary>Duisbourg, en Allemagne, a perdu son fleuve vers l'an 1000 : le Rhin a glissé vers l'ouest, et devant les quais des marchands sont apparus du sable, de la boue, puis de l'herbe. L'aciérie géante du Landschaftspark Duisburg-Nord, fermée en 1985, est devenue un parc public ouvert jour et nuit. Écoutez l'épisode complet pour plus d'histoires et de conseils sur ce qu'il faut voir.
+
+Autres langues et plus sur Duisburg : https://wanderingcities.com/fr/germany/duisburg/
+
+Sources, entre autres : Wikipédia et Wikivoyage (CC BY-SA 4.0) ainsi que les sites officiels du tourisme, du patrimoine et des musées. La conversation et les voix sont générées par IA.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/fr/fr-duisburg-1276977172-v1.mp3" length="21182372" type="audio/mpeg"/>
+      <guid isPermaLink="false">b97a80a1-ba56-5676-87fe-21ff5ef5746c</guid>
+      <pubDate>Mon, 21 Dec 2026 05:33:09 +0000</pubDate>
+      <itunes:duration>00:21:56</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Baerle-Duc : guide de voyage et histoire | Trente enclaves dans un seul village</title>
       <link>https://wanderingcities.com/fr/belgium/baarle-hertog/</link>
@@ -344,10 +364,10 @@ Sources, entre autres : Wikipédia et Wikivoyage (CC BY-SA 4.0) ainsi que les si
 Autres langues et plus sur Scherpenheuvel : https://wanderingcities.com/fr/belgium/scherpenheuvel/
 
 Sources, entre autres : Wikipédia et Wikivoyage (CC BY-SA 4.0) ainsi que les sites officiels du tourisme, du patrimoine et des musées. La conversation et les voix sont générées par IA.</itunes:summary>
-      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/fr/fr-scherpenheuvel-1056346547-v2.mp3" length="11992782" type="audio/mpeg"/>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/fr/fr-scherpenheuvel-1056346547-v3.mp3" length="14141510" type="audio/mpeg"/>
       <guid isPermaLink="false">80e7d839-2a7e-52fe-94de-307a651e25a0</guid>
       <pubDate>Mon, 14 Dec 2026 05:32:38 +0000</pubDate>
-      <itunes:duration>00:12:22</itunes:duration>
+      <itunes:duration>00:14:36</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>

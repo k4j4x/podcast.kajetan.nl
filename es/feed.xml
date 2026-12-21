@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-es-3000.jpg"/>
-    <lastBuildDate>Mon, 21 Dec 2026 04:59:15 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 05:34:35 +0000</lastBuildDate>
+    <item>
+      <title>Duisburgo: guía de viaje e historia | De altos hornos a parque cultural</title>
+      <link>https://wanderingcities.com/es/germany/duisburg/</link>
+      <description>Duisburgo, en Alemania, tiene su museo de la navegación fluvial en una antigua piscina pública, con barcos a escala dentro de la piscina de azulejos vacía donde antes nadaban los obreros. En 1541, Gerard Mercator fabricó su primer globo terráqueo, que mostraba por primera vez el polo magnético terrestre. Escucha el episodio completo para más historias y consejos sobre qué ver.
+
+Otros idiomas y más sobre Duisburg: https://wanderingcities.com/es/germany/duisburg/
+
+Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de turismo, patrimonio y museos. La conversación y las voces están generadas por IA.</description>
+      <itunes:summary>Duisburgo, en Alemania, tiene su museo de la navegación fluvial en una antigua piscina pública, con barcos a escala dentro de la piscina de azulejos vacía donde antes nadaban los obreros. En 1541, Gerard Mercator fabricó su primer globo terráqueo, que mostraba por primera vez el polo magnético terrestre. Escucha el episodio completo para más historias y consejos sobre qué ver.
+
+Otros idiomas y más sobre Duisburg: https://wanderingcities.com/es/germany/duisburg/
+
+Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de turismo, patrimonio y museos. La conversación y las voces están generadas por IA.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/es/es-duisburg-1276977172-v1.mp3" length="13184910" type="audio/mpeg"/>
+      <guid isPermaLink="false">4d7de32c-3137-56cc-9d8a-6f3dfb63bf20</guid>
+      <pubDate>Mon, 21 Dec 2026 05:32:24 +0000</pubDate>
+      <itunes:duration>00:13:36</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Baarle-Hertog: guía de viaje e historia | Un pueblo dividido entre dos países</title>
       <link>https://wanderingcities.com/es/belgium/baarle-hertog/</link>

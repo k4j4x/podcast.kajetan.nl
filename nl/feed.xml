@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-nl-3000.jpg"/>
-    <lastBuildDate>Mon, 21 Dec 2026 04:59:15 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 05:34:35 +0000</lastBuildDate>
+    <item>
+      <title>Duisburg reisgids &amp; geschiedenis | Duiken en klimmen tussen oude hoogovens</title>
+      <link>https://wanderingcities.com/nl/germany/duisburg/</link>
+      <description>Duisburg, in Duitsland, heeft op een heuvel in het Angerpark een stalen achtbaan zonder karretjes: het spoor van Tiger en Turtle bestaat uit traptreden, en bezoekers lopen de bochten te voet. In 883 werd Duisburg voor het eerst op schrift vermeld, omdat een vloot Vikingen er aan de rivier hun winterkampen opsloeg. Luister de hele aflevering voor meer verhalen en tips over wat je moet zien.
+
+Andere talen en meer over Duisburg: https://wanderingcities.com/nl/germany/duisburg/
+
+Bronnen o.a. Wikipedia en Wikivoyage (CC BY-SA 4.0) en officiële websites over toerisme, erfgoed en musea. Het gesprek en de stemmen zijn door AI gegenereerd.</description>
+      <itunes:summary>Duisburg, in Duitsland, heeft op een heuvel in het Angerpark een stalen achtbaan zonder karretjes: het spoor van Tiger en Turtle bestaat uit traptreden, en bezoekers lopen de bochten te voet. In 883 werd Duisburg voor het eerst op schrift vermeld, omdat een vloot Vikingen er aan de rivier hun winterkampen opsloeg. Luister de hele aflevering voor meer verhalen en tips over wat je moet zien.
+
+Andere talen en meer over Duisburg: https://wanderingcities.com/nl/germany/duisburg/
+
+Bronnen o.a. Wikipedia en Wikivoyage (CC BY-SA 4.0) en officiële websites over toerisme, erfgoed en musea. Het gesprek en de stemmen zijn door AI gegenereerd.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/nl/nl-duisburg-1276977172-v1.mp3" length="22308652" type="audio/mpeg"/>
+      <guid isPermaLink="false">ca9e49b4-e8fb-51c2-a074-b247a956e620</guid>
+      <pubDate>Mon, 21 Dec 2026 05:34:34 +0000</pubDate>
+      <itunes:duration>00:23:07</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Baarle-Hertog reisgids &amp; geschiedenis | Dertig enclaves dwars door één dorp</title>
       <link>https://wanderingcities.com/nl/belgium/baarle-hertog/</link>

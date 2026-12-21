@@ -14,7 +14,47 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-de-3000.jpg"/>
-    <lastBuildDate>Mon, 21 Dec 2026 04:59:14 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 05:34:35 +0000</lastBuildDate>
+    <item>
+      <title>Duisburg Reiseführer &amp; Geschichte | 650 Brücken und begehbare Hochöfen</title>
+      <link>https://wanderingcities.com/de/germany/duisburg/</link>
+      <description>Duisburg, in Deutschland, hat vor dem Rathaus einen knallbunten, rotierenden Schrottvogel, der Wasser speit: Die Stadt taufte ihn Lifesaver, die Duisburger nennen ihn wegen der knappen Stadtkasse Pleitegeier. Im Jahr 1342 verstopfte das Magdalenenhochwasser den Rhein mit Schlamm, der Fluss grub sich weiter westlich ein neues Bett, und der alte Hafen verlandete. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
+
+Andere Sprachen und mehr über Duisburg: https://wanderingcities.com/de/germany/duisburg/
+
+Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</description>
+      <itunes:summary>Duisburg, in Deutschland, hat vor dem Rathaus einen knallbunten, rotierenden Schrottvogel, der Wasser speit: Die Stadt taufte ihn Lifesaver, die Duisburger nennen ihn wegen der knappen Stadtkasse Pleitegeier. Im Jahr 1342 verstopfte das Magdalenenhochwasser den Rhein mit Schlamm, der Fluss grub sich weiter westlich ein neues Bett, und der alte Hafen verlandete. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
+
+Andere Sprachen und mehr über Duisburg: https://wanderingcities.com/de/germany/duisburg/
+
+Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/de/de-duisburg-1276977172-v1.mp3" length="16050285" type="audio/mpeg"/>
+      <guid isPermaLink="false">99a4578d-e959-5a26-bc6c-7440a3897c48</guid>
+      <pubDate>Mon, 21 Dec 2026 05:31:55 +0000</pubDate>
+      <itunes:duration>00:16:36</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Münster Reiseführer &amp; Geschichte | Drei Körbe am Turm der Lambertikirche</title>
+      <link>https://wanderingcities.com/de/germany/munster/</link>
+      <description>Münster, in Deutschland: Hoch am Turm der Lamberti-Kirche hängen bis heute drei eiserne Käfige, in denen die Leichen von Jan von Leiden und seinen engsten Vertrauten zur Schau gestellt wurden. Im Sommer 1535 wurde die Stadt nach über einem Jahr Belagerung und Hungersnot durch Verrat eingenommen. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
+
+Andere Sprachen und mehr über Münster: https://wanderingcities.com/de/germany/munster/
+
+Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</description>
+      <itunes:summary>Münster, in Deutschland: Hoch am Turm der Lamberti-Kirche hängen bis heute drei eiserne Käfige, in denen die Leichen von Jan von Leiden und seinen engsten Vertrauten zur Schau gestellt wurden. Im Sommer 1535 wurde die Stadt nach über einem Jahr Belagerung und Hungersnot durch Verrat eingenommen. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
+
+Andere Sprachen und mehr über Münster: https://wanderingcities.com/de/germany/munster/
+
+Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/de/de-munster-1276714504-v1.mp3" length="23657564" type="audio/mpeg"/>
+      <guid isPermaLink="false">7bf7cae4-3a8b-5eed-9f11-83c779a756f4</guid>
+      <pubDate>Mon, 21 Dec 2026 05:31:21 +0000</pubDate>
+      <itunes:duration>00:24:31</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Baarle-Hertog Reiseführer &amp; Geschichte | Wo 30 Enklaven ein Dorf teilen</title>
       <link>https://wanderingcities.com/de/belgium/baarle-hertog/</link>
