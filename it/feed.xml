@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-it-3000.jpg"/>
-    <lastBuildDate>Mon, 21 Dec 2026 07:31:16 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 08:01:32 +0000</lastBuildDate>
+    <item>
+      <title>Monschau: guida di viaggio e storia | Come la crisi salvò una città</title>
+      <link>https://wanderingcities.com/it/germany/monschau/</link>
+      <description>Monschau, in Germania, ha un campanile protestante con un cigno al posto della croce, e la copertura viene da una chiesa di Colonia distrutta da un'inondazione di ghiaccio. Tra il 1836 e il 1837 i proprietari del castello ne smontarono i tetti per non pagare le tasse prussiane, perché una rovina era esente. Ascolta l'episodio completo per altre storie e consigli su cosa vedere.
+
+Altre lingue e altro su Monschau: https://wanderingcities.com/it/germany/monschau/
+
+Fonti, tra le altre: Wikipedia e Wikivoyage (CC BY-SA 4.0) e siti ufficiali di turismo, patrimonio e musei. La conversazione e le voci sono generate dall'IA.</description>
+      <itunes:summary>Monschau, in Germania, ha un campanile protestante con un cigno al posto della croce, e la copertura viene da una chiesa di Colonia distrutta da un'inondazione di ghiaccio. Tra il 1836 e il 1837 i proprietari del castello ne smontarono i tetti per non pagare le tasse prussiane, perché una rovina era esente. Ascolta l'episodio completo per altre storie e consigli su cosa vedere.
+
+Altre lingue e altro su Monschau: https://wanderingcities.com/it/germany/monschau/
+
+Fonti, tra le altre: Wikipedia e Wikivoyage (CC BY-SA 4.0) e siti ufficiali di turismo, patrimonio e musei. La conversazione e le voci sono generate dall'IA.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/it/it-monschau-1276023228-v1.mp3" length="22413328" type="audio/mpeg"/>
+      <guid isPermaLink="false">18491d4b-67d7-5784-82ef-71c40bcdb2af</guid>
+      <pubDate>Mon, 21 Dec 2026 08:00:49 +0000</pubDate>
+      <itunes:duration>00:23:13</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Münster: guida di viaggio e storia | Tre gabbie di ferro sul campanile</title>
       <link>https://wanderingcities.com/it/germany/munster/</link>
