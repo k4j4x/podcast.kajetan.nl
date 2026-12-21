@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-de-3000.jpg"/>
-    <lastBuildDate>Mon, 21 Dec 2026 06:31:45 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 07:01:58 +0000</lastBuildDate>
+    <item>
+      <title>Monschau Reiseführer &amp; Geschichte | Tuchbarone und eine Burg ohne Dach</title>
+      <link>https://wanderingcities.com/de/germany/monschau/</link>
+      <description>Monschau, in Deutschland, hat im Roten Haus eines Tuchmachers aus dem 18. Jahrhundert eine freischwebende Eichenholz-Wendeltreppe über drei Etagen, in deren Wangen jeder Arbeitsschritt der Tuchherstellung geschnitzt ist. 1836 und 1837 ließen die privaten Eigentümer der Burg Monschau die Dächer absichtlich abreißen, um Gebäudesteuer zu sparen: Ohne Dach galt ein Gebäude als Ruine. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
+
+Andere Sprachen und mehr über Monschau: https://wanderingcities.com/de/germany/monschau/
+
+Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</description>
+      <itunes:summary>Monschau, in Deutschland, hat im Roten Haus eines Tuchmachers aus dem 18. Jahrhundert eine freischwebende Eichenholz-Wendeltreppe über drei Etagen, in deren Wangen jeder Arbeitsschritt der Tuchherstellung geschnitzt ist. 1836 und 1837 ließen die privaten Eigentümer der Burg Monschau die Dächer absichtlich abreißen, um Gebäudesteuer zu sparen: Ohne Dach galt ein Gebäude als Ruine. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
+
+Andere Sprachen und mehr über Monschau: https://wanderingcities.com/de/germany/monschau/
+
+Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/de/de-monschau-1276023228-v1.mp3" length="23801338" type="audio/mpeg"/>
+      <guid isPermaLink="false">ae4cdab5-ffca-57d9-ba51-02764f0d2300</guid>
+      <pubDate>Mon, 21 Dec 2026 07:00:52 +0000</pubDate>
+      <itunes:duration>00:24:40</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Duisburg Reiseführer &amp; Geschichte | 650 Brücken und begehbare Hochöfen</title>
       <link>https://wanderingcities.com/de/germany/duisburg/</link>
