@@ -14,7 +14,47 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-3000.jpg"/>
-    <lastBuildDate>Mon, 21 Dec 2026 08:01:30 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 08:31:34 +0000</lastBuildDate>
+    <item>
+      <title>Borkum Travel Guide &amp; History | From Whaling Ships to Sea Spas</title>
+      <link>https://wanderingcities.com/germany/borkum/?lang=en</link>
+      <description>Borkum, in Germany, has a museum you enter through a gate of giant whale jawbones, with a full whale skeleton waiting inside. In 2003 the island's electric lighthouse, a 27-metre brick tower on a dune by the South Beach, was switched off because a sandbank had moved into the shipping channel it lit. Listen to the full episode for more stories and tips on what to see.
+
+Other languages and more about Borkum: https://wanderingcities.com/germany/borkum/?lang=en
+
+Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, heritage and museum websites. The conversation and voices are AI-generated.</description>
+      <itunes:summary>Borkum, in Germany, has a museum you enter through a gate of giant whale jawbones, with a full whale skeleton waiting inside. In 2003 the island's electric lighthouse, a 27-metre brick tower on a dune by the South Beach, was switched off because a sandbank had moved into the shipping channel it lit. Listen to the full episode for more stories and tips on what to see.
+
+Other languages and more about Borkum: https://wanderingcities.com/germany/borkum/?lang=en
+
+Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, heritage and museum websites. The conversation and voices are AI-generated.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/wandering-cities-borkum-1528999926-v1.mp3" length="21049384" type="audio/mpeg"/>
+      <guid isPermaLink="false">e7ad2fbb-7c01-579b-9987-a2428925142e</guid>
+      <pubDate>Mon, 21 Dec 2026 08:31:34 +0000</pubDate>
+      <itunes:duration>00:21:46</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Papenburg Travel Guide &amp; History | Ocean Liners Reversing Inland</title>
+      <link>https://wanderingcities.com/germany/papenburg/?lang=en</link>
+      <description>Papenburg, in Germany, hides six million bricks underground: half of the 12 million used for St. Antony's Church were buried as artificial bedrock so it wouldn't sink into the peat bog. In 1639 the main canal was finished and the first three settlers arrived to dig canals and cut peat. Listen to the full episode for more stories and tips on what to see.
+
+Other languages and more about Papenburg: https://wanderingcities.com/germany/papenburg/?lang=en
+
+Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, heritage and museum websites. The conversation and voices are AI-generated.</description>
+      <itunes:summary>Papenburg, in Germany, hides six million bricks underground: half of the 12 million used for St. Antony's Church were buried as artificial bedrock so it wouldn't sink into the peat bog. In 1639 the main canal was finished and the first three settlers arrived to dig canals and cut peat. Listen to the full episode for more stories and tips on what to see.
+
+Other languages and more about Papenburg: https://wanderingcities.com/germany/papenburg/?lang=en
+
+Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, heritage and museum websites. The conversation and voices are AI-generated.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/wandering-cities-papenburg-1276460693-v1.mp3" length="21622826" type="audio/mpeg"/>
+      <guid isPermaLink="false">3692eb5d-f57a-50ec-95f2-04a6a76d4518</guid>
+      <pubDate>Mon, 21 Dec 2026 08:30:48 +0000</pubDate>
+      <itunes:duration>00:22:22</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Krefeld Travel Guide &amp; History | Velvet Barons and Rebel Weavers</title>
       <link>https://wanderingcities.com/germany/krefeld/?lang=en</link>
