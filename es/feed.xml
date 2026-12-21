@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-es-3000.jpg"/>
-    <lastBuildDate>Mon, 21 Dec 2026 06:01:30 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 06:31:46 +0000</lastBuildDate>
+    <item>
+      <title>Münster: guía de viaje e historia | Tres jaulas de hierro en un campanario</title>
+      <link>https://wanderingcities.com/es/germany/munster/</link>
+      <description>Münster, en Alemania, todavía tiene colgadas en la torre de la iglesia de St. Lamberti tres jaulas de hierro donde se metieron los cadáveres de los líderes anabaptistas ejecutados. En 1534, los anabaptistas de Jan van Leiden tomaron el gobierno, abolieron el dinero y quemaron todos los libros salvo la Biblia. Escucha el episodio completo para más historias y consejos sobre qué ver.
+
+Otros idiomas y más sobre Münster: https://wanderingcities.com/es/germany/munster/
+
+Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de turismo, patrimonio y museos. La conversación y las voces están generadas por IA.</description>
+      <itunes:summary>Münster, en Alemania, todavía tiene colgadas en la torre de la iglesia de St. Lamberti tres jaulas de hierro donde se metieron los cadáveres de los líderes anabaptistas ejecutados. En 1534, los anabaptistas de Jan van Leiden tomaron el gobierno, abolieron el dinero y quemaron todos los libros salvo la Biblia. Escucha el episodio completo para más historias y consejos sobre qué ver.
+
+Otros idiomas y más sobre Münster: https://wanderingcities.com/es/germany/munster/
+
+Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de turismo, patrimonio y museos. La conversación y las voces están generadas por IA.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/es/es-munster-1276714504-v1.mp3" length="25845736" type="audio/mpeg"/>
+      <guid isPermaLink="false">893a7cbb-753c-5ef0-8b59-f40052c203a5</guid>
+      <pubDate>Mon, 21 Dec 2026 06:30:56 +0000</pubDate>
+      <itunes:duration>00:26:47</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Duisburgo: guía de viaje e historia | De altos hornos a parque cultural</title>
       <link>https://wanderingcities.com/es/germany/duisburg/</link>

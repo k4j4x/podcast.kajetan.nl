@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-it-3000.jpg"/>
-    <lastBuildDate>Mon, 21 Dec 2026 06:01:30 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 06:31:46 +0000</lastBuildDate>
+    <item>
+      <title>Münster: guida di viaggio e storia | Tre gabbie di ferro sul campanile</title>
+      <link>https://wanderingcities.com/it/germany/munster/</link>
+      <description>Münster, in Germania, tiene ancora appese al campanile di San Lamberti le tre gabbie di ferro originali in cui furono esposti i corpi dei leader anabattisti, sopravvissute a secoli di intemperie e ai bombardamenti. Nel 1944 i bombardamenti alleati distrussero il 91% dell'Altstadt, che fu ricostruita com'era, con i frontoni a gradoni sul Prinzipalmarkt. Ascolta l'episodio completo per altre storie e consigli su cosa vedere.
+
+Altre lingue e altro su Münster: https://wanderingcities.com/it/germany/munster/
+
+Fonti, tra le altre: Wikipedia e Wikivoyage (CC BY-SA 4.0) e siti ufficiali di turismo, patrimonio e musei. La conversazione e le voci sono generate dall'IA.</description>
+      <itunes:summary>Münster, in Germania, tiene ancora appese al campanile di San Lamberti le tre gabbie di ferro originali in cui furono esposti i corpi dei leader anabattisti, sopravvissute a secoli di intemperie e ai bombardamenti. Nel 1944 i bombardamenti alleati distrussero il 91% dell'Altstadt, che fu ricostruita com'era, con i frontoni a gradoni sul Prinzipalmarkt. Ascolta l'episodio completo per altre storie e consigli su cosa vedere.
+
+Altre lingue e altro su Münster: https://wanderingcities.com/it/germany/munster/
+
+Fonti, tra le altre: Wikipedia e Wikivoyage (CC BY-SA 4.0) e siti ufficiali di turismo, patrimonio e musei. La conversazione e le voci sono generate dall'IA.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/it/it-munster-1276714504-v1.mp3" length="22861386" type="audio/mpeg"/>
+      <guid isPermaLink="false">bf1fe003-c1c0-5f9b-b6c6-999e3c9dfc9b</guid>
+      <pubDate>Mon, 21 Dec 2026 06:31:44 +0000</pubDate>
+      <itunes:duration>00:23:41</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Duisburg: guida di viaggio e storia | 650 ponti tra vecchi altiforni e parchi</title>
       <link>https://wanderingcities.com/it/germany/duisburg/</link>
