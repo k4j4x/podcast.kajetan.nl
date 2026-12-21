@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-fr-3000.jpg"/>
-    <lastBuildDate>Mon, 21 Dec 2026 07:01:59 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 07:31:15 +0000</lastBuildDate>
+    <item>
+      <title>Montjoie : guide de voyage et histoire | Une cité textile figée dans le temps</title>
+      <link>https://wanderingcities.com/fr/germany/monschau/</link>
+      <description>Montjoie, en Allemagne : dans les années 1830, les propriétaires du château ont payé des ouvriers pour arracher le toit, car une ruine n'était pas soumise à l'impôt foncier prussien. En 1918, un décret de l'empereur Guillaume II a germanisé le nom : Montjoie est devenue officiellement Monschau. Écoutez l'épisode complet pour plus d'histoires et de conseils sur ce qu'il faut voir.
+
+Autres langues et plus sur Monschau : https://wanderingcities.com/fr/germany/monschau/
+
+Sources, entre autres : Wikipédia et Wikivoyage (CC BY-SA 4.0) ainsi que les sites officiels du tourisme, du patrimoine et des musées. La conversation et les voix sont générées par IA.</description>
+      <itunes:summary>Montjoie, en Allemagne : dans les années 1830, les propriétaires du château ont payé des ouvriers pour arracher le toit, car une ruine n'était pas soumise à l'impôt foncier prussien. En 1918, un décret de l'empereur Guillaume II a germanisé le nom : Montjoie est devenue officiellement Monschau. Écoutez l'épisode complet pour plus d'histoires et de conseils sur ce qu'il faut voir.
+
+Autres langues et plus sur Monschau : https://wanderingcities.com/fr/germany/monschau/
+
+Sources, entre autres : Wikipédia et Wikivoyage (CC BY-SA 4.0) ainsi que les sites officiels du tourisme, du patrimoine et des musées. La conversation et les voix sont générées par IA.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/fr/fr-monschau-1276023228-v1.mp3" length="12811150" type="audio/mpeg"/>
+      <guid isPermaLink="false">c0006a6c-17e8-561a-b0e9-f6938ec83b13</guid>
+      <pubDate>Mon, 21 Dec 2026 07:31:14 +0000</pubDate>
+      <itunes:duration>00:13:13</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Münster : guide de voyage et histoire | Trois cages suspendues au clocher</title>
       <link>https://wanderingcities.com/fr/germany/munster/</link>
