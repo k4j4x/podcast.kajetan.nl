@@ -14,10 +14,11 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-es-3000.jpg"/>
-    <lastBuildDate>Mon, 21 Dec 2026 03:34:56 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 04:59:15 +0000</lastBuildDate>
     <item>
       <title>Baarle-Hertog: guía de viaje e historia | Un pueblo dividido entre dos países</title>
       <link>https://wanderingcities.com/es/belgium/baarle-hertog/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/baarle-hertog/transcript-es.txt" type="text/plain" language="es"/>
       <description>Baarle-Hertog, en Bélgica, tiene una casa partida por la frontera con dos números en la fachada, uno pegado al otro: el 19 de los Países Bajos y el 2 de Bélgica. Desde 2022, el municipio belga tiene empadronados más residentes neerlandeses que belgas, y todos conservan su pasaporte de los Países Bajos. Escucha el episodio completo para más historias y consejos sobre qué ver.
 
 Otros idiomas y más sobre Baarle-Hertog: https://wanderingcities.com/es/belgium/baarle-hertog/
@@ -38,6 +39,7 @@ Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de 
     <item>
       <title>Brugelette: guía de viaje e historia | Monjes, castillos y pandas gigantes</title>
       <link>https://wanderingcities.com/es/belgium/brugelette/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/brugelette/transcript-es.txt" type="text/plain" language="es"/>
       <description>Brugelette, en Bélgica, tiene una montaña falsa de 33 metros, el Rocher artificial, construida para que la archiduquesa María Cristina viera las cacerías de conejos sin mancharse los zapatos de barro. En 1148, San Bernardo de Claraval envió a 12 monjes al valle del Dendre para fundar la abadía de Cambrón. Escucha el episodio completo para más historias y consejos sobre qué ver.
 
 Otros idiomas y más sobre Brugelette: https://wanderingcities.com/es/belgium/brugelette/
@@ -58,6 +60,7 @@ Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de 
     <item>
       <title>Düsseldorf: guía de viaje e historia | La torre que reconstruyeron torcida</title>
       <link>https://wanderingcities.com/es/germany/dusseldorf/</link>
+      <podcast:transcript url="https://wanderingcities.com/germany/dusseldorf/transcript-es.txt" type="text/plain" language="es"/>
       <description>Düsseldorf, en Alemania, tiene la iglesia de San Lambertus, cuya torre se torció por usar madera húmeda; tras la Segunda Guerra Mundial, los vecinos exigieron reconstruirla igual de torcida. El 14 de agosto de 1288, tras la batalla de Worringen, el conde Adolfo V de Berg le dio el título de ciudad por estrategia política. Escucha el episodio completo para más historias y consejos sobre qué ver.
 
 Otros idiomas y más sobre Düsseldorf: https://wanderingcities.com/es/germany/dusseldorf/

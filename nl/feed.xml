@@ -14,10 +14,11 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-nl-3000.jpg"/>
-    <lastBuildDate>Mon, 21 Dec 2026 03:34:56 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 04:59:15 +0000</lastBuildDate>
     <item>
       <title>Baarle-Hertog reisgids &amp; geschiedenis | Dertig enclaves dwars door één dorp</title>
       <link>https://wanderingcities.com/nl/belgium/baarle-hertog/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/baarle-hertog/transcript-nl.txt" type="text/plain" language="nl"/>
       <description>Baarle-Hertog, in België: daar liet een bejaarde dame op de Sjaamse Weg 10 haar kozijn met voordeur 180° omdraaien, zodat haar voordeur weer in België lag. In 1198 hield hertog Hendrik I van Brabant de boerderijen van zijn oud-soldaten zelf, en ging de omliggende grond naar Godfried van Breda. Luister de hele aflevering voor meer verhalen en tips over wat je moet zien.
 
 Andere talen en meer over Baarle-Hertog: https://wanderingcities.com/nl/belgium/baarle-hertog/
@@ -38,6 +39,7 @@ Bronnen o.a. Wikipedia en Wikivoyage (CC BY-SA 4.0) en officiële websites over 
     <item>
       <title>Brugelette reisgids &amp; geschiedenis | Monniken, kunstrotsen en Pairi Daiza</title>
       <link>https://wanderingcities.com/nl/belgium/brugelette/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/brugelette/transcript-nl.txt" type="text/plain" language="nl"/>
       <description>Brugelette, in België, heeft een 33 meter hoge kunstmatige rots, Le Rocher, gebouwd zodat aartshertogin Maria Christina kon toekijken hoe anderen konijnen voor haar opjoegen. In 1789 werd de abdij van Cambron opgeheven en deels verwoest; op die gronden ligt nu een park van 80 hectare. Luister de hele aflevering voor meer verhalen en tips over wat je moet zien.
 
 Andere talen en meer over Brugelette: https://wanderingcities.com/nl/belgium/brugelette/
@@ -58,6 +60,7 @@ Bronnen o.a. Wikipedia en Wikivoyage (CC BY-SA 4.0) en officiële websites over 
     <item>
       <title>Düsseldorf reisgids &amp; geschiedenis | Een metropool die een dorp bleef heten</title>
       <link>https://wanderingcities.com/nl/germany/dusseldorf/</link>
+      <podcast:transcript url="https://wanderingcities.com/germany/dusseldorf/transcript-nl.txt" type="text/plain" language="nl"/>
       <description>Düsseldorf, in Duitsland, heeft een kleermaker als held: Schneider Wibbel stuurde zijn assistent onder zijn naam naar de gevangenis, en toen die daar stierf, keek Wibbel vermomd naar zijn eigen begrafenis. In 1288 versloegen de burgers van Düsseldorf en Keulen het leger van de aartsbisschop bij Worringen, waarna Düsseldorf op 14 augustus stadsrechten kreeg. Luister de hele aflevering voor meer verhalen en tips over wat je moet zien.
 
 Andere talen en meer over Düsseldorf: https://wanderingcities.com/nl/germany/dusseldorf/
