@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-es-3000.jpg"/>
-    <lastBuildDate>Tue, 22 Dec 2026 07:01:21 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 07:31:39 +0000</lastBuildDate>
+    <item>
+      <title>Papenburgo: guía de viaje e historia | Cruceros gigantes nacidos del pantano</title>
+      <link>https://wanderingcities.com/es/germany/papenburg/</link>
+      <description>Papenburgo, en Alemania, ve salir cruceros de más de 300 metros del astillero Meyer marcha atrás por el estrecho río Ems, a paso de persona, mientras multitudes miran desde los diques. En 1631, un administrador local fundó aquí, sobre un pantano, la primera y más larga colonia de turbera de Alemania. Escucha el episodio completo para más historias y consejos sobre qué ver.
+
+Otros idiomas y más sobre Papenburg: https://wanderingcities.com/es/germany/papenburg/
+
+Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de turismo, patrimonio y museos. La conversación y las voces están generadas por IA.</description>
+      <itunes:summary>Papenburgo, en Alemania, ve salir cruceros de más de 300 metros del astillero Meyer marcha atrás por el estrecho río Ems, a paso de persona, mientras multitudes miran desde los diques. En 1631, un administrador local fundó aquí, sobre un pantano, la primera y más larga colonia de turbera de Alemania. Escucha el episodio completo para más historias y consejos sobre qué ver.
+
+Otros idiomas y más sobre Papenburg: https://wanderingcities.com/es/germany/papenburg/
+
+Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de turismo, patrimonio y museos. La conversación y las voces están generadas por IA.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/es/es-papenburg-1276460693-v1.mp3" length="20368385" type="audio/mpeg"/>
+      <guid isPermaLink="false">9761dda7-acc1-54e6-b2e1-2fa6ce5640d7</guid>
+      <pubDate>Tue, 22 Dec 2026 07:30:51 +0000</pubDate>
+      <itunes:duration>00:21:05</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Krefeld: guía de viaje e historia | De la seda a las villas Bauhaus</title>
       <link>https://wanderingcities.com/es/germany/krefeld/</link>
