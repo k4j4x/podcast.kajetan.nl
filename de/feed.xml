@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-de-3000.jpg"/>
-    <lastBuildDate>Tue, 22 Dec 2026 07:31:38 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 08:01:39 +0000</lastBuildDate>
+    <item>
+      <title>Borkum Reiseführer &amp; Geschichte | Wie eine Insel der Nordsee trotzt</title>
+      <link>https://wanderingcities.com/de/germany/borkum/</link>
+      <description>Borkum, in Deutschland, hat Gartenzäune aus riesigen verwitterten Kinnladen von Walen, weil es auf der Insel kein Bauholz gab und die Walfänger tonnenweise Knochen mitbrachten. Im Februar 1879 brannte der alte Leuchtturm nach einem Ofenrohrbrand aus; noch im selben Jahr entstand in wenigen Monaten der neue, 60,3 Meter hohe Leuchtturm. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
+
+Andere Sprachen und mehr über Borkum: https://wanderingcities.com/de/germany/borkum/
+
+Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</description>
+      <itunes:summary>Borkum, in Deutschland, hat Gartenzäune aus riesigen verwitterten Kinnladen von Walen, weil es auf der Insel kein Bauholz gab und die Walfänger tonnenweise Knochen mitbrachten. Im Februar 1879 brannte der alte Leuchtturm nach einem Ofenrohrbrand aus; noch im selben Jahr entstand in wenigen Monaten der neue, 60,3 Meter hohe Leuchtturm. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
+
+Andere Sprachen und mehr über Borkum: https://wanderingcities.com/de/germany/borkum/
+
+Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/de/de-borkum-1528999926-v1.mp3" length="25039745" type="audio/mpeg"/>
+      <guid isPermaLink="false">5a48e353-21e5-5e97-b837-438a68523d7d</guid>
+      <pubDate>Tue, 22 Dec 2026 08:00:54 +0000</pubDate>
+      <itunes:duration>00:25:57</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Papenburg Reiseführer &amp; Geschichte | Wie man Ozeanriesen im Moor baut</title>
       <link>https://wanderingcities.com/de/germany/papenburg/</link>
