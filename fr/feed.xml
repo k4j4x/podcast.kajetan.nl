@@ -14,10 +14,11 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-fr-3000.jpg"/>
-    <lastBuildDate>Tue, 22 Dec 2026 02:30:53 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 04:53:38 +0000</lastBuildDate>
     <item>
       <title>Montjoie : guide de voyage et histoire | Une cité textile figée dans le temps</title>
       <link>https://wanderingcities.com/fr/germany/monschau/</link>
+      <podcast:transcript url="https://wanderingcities.com/germany/monschau/transcript-fr.txt" type="text/plain" language="fr"/>
       <description>Montjoie, en Allemagne : dans les années 1830, les propriétaires du château ont payé des ouvriers pour arracher le toit, car une ruine n'était pas soumise à l'impôt foncier prussien. En 1918, un décret de l'empereur Guillaume II a germanisé le nom : Montjoie est devenue officiellement Monschau. Écoutez l'épisode complet pour plus d'histoires et de conseils sur ce qu'il faut voir.
 
 Autres langues et plus sur Monschau : https://wanderingcities.com/fr/germany/monschau/
@@ -38,6 +39,7 @@ Sources, entre autres : Wikipédia et Wikivoyage (CC BY-SA 4.0) ainsi que les si
     <item>
       <title>Münster : guide de voyage et histoire | Trois cages suspendues au clocher</title>
       <link>https://wanderingcities.com/fr/germany/munster/</link>
+      <podcast:transcript url="https://wanderingcities.com/germany/munster/transcript-fr.txt" type="text/plain" language="fr"/>
       <description>Münster, en Allemagne, garde au clocher de l'église Saint-Lamberti trois cages métalliques où furent exposés les cadavres des meneurs anabaptistes, et elles y pendent toujours. Le 15 mai 1648, la paix de Münster fut jurée dans la salle de la paix de l'hôtel de ville, mettant fin à 80 ans de guerre entre l'Espagne et les Pays-Bas. Écoutez l'épisode complet pour plus d'histoires et de conseils sur ce qu'il faut voir.
 
 Autres langues et plus sur Münster : https://wanderingcities.com/fr/germany/munster/
@@ -58,6 +60,7 @@ Sources, entre autres : Wikipédia et Wikivoyage (CC BY-SA 4.0) ainsi que les si
     <item>
       <title>Duisbourg : guide de voyage et histoire | Plus de ponts que Venise et Paris</title>
       <link>https://wanderingcities.com/fr/germany/duisburg/</link>
+      <podcast:transcript url="https://wanderingcities.com/germany/duisburg/transcript-fr.txt" type="text/plain" language="fr"/>
       <description>Duisbourg, en Allemagne, a perdu son fleuve vers l'an 1000 : le Rhin a glissé vers l'ouest, et devant les quais des marchands sont apparus du sable, de la boue, puis de l'herbe. L'aciérie géante du Landschaftspark Duisburg-Nord, fermée en 1985, est devenue un parc public ouvert jour et nuit. Écoutez l'épisode complet pour plus d'histoires et de conseils sur ce qu'il faut voir.
 
 Autres langues et plus sur Duisburg : https://wanderingcities.com/fr/germany/duisburg/

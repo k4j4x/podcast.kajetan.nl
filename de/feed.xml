@@ -14,10 +14,11 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-de-3000.jpg"/>
-    <lastBuildDate>Tue, 22 Dec 2026 02:30:53 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 04:53:37 +0000</lastBuildDate>
     <item>
       <title>Monschau Reiseführer &amp; Geschichte | Tuchbarone und eine Burg ohne Dach</title>
       <link>https://wanderingcities.com/de/germany/monschau/</link>
+      <podcast:transcript url="https://wanderingcities.com/germany/monschau/transcript-de.txt" type="text/plain" language="de"/>
       <description>Monschau, in Deutschland, hat im Roten Haus eines Tuchmachers aus dem 18. Jahrhundert eine freischwebende Eichenholz-Wendeltreppe über drei Etagen, in deren Wangen jeder Arbeitsschritt der Tuchherstellung geschnitzt ist. 1836 und 1837 ließen die privaten Eigentümer der Burg Monschau die Dächer absichtlich abreißen, um Gebäudesteuer zu sparen: Ohne Dach galt ein Gebäude als Ruine. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
 
 Andere Sprachen und mehr über Monschau: https://wanderingcities.com/de/germany/monschau/
@@ -38,6 +39,7 @@ Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites 
     <item>
       <title>Duisburg Reiseführer &amp; Geschichte | 650 Brücken und begehbare Hochöfen</title>
       <link>https://wanderingcities.com/de/germany/duisburg/</link>
+      <podcast:transcript url="https://wanderingcities.com/germany/duisburg/transcript-de.txt" type="text/plain" language="de"/>
       <description>Duisburg, in Deutschland, hat vor dem Rathaus einen knallbunten, rotierenden Schrottvogel, der Wasser speit: Die Stadt taufte ihn Lifesaver, die Duisburger nennen ihn wegen der knappen Stadtkasse Pleitegeier. Im Jahr 1342 verstopfte das Magdalenenhochwasser den Rhein mit Schlamm, der Fluss grub sich weiter westlich ein neues Bett, und der alte Hafen verlandete. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
 
 Andere Sprachen und mehr über Duisburg: https://wanderingcities.com/de/germany/duisburg/
@@ -58,6 +60,7 @@ Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites 
     <item>
       <title>Münster Reiseführer &amp; Geschichte | Drei Körbe am Turm der Lambertikirche</title>
       <link>https://wanderingcities.com/de/germany/munster/</link>
+      <podcast:transcript url="https://wanderingcities.com/germany/munster/transcript-de.txt" type="text/plain" language="de"/>
       <description>Münster, in Deutschland: Hoch am Turm der Lamberti-Kirche hängen bis heute drei eiserne Käfige, in denen die Leichen von Jan von Leiden und seinen engsten Vertrauten zur Schau gestellt wurden. Im Sommer 1535 wurde die Stadt nach über einem Jahr Belagerung und Hungersnot durch Verrat eingenommen. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
 
 Andere Sprachen und mehr über Münster: https://wanderingcities.com/de/germany/munster/
