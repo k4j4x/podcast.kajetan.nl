@@ -41,7 +41,7 @@ const H=D.h,U=D.ui,L=D.lang,N=H.length,esc=WCCard.esc,O={L,u:U,cats:D.cats,speec
 const sn=h=>(h.names[L]||h.names.en||'').replace(/\s*\([^)]*\)$/,''),tx=h=>(h.texts&&(h.texts[L]||h.texts.en))||'';
 const frag=i=>'#hl-'+encodeURIComponent(H[i].id),hs=()=>history.state||{},q=s=>R.querySelector(s);
 const still=()=>matchMedia('(prefers-reduced-motion:reduce)').matches;
-let R=null,sh,rows,cc,open=false,cur=-1,last=-1,ltop=null,closing=false,inert=[],tm=0,seen=null;
+let R=null,sh,rows,cc,cw,pre=null,mv=null,open=false,cur=-1,last=-1,ltop=null,closing=false,inert=[],tm=0,seen=null;
 const pic=h=>{const c=D.cats[h.category]||D.cats.landmark;return h.mini?`<img src="${esc(h.mini)}" alt="" width="56" height="56" loading="lazy">`:`<i style="background:${esc(c[0])}">${esc(c[1])}</i>`};
 function build(){R=document.createElement('div');R.className='tops';R.id='tsheet';R.hidden=true;
  R.innerHTML=`<div class="tbd"></div><div class="tsh" role="dialog" aria-modal="true" aria-labelledby="tst" tabindex="-1"><div class="tgr" aria-hidden="true"></div>
@@ -49,14 +49,14 @@ function build(){R=document.createElement('div');R.className='tops';R.id='tsheet
 <ol class="trows">${H.map((h,i)=>`<li><button type="button" class="trow" data-i="${i}"><span class="tn">${i+1}</span>${pic(h)}<span class="tw"><b>${esc(sn(h))}</b><small>${esc(tx(h))}</small></span><span class="ar" aria-hidden="true">›</span></button></li>`).join('')}</ol>
 <div class="tft"><a class="tbtn" href="${esc(D.map)}#hl">${esc(U.allmap.replace('{n}',N))}</a></div></div>
 <div class="tv tc" hidden><div class="thd"><button type="button" class="tbk">‹ ${esc(U.label)}</button><span class="tof" aria-live="polite"></span><button type="button" class="tx" aria-label="${esc(U.close)}" title="${esc(U.close)}">✕</button></div>
-<div class="tcc hc"></div>
+<div class="tcw"><div class="tcc hc"></div></div>
 <div class="tft"><button type="button" class="tnv tpv" aria-label="${esc(U.prev)}" title="${esc(U.prev)}">‹</button><a class="tbtn tom" href="${esc(D.map)}">${esc(U.tomap)}</a><button type="button" class="tnv tnx" aria-label="${esc(U.next)}" title="${esc(U.next)}">›</button></div></div></div>`;
- document.body.appendChild(R);sh=q('.tsh');rows=q('.trows');cc=q('.tcc');
+ document.body.appendChild(R);sh=q('.tsh');rows=q('.trows');cc=q('.tcc');cw=q('.tcw');
  q('.tbd').onclick=close;R.querySelectorAll('.tx').forEach(b=>b.onclick=close);q('.tbk').onclick=toList;
- q('.tpv').onclick=()=>step(-1);q('.tnx').onclick=()=>step(1);
+ q('.tom').addEventListener('click',()=>{if(mv)finish()});q('.tpv').onclick=()=>slide(-1);q('.tnx').onclick=()=>slide(1);
  rows.onclick=e=>{const b=e.target.closest('.trow');if(!b)return;ltop=rows.scrollTop;history.pushState({wcTop:(hs().wcTop||0)+1,wcList:1},'',frag(+b.dataset.i));sync(1)};
  R.addEventListener('keydown',e=>{if(e.key==='Escape'){e.preventDefault();close()}
-  else if(cur>=0&&(e.key==='ArrowLeft'||e.key==='ArrowRight')&&!e.target.closest('input,textarea,select')){step(e.key==='ArrowLeft'?-1:1)}
+  else if(cur>=0&&(e.key==='ArrowLeft'||e.key==='ArrowRight')&&!e.target.closest('input,textarea,select')){slide(e.key==='ArrowLeft'?-1:1)}
   else if(e.key==='Tab'){const f=[...sh.querySelectorAll('button,a[href]')].filter(x=>!x.disabled&&x.offsetParent);if(!f.length)return;const a=document.activeElement,i=f.indexOf(a);
    if(e.shiftKey&&i<=0){e.preventDefault();f[f.length-1].focus()}else if(!e.shiftKey&&(i<0||i===f.length-1)){e.preventDefault();f[0].focus()}}});
  // drag the top of the sheet down to close; swipe the card sideways for previous/next
@@ -64,19 +64,41 @@ function build(){R=document.createElement('div');R.className='tops';R.id='tsheet
   el.addEventListener('touchmove',e=>{if(y0==null)return;dy=Math.max(0,e.touches[0].clientY-y0);sh.style.transform=`translateY(${dy}px)`},{passive:true});
   const end=()=>{if(y0==null)return;y0=null;sh.style.transition='';if(dy>90)close();else sh.style.transform=''};el.addEventListener('touchend',end);el.addEventListener('touchcancel',end)};
  drag(q('.tgr'));R.querySelectorAll('.thd').forEach(drag);
- let sx=null,sy=0;cc.addEventListener('touchstart',e=>{sx=e.touches.length===1?e.touches[0].clientX:null;sy=e.touches[0].clientY},{passive:true});
- cc.addEventListener('touchend',e=>{if(sx==null)return;const t=e.changedTouches[0],dx=t.clientX-sx,d2=t.clientY-sy;sx=null;if(Math.abs(dx)>60&&Math.abs(dx)>2*Math.abs(d2))step(dx<0?1:-1)},{passive:true})}
+ // swipe: the card follows the finger with its neighbour next to it (carousel, Kaj 2026-12-22); first/last card only give a little
+ let sx=null,sy=0,x0=0,t0=0,ax=0;
+ cw.addEventListener('touchstart',e=>{if(e.touches.length!==1){if(ax===1&&mv)settle(0);sx=null;ax=0;return}if(mv)finish();sx=x0=e.touches[0].clientX;sy=e.touches[0].clientY;t0=e.timeStamp;ax=0},{passive:true});
+ cw.addEventListener('touchmove',e=>{if(sx==null)return;const t=e.touches[0],dx=t.clientX-sx,dy=t.clientY-sy;
+  if(!ax){if(Math.abs(dx)<8&&Math.abs(dy)<8)return;ax=Math.abs(dx)>Math.abs(dy)*1.2?1:2;if(ax===1){sx=t.clientX;mv={k:0,el:null,x:0};return}}
+  if(ax===1&&mv)place(t.clientX-sx)},{passive:true});
+ const up=e=>{if(sx==null)return;const c=e.changedTouches[0],v=(c.clientX-x0)/Math.max(1,e.timeStamp-t0),a=ax;sx=null;ax=0;if(a!==1||!mv)return;
+  const x=mv.x,go=e.type==='touchend'&&mv.el&&(Math.abs(x)>cw.clientWidth*.3||(Math.abs(x)>30&&Math.abs(v)>.4&&v*x>0));settle(go?mv.k:0)};
+ cw.addEventListener('touchend',up);cw.addEventListener('touchcancel',up)}
+function pane(i){const d=document.createElement('div');d.className='tcc hc';d.innerHTML=WCCard.html(H[i],O);WCCard.bind(d,H[i],O);return d}
+const shift=(el,x)=>{if(el)el.style.transform=x?`translateX(${x}px)`:''};
+// x = how far the card is dragged; brings in the neighbour on that side
+function place(x){const W=cw.clientWidth,k=x<0?1:x>0?-1:mv.k,i=cur+k;
+ if(k!==mv.k){if(mv.el)mv.el.remove();mv.el=null;mv.k=k;if(k&&i>=0&&i<N){mv.el=pane(i);mv.el.inert=true;cw.appendChild(mv.el)}}
+ mv.x=x=mv.el?Math.max(-W,Math.min(W,x)):x*.25;shift(cc,x);shift(mv.el,x+mv.k*W)}
+// slide on to the neighbour (k = ±1) or back (0), then make it the card
+function settle(k){const W=cw.clientWidth,m=mv;m.go=k;if(still()){finish();return}if(k)bar(cur+k);
+ for(const el of[cc,m.el])if(el)el.style.transition='transform .22s ease-out';cw.getBoundingClientRect();shift(cc,-k*W);shift(m.el,(m.k-k)*W);m.t=setTimeout(finish,240)}
+function finish(){const m=mv;if(!m)return;mv=null;clearTimeout(m.t);cc.style.transition=cc.style.transform='';
+ if(m.go&&m.el){const old=cc;m.el.style.transition=m.el.style.transform='';m.el.inert=false;pre=cc=m.el;old.remove();step(m.go);pre=null}else if(m.el)m.el.remove()}
+function slide(k){if(mv)finish();if(cur<0||cur+k<0||cur+k>=N)return;if(still()){step(k);return}mv={k:0,el:null,x:0};place(-k);shift(cc,0);shift(mv.el,k*cw.clientWidth);settle(k)}
 function want(){const m=location.hash.match(/^#hl(?:-(.+))?$/);if(!m)return null;if(!m[1])return -1;let id=m[1];try{id=decodeURIComponent(id)}catch(e){}return H.findIndex(h=>h.id===id)}
-function showList(){cur=-1;q('.tc').hidden=true;q('.tl').hidden=false;R.classList.remove('card');sh.setAttribute('aria-labelledby','tst');
+function drop(){if(mv){if(mv.go)last=cur+mv.go;mv.go=0;finish()}}
+function showList(){drop();cur=-1;q('.tc').hidden=true;q('.tl').hidden=false;R.classList.remove('card');sh.setAttribute('aria-labelledby','tst');
  rows.querySelectorAll('.trow').forEach((b,i)=>b.classList.toggle('cur',i===last));const r=last>=0&&rows.children[last];
  rows.scrollTop=ltop!=null?ltop:r?Math.max(0,r.offsetTop-(rows.clientHeight-r.offsetHeight)/2):0}
-function showCard(i){const h=H[i];cur=last=i;q('.tl').hidden=true;q('.tc').hidden=false;R.classList.add('card');
- cc.innerHTML=WCCard.html(h,O);WCCard.bind(cc,h,O);cc.scrollTop=0;cc.querySelector('h2').id='tch';sh.setAttribute('aria-labelledby','tch');
- q('.tof').textContent=U.of.replace('{i}',i+1).replace('{n}',N);q('.tpv').disabled=i===0;q('.tnx').disabled=i===N-1;q('.tom').href=D.map+frag(i)}
+function bar(i){q('.tof').textContent=U.of.replace('{i}',i+1).replace('{n}',N);q('.tpv').disabled=i===0;q('.tnx').disabled=i===N-1;q('.tom').href=D.map+frag(i)}
+function showCard(i){const h=H[i];if(!pre)drop();cur=last=i;q('.tl').hidden=true;q('.tc').hidden=false;R.classList.add('card');
+ if(!pre){cc.innerHTML=WCCard.html(h,O);WCCard.bind(cc,h,O)}cc.scrollTop=0;cc.querySelector('h2').id='tch';sh.setAttribute('aria-labelledby','tch');
+ bar(i);
+ for(const j of[i+1,i-1])if(H[j]&&H[j].image)new Image().src=H[j].image.local}   // neighbours' photos ready for the swipe
 function focusIn(){const a=document.activeElement;if(cur<0){const r=last>=0&&rows.querySelector('.cur');(r||q('#tst')).focus({preventScroll:!!r&&ltop!=null})}
  else if(!(a&&a.classList.contains('tnv')&&!a.disabled&&sh.contains(a)))cc.querySelector('h2').focus({preventScroll:true})}
 function sync(anim){const w=want(),key=w==null?null:location.hash;if(key===seen&&open===(w!=null))return;seen=key;WCCard.stop();
- if(w==null){if(!open)return;open=false;sh.style.transform='';R.classList.remove('on');
+ if(w==null){if(!open)return;open=false;drop();sh.style.transform='';R.classList.remove('on');
   const done=()=>{R.hidden=true;inert.forEach(el=>el.inert=false);inert=[];document.documentElement.style.overflow=document.documentElement.style.overscrollBehavior='';document.body.style.paddingRight='';ltop=null;tile.focus({preventScroll:true})};
   if(anim&&!still())tm=setTimeout(done,260);else done();return}
  clearTimeout(tm);if(!R)build();if(w<0)showList();else showCard(w);
