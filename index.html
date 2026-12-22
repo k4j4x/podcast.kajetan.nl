@@ -38,7 +38,7 @@ window.WC={lang:"en",alt:{"en": "/", "de": "/de/", "nl": "/nl/", "fr": "/fr/", "
 <form class="search" role="search" onsubmit="return false"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M16.5 16.5L21 21" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
 <input id="q" type="search" placeholder="Search a city…" aria-label="Search a city" autocomplete="off">
 <label class="lsel"><span class="vh">Language</span><select id="lang" aria-label="Language"><option value="">🌐 All</option><option value="en">English</option><option value="de">Deutsch</option><option value="nl">Nederlands</option><option value="fr">Français</option><option value="es">Español</option><option value="it">Italiano</option></select></label>
-<label class="lsel"><span class="vh">Country</span><select id="country" aria-label="Country"><option value="">All countries</option><option value="Belgium">Belgium</option><option value="Germany">Germany</option><option value="Netherlands">Netherlands</option></select></label>
+<label class="lsel"><span class="vh">Country</span><select id="country" aria-label="Country"><option value="">All countries</option><option value="Belgium">Belgium</option><option value="Germany">Germany</option><option value="Netherlands">Netherlands</option><option value="Poland">Poland</option></select></label>
 </form>
 <p class="maker">Made by Kajetan Studio · <a href="/about/">About this project</a></p>
 <h2 class="pick">Pick a city <small id="count"></small></h2>
@@ -101,6 +101,7 @@ window.WC={lang:"en",alt:{"en": "/", "de": "/de/", "nl": "/nl/", "fr": "/fr/", "
 <li><a href="/netherlands/enschede/"><span class="pic"><img src="/city-art/1528181808.jpg" alt="Drawing of Enschede" loading="lazy" width="300" height="300"></span><b>Enschede</b></a></li>
 <li><a href="/belgium/eupen/"><span class="pic"><img src="/city-art/1056584006.jpg" alt="Drawing of Eupen" loading="lazy" width="300" height="300"></span><b>Eupen</b></a></li>
 <li><a href="/netherlands/franeker/"><span class="pic"><img src="/city-art/1528890881.jpg" alt="Drawing of Franeker" loading="lazy" width="300" height="300"></span><b>Franeker</b></a></li>
+<li><a href="/poland/gdynia/"><span class="pic"><span class="ini" style="background:#c4502f">G</span></span><b>Gdynia</b></a></li>
 <li><a href="/belgium/geraardsbergen/"><span class="pic"><img src="/city-art/1056572611.jpg" alt="Drawing of Geraardsbergen" loading="lazy" width="300" height="300"></span><b>Geraardsbergen</b></a></li>
 <li><a href="/belgium/ghent/"><span class="pic"><img src="/city-art/1056062897.jpg" alt="Drawing of Ghent" loading="lazy" width="300" height="300"></span><b>Ghent</b></a></li>
 <li><a href="/netherlands/giethoorn/"><span class="pic"><img src="/city-art/1528999905.jpg" alt="Drawing of Giethoorn" loading="lazy" width="300" height="300"></span><b>Giethoorn</b></a></li>
@@ -125,12 +126,12 @@ window.WC={lang:"en",alt:{"en": "/", "de": "/de/", "nl": "/nl/", "fr": "/fr/", "
 <li><a href="/belgium/huy/"><span class="pic"><img src="/city-art/1056597064.jpg" alt="Drawing of Huy" loading="lazy" width="300" height="300"></span><b>Huy</b></a></li>
 <li><a href="/netherlands/kaatsheuvel/"><span class="pic"><img src="/city-art/1528956627.jpg" alt="Drawing of Kaatsheuvel" loading="lazy" width="300" height="300"></span><b>Kaatsheuvel</b></a></li>
 <li><a href="/netherlands/kampen/"><span class="pic"><img src="/city-art/1528270646.jpg" alt="Drawing of Kampen" loading="lazy" width="300" height="300"></span><b>Kampen</b></a></li>
-<li><a href="/netherlands/kerkrade/"><span class="pic"><span class="ini" style="background:#c4502f">K</span></span><b>Kerkrade</b></a></li>
+<li><a href="/netherlands/kerkrade/"><span class="pic"><span class="ini" style="background:#3d4f6b">K</span></span><b>Kerkrade</b></a></li>
 <li><a href="/netherlands/kinderdijk/"><span class="pic"><img src="/city-art/1528999902.jpg" alt="Drawing of Kinderdijk" loading="lazy" width="300" height="300"></span><b>Kinderdijk</b></a></li>
 <li><a href="/belgium/knokke-heist/"><span class="pic"><img src="/city-art/1056022450.jpg" alt="Drawing of Knokke-Heist" loading="lazy" width="300" height="300"></span><b>Knokke-Heist</b></a></li>
 <li><a href="/belgium/koksijde/"><span class="pic"><img src="/city-art/1056544281.jpg" alt="Drawing of Koksijde" loading="lazy" width="300" height="300"></span><b>Koksijde</b></a></li>
 <li><a href="/belgium/kortrijk/"><span class="pic"><img src="/city-art/1056702614.jpg" alt="Drawing of Kortrijk" loading="lazy" width="300" height="300"></span><b>Kortrijk</b></a></li>
-<li><a href="/germany/krefeld/"><span class="pic"><span class="ini" style="background:#2f6f6a">K</span></span><b>Krefeld</b></a></li>
+<li><a href="/germany/krefeld/"><span class="pic"><span class="ini" style="background:#c4502f">K</span></span><b>Krefeld</b></a></li>
 <li><a href="/belgium/la-roche-en-ardenne/"><span class="pic"><img src="/city-art/1528999919.jpg" alt="Drawing of La Roche-en-Ardenne" loading="lazy" width="300" height="300"></span><b>La Roche-en-Ardenne</b></a></li>
 <li><a href="/netherlands/leeuwarden/"><span class="pic"><img src="/city-art/1528992603.jpg" alt="Drawing of Leeuwarden" loading="lazy" width="300" height="300"></span><b>Leeuwarden</b></a></li>
 <li><a href="/netherlands/leiden/"><span class="pic"><img src="/city-art/1528966223.jpg" alt="Drawing of Leiden" loading="lazy" width="300" height="300"></span><b>Leiden</b></a></li>
@@ -147,11 +148,11 @@ window.WC={lang:"en",alt:{"en": "/", "de": "/de/", "nl": "/nl/", "fr": "/fr/", "
 <li><a href="/belgium/mechelen/"><span class="pic"><img src="/city-art/1056687706.jpg" alt="Drawing of Mechelen" loading="lazy" width="300" height="300"></span><b>Mechelen</b></a></li>
 <li><a href="/netherlands/middelburg/"><span class="pic"><img src="/city-art/1528241984.jpg" alt="Drawing of Middelburg" loading="lazy" width="300" height="300"></span><b>Middelburg</b></a></li>
 <li><a href="/belgium/mons/"><span class="pic"><img src="/city-art/1056836704.jpg" alt="Drawing of Mons" loading="lazy" width="300" height="300"></span><b>Mons (Belgium)</b></a></li>
-<li><a href="/germany/monschau/"><span class="pic"><span class="ini" style="background:#d98a2b">M</span></span><b>Monschau</b></a></li>
+<li><a href="/germany/monschau/"><span class="pic"><span class="ini" style="background:#2f6f6a">M</span></span><b>Monschau</b></a></li>
 <li><a href="/belgium/morlanwelz/"><span class="pic"><img src="/city-art/1056514399.jpg" alt="Drawing of Morlanwelz" loading="lazy" width="300" height="300"></span><b>Morlanwelz</b></a></li>
 <li><a href="/netherlands/muiden/"><span class="pic"><img src="/city-art/1528999912.jpg" alt="Drawing of Muiden" loading="lazy" width="300" height="300"></span><b>Muiden</b></a></li>
-<li><a href="/germany/monchengladbach/"><span class="pic"><span class="ini" style="background:#3d4f6b">M</span></span><b>Mönchengladbach</b></a></li>
-<li><a href="/germany/munster/"><span class="pic"><span class="ini" style="background:#e2683c">M</span></span><b>Münster</b></a></li>
+<li><a href="/germany/monchengladbach/"><span class="pic"><span class="ini" style="background:#e2683c">M</span></span><b>Mönchengladbach</b></a></li>
+<li><a href="/germany/munster/"><span class="pic"><span class="ini" style="background:#1f5554">M</span></span><b>Münster</b></a></li>
 <li><a href="/netherlands/naarden/"><span class="pic"><img src="/city-art/1528999907.jpg" alt="Drawing of Naarden" loading="lazy" width="300" height="300"></span><b>Naarden</b></a></li>
 <li><a href="/belgium/namur/"><span class="pic"><img src="/city-art/1056954156.jpg" alt="Drawing of Namur" loading="lazy" width="300" height="300"></span><b>Namur</b></a></li>
 <li><a href="/belgium/nieuwpoort/"><span class="pic"><img src="/city-art/1056198212.jpg" alt="Drawing of Nieuwpoort" loading="lazy" width="300" height="300"></span><b>Nieuwpoort</b></a></li>
@@ -162,7 +163,7 @@ window.WC={lang:"en",alt:{"en": "/", "de": "/de/", "nl": "/nl/", "fr": "/fr/", "
 <li><a href="/belgium/ostend/"><span class="pic"><img src="/city-art/1056454956.jpg" alt="Drawing of Ostend" loading="lazy" width="300" height="300"></span><b>Ostend</b></a></li>
 <li><a href="/belgium/oudenaarde/"><span class="pic"><img src="/city-art/1056780523.jpg" alt="Drawing of Oudenaarde" loading="lazy" width="300" height="300"></span><b>Oudenaarde</b></a></li>
 <li><a href="/netherlands/oudewater/"><span class="pic"><img src="/city-art/1528852092.jpg" alt="Drawing of Oudewater" loading="lazy" width="300" height="300"></span><b>Oudewater</b></a></li>
-<li><a href="/germany/papenburg/"><span class="pic"><span class="ini" style="background:#3d4f6b">P</span></span><b>Papenburg</b></a></li>
+<li><a href="/germany/papenburg/"><span class="pic"><span class="ini" style="background:#e2683c">P</span></span><b>Papenburg</b></a></li>
 <li><a href="/belgium/poperinge/"><span class="pic"><img src="/city-art/1056648990.jpg" alt="Drawing of Poperinge" loading="lazy" width="300" height="300"></span><b>Poperinge</b></a></li>
 <li><a href="/belgium/rochefort/"><span class="pic"><img src="/city-art/1056032806.jpg" alt="Drawing of Rochefort" loading="lazy" width="300" height="300"></span><b>Rochefort</b></a></li>
 <li><a href="/netherlands/roermond/"><span class="pic"><img src="/city-art/1528173066.jpg" alt="Drawing of Roermond" loading="lazy" width="300" height="300"></span><b>Roermond</b></a></li>
