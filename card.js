@@ -32,5 +32,5 @@ function html(h,o){const L=o.L,u=o.u,c=o.cats[h.category]||o.cats.landmark,name=
  if(ep){const sp=o.spotify&&(typeof o.spotify==='string'?o.spotify:o.spotify[L]);s+=sp?`<a class="ib" href="${url(sp)}" target="_blank" rel="noopener"${lab(u.spot)}>${IC.spot}</a>`:`<a class="ib" href="${url(o.listen)}"${lab(u.listen)}>${IC.hp}</a>`}
  return s+'</div>'}
 function bind(root,h,o){const b=root.querySelector('.rd');if(b)b.onclick=()=>speak(nm(h,o.L)+'. '+tx(h,o.L),b,o)}
-window.WCCard={html,bind,stop,esc};
+window.WCCard={html,bind,stop,esc,IC};
 })();

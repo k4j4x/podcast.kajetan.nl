@@ -32,14 +32,15 @@ function html(h,o){const L=o.L,u=o.u,c=o.cats[h.category]||o.cats.landmark,name=
  if(ep){const sp=o.spotify&&(typeof o.spotify==='string'?o.spotify:o.spotify[L]);s+=sp?`<a class="ib" href="${url(sp)}" target="_blank" rel="noopener"${lab(u.spot)}>${IC.spot}</a>`:`<a class="ib" href="${url(o.listen)}"${lab(u.listen)}>${IC.hp}</a>`}
  return s+'</div>'}
 function bind(root,h,o){const b=root.querySelector('.rd');if(b)b.onclick=()=>speak(nm(h,o.L)+'. '+tx(h,o.L),b,o)}
-window.WCCard={html,bind,stop,esc};
+window.WCCard={html,bind,stop,esc,IC};
 })();
 (()=>{
 const de=document.getElementById('topd'),tile=document.getElementById('toptile');if(!de||!tile||!window.WCCard||!history.pushState)return;
 let D;try{D=JSON.parse(de.textContent)}catch(e){return}
-const H=D.h,U=D.ui,L=D.lang,N=H.length,esc=WCCard.esc,O={L,u:U,cats:D.cats,speech:D.speech,spotify:D.spotify,listen:D.pod};
+const H=D.h,U=D.ui,L=D.lang,esc=WCCard.esc,O={L,u:U,cats:D.cats,speech:D.speech,spotify:D.spotify,listen:D.pod};
 const sn=h=>(h.names[L]||h.names.en||'').replace(/\s*\([^)]*\)$/,''),tx=h=>(h.texts&&(h.texts[L]||h.texts.en))||'';
-const frag=i=>'#hl-'+encodeURIComponent(H[i].id),hs=()=>history.state||{},q=s=>R.querySelector(s);
+const TOPC={S:H,pre:'#hl-',back:'#hl',lab:U.label};let C=TOPC,WP=null,TW,DR,after=null;
+const frag=i=>C.pre+encodeURIComponent(C.S[i].id),ours=()=>/^#(hl|walk|w[cm]-)/.test(location.hash),hs=()=>history.state||{},q=s=>R.querySelector(s);
 const still=()=>matchMedia('(prefers-reduced-motion:reduce)').matches;
 let R=null,sh,rows,cc,cw,pre=null,mv=null,open=false,cur=-1,last=-1,ltop=null,closing=false,inert=[],tm=0,seen=null;
 const pic=h=>{const c=D.cats[h.category]||D.cats.landmark;return h.mini?`<img src="${esc(h.mini)}" alt="" width="56" height="56" loading="lazy">`:`<i style="background:${esc(c[0])}">${esc(c[1])}</i>`};
@@ -47,20 +48,22 @@ function build(){R=document.createElement('div');R.className='tops';R.id='tsheet
  R.innerHTML=`<div class="tbd"></div><div class="tsh" role="dialog" aria-modal="true" aria-labelledby="tst" tabindex="-1"><div class="tgr" aria-hidden="true"></div>
 <div class="tv tl"><div class="thd"><div><h2 id="tst" tabindex="-1">${esc(U.label)}</h2><p>${esc(D.city)}</p></div><button type="button" class="tx" aria-label="${esc(U.close)}" title="${esc(U.close)}">✕</button></div>
 <ol class="trows">${H.map((h,i)=>`<li><button type="button" class="trow" data-i="${i}"><span class="tn">${i+1}</span>${pic(h)}<span class="tw"><b>${esc(sn(h))}</b><small>${esc(tx(h))}</small></span><span class="ar" aria-hidden="true">›</span></button></li>`).join('')}</ol>
-<div class="tft"><a class="tbtn" href="${esc(D.map)}#hl">${esc(U.allmap.replace('{n}',N))}</a></div></div>
+<div class="tft"><a class="tbtn" href="${esc(D.map)}#hl">${esc(U.onmap)}</a><button type="button" class="tbtn tpl">${esc(U.plan)}</button></div></div>
+<div class="tv twv" hidden></div>
 <div class="tv tc" hidden><div class="thd"><button type="button" class="tbk">‹ ${esc(U.label)}</button><span class="tof" aria-live="polite"></span><button type="button" class="tx" aria-label="${esc(U.close)}" title="${esc(U.close)}">✕</button></div>
 <div class="tcw"><div class="tcc hc"></div></div>
-<div class="tft"><button type="button" class="tnv tpv" aria-label="${esc(U.prev)}" title="${esc(U.prev)}">‹</button><a class="tbtn tom" href="${esc(D.map)}">${esc(U.tomap)}</a><button type="button" class="tnv tnx" aria-label="${esc(U.next)}" title="${esc(U.next)}">›</button></div></div></div>`;
- document.body.appendChild(R);sh=q('.tsh');rows=q('.trows');cc=q('.tcc');cw=q('.tcw');
- q('.tbd').onclick=close;R.querySelectorAll('.tx').forEach(b=>b.onclick=close);q('.tbk').onclick=toList;
+<div class="tft"><button type="button" class="tnv tpv" aria-label="${esc(U.prev)}" title="${esc(U.prev)}">‹</button><a class="tbtn tom" href="${esc(D.map)}">${esc(U.tomap)}</a><button type="button" class="twk" hidden></button><button type="button" class="tnv tnx" aria-label="${esc(U.next)}" title="${esc(U.next)}">›</button></div></div></div>`;
+ document.body.appendChild(R);sh=q('.tsh');rows=q('.trows');cc=q('.tcc');cw=q('.tcw');TW=q('.twv');
+ q('.tbd').onclick=close;R.querySelectorAll('.tx').forEach(b=>b.onclick=close);q('.tc .tbk').onclick=()=>go(C.back);q('.twk').onclick=()=>{C.tap(C.S[cur]);C.mid(q('.twk'),C.S[cur])};
+ q('.tpl').onclick=()=>{ltop=rows.scrollTop;push('#walk',1);try{if(JSON.parse(localStorage.getItem('wc-walk-'+D.cid)).made)push('#walk-my',1)}catch(e){}sync(1)};
  q('.tom').addEventListener('click',()=>{if(mv)finish()});q('.tpv').onclick=()=>slide(-1);q('.tnx').onclick=()=>slide(1);
- rows.onclick=e=>{const b=e.target.closest('.trow');if(!b)return;ltop=rows.scrollTop;history.pushState({wcTop:(hs().wcTop||0)+1,wcList:1},'',frag(+b.dataset.i));sync(1)};
+ rows.onclick=e=>{const b=e.target.closest('.trow');if(!b)return;ltop=rows.scrollTop;C=TOPC;history.pushState({wcTop:(hs().wcTop||0)+1,wcList:1,wcPrev:'#hl'},'',frag(+b.dataset.i));sync(1)};
  R.addEventListener('keydown',e=>{if(e.key==='Escape'){e.preventDefault();close()}
   else if(cur>=0&&(e.key==='ArrowLeft'||e.key==='ArrowRight')&&!e.target.closest('input,textarea,select')){slide(e.key==='ArrowLeft'?-1:1)}
   else if(e.key==='Tab'){const f=[...sh.querySelectorAll('button,a[href]')].filter(x=>!x.disabled&&x.offsetParent);if(!f.length)return;const a=document.activeElement,i=f.indexOf(a);
    if(e.shiftKey&&i<=0){e.preventDefault();f[f.length-1].focus()}else if(!e.shiftKey&&(i<0||i===f.length-1)){e.preventDefault();f[0].focus()}}});
  // drag the top of the sheet down to close; swipe the card sideways for previous/next
- let y0=null,dy=0;const drag=el=>{el.addEventListener('touchstart',e=>{if(e.touches.length===1&&!e.target.closest('button')){y0=e.touches[0].clientY;dy=0;sh.style.transition='none'}},{passive:true});
+ let y0=null,dy=0;const drag=DR=el=>{el.addEventListener('touchstart',e=>{if(e.touches.length===1&&!e.target.closest('button')){y0=e.touches[0].clientY;dy=0;sh.style.transition='none'}},{passive:true});
   el.addEventListener('touchmove',e=>{if(y0==null)return;dy=Math.max(0,e.touches[0].clientY-y0);sh.style.transform=`translateY(${dy}px)`},{passive:true});
   const end=()=>{if(y0==null)return;y0=null;sh.style.transition='';if(dy>90)close();else sh.style.transform=''};el.addEventListener('touchend',end);el.addEventListener('touchcancel',end)};
  drag(q('.tgr'));R.querySelectorAll('.thd').forEach(drag);
@@ -73,47 +76,58 @@ function build(){R=document.createElement('div');R.className='tops';R.id='tsheet
  const up=e=>{if(sx==null)return;const c=e.changedTouches[0],v=(c.clientX-x0)/Math.max(1,e.timeStamp-t0),a=ax;sx=null;ax=0;if(a!==1||!mv)return;
   const x=mv.x,go=e.type==='touchend'&&mv.el&&(Math.abs(x)>cw.clientWidth*.3||(Math.abs(x)>30&&Math.abs(v)>.4&&v*x>0));settle(go?mv.k:0)};
  cw.addEventListener('touchend',up);cw.addEventListener('touchcancel',up)}
-function pane(i){const d=document.createElement('div');d.className='tcc hc';d.innerHTML=WCCard.html(H[i],O);WCCard.bind(d,H[i],O);return d}
+function pane(i){const d=document.createElement('div');d.className='tcc hc';d.innerHTML=WCCard.html(C.S[i],O);WCCard.bind(d,C.S[i],O);return d}
 const shift=(el,x)=>{if(el)el.style.transform=x?`translateX(${x}px)`:''};
 // x = how far the card is dragged; brings in the neighbour on that side
 function place(x){const W=cw.clientWidth,k=x<0?1:x>0?-1:mv.k,i=cur+k;
- if(k!==mv.k){if(mv.el)mv.el.remove();mv.el=null;mv.k=k;if(k&&i>=0&&i<N){mv.el=pane(i);mv.el.inert=true;cw.appendChild(mv.el)}}
+ if(k!==mv.k){if(mv.el)mv.el.remove();mv.el=null;mv.k=k;if(k&&i>=0&&i<C.S.length){mv.el=pane(i);mv.el.inert=true;cw.appendChild(mv.el)}}
  mv.x=x=mv.el?Math.max(-W,Math.min(W,x)):x*.25;shift(cc,x);shift(mv.el,x+mv.k*W)}
 // slide on to the neighbour (k = ±1) or back (0), then make it the card
 function settle(k){const W=cw.clientWidth,m=mv;m.go=k;if(still()){finish();return}if(k)bar(cur+k);
  for(const el of[cc,m.el])if(el)el.style.transition='transform .22s ease-out';cw.getBoundingClientRect();shift(cc,-k*W);shift(m.el,(m.k-k)*W);m.t=setTimeout(finish,240)}
 function finish(){const m=mv;if(!m)return;mv=null;clearTimeout(m.t);cc.style.transition=cc.style.transform='';
  if(m.go&&m.el){const old=cc;m.el.style.transition=m.el.style.transform='';m.el.inert=false;pre=cc=m.el;old.remove();step(m.go);pre=null}else if(m.el)m.el.remove()}
-function slide(k){if(mv)finish();if(cur<0||cur+k<0||cur+k>=N)return;if(still()){step(k);return}mv={k:0,el:null,x:0};place(-k);shift(cc,0);shift(mv.el,k*cw.clientWidth);settle(k)}
+function slide(k){if(mv)finish();if(cur<0||cur+k<0||cur+k>=C.S.length)return;if(still()){step(k);return}mv={k:0,el:null,x:0};place(-k);shift(cc,0);shift(mv.el,k*cw.clientWidth);settle(k)}
 function want(){const m=location.hash.match(/^#hl(?:-(.+))?$/);if(!m)return null;if(!m[1])return -1;let id=m[1];try{id=decodeURIComponent(id)}catch(e){}return H.findIndex(h=>h.id===id)}
-function drop(){if(mv){if(mv.go)last=cur+mv.go;mv.go=0;finish()}}
-function showList(){drop();cur=-1;q('.tc').hidden=true;q('.tl').hidden=false;R.classList.remove('card');sh.setAttribute('aria-labelledby','tst');
+function drop(){if(mv){if(mv.go&&C===TOPC)last=cur+mv.go;mv.go=0;finish()}}
+function showList(){drop();cur=-1;q('.tc').hidden=TW.hidden=true;q('.tl').hidden=false;R.classList.remove('card');sh.setAttribute('aria-labelledby','tst');
  rows.querySelectorAll('.trow').forEach((b,i)=>b.classList.toggle('cur',i===last));const r=last>=0&&rows.children[last];
  rows.scrollTop=ltop!=null?ltop:r?Math.max(0,r.offsetTop-(rows.clientHeight-r.offsetHeight)/2):0}
-function bar(i){q('.tof').textContent=U.of.replace('{i}',i+1).replace('{n}',N);q('.tpv').disabled=i===0;q('.tnx').disabled=i===N-1;q('.tom').href=D.map+frag(i)}
-function showCard(i){const h=H[i];if(!pre)drop();cur=last=i;q('.tl').hidden=true;q('.tc').hidden=false;R.classList.add('card');
+function bar(i){const n=C.S.length,a=q('.tom'),m=q('.twk');q('.tof').textContent=U.of.replace('{i}',i+1).replace('{n}',n);q('.tpv').disabled=i===0;q('.tnx').disabled=i===n-1;
+ a.hidden=!!C.mid;m.hidden=!C.mid;if(C.mid)C.mid(m,C.S[i]);else a.href=D.map+frag(i)}
+function showCard(i){const h=C.S[i];if(!pre)drop();cur=i;if(C===TOPC)last=i;q('.tl').hidden=TW.hidden=true;q('.tc').hidden=false;R.classList.add('card');q('.tc .tbk').textContent='‹ '+C.lab;
  if(!pre){cc.innerHTML=WCCard.html(h,O);WCCard.bind(cc,h,O)}cc.scrollTop=0;cc.querySelector('h2').id='tch';sh.setAttribute('aria-labelledby','tch');
  bar(i);
- for(const j of[i+1,i-1])if(H[j]&&H[j].image)new Image().src=H[j].image.local}   // neighbours' photos ready for the swipe
-function focusIn(){const a=document.activeElement;if(cur<0){const r=last>=0&&rows.querySelector('.cur');(r||q('#tst')).focus({preventScroll:!!r&&ltop!=null})}
+ for(const j of[i+1,i-1])if(C.S[j]&&C.S[j].image)new Image().src=C.S[j].image.local}   // neighbours' photos ready for the swipe
+// the walk's views (wc_walk.py → /walk.js + /walk.css), fetched at the first use
+function showWalk(){drop();cur=-1;q('.tl').hidden=q('.tc').hidden=true;TW.hidden=false;R.classList.remove('card');sh.setAttribute('aria-labelledby','twt')}
+function lw(){if(lw.p)return;lw.p=1;let n=2;const ok=()=>{if(!--n){seen=null;sync(1)}},no=()=>{lw.p=0;if(ours()&&!/^#hl/.test(location.hash)){history.replaceState(history.state,'','#hl');sync(1)}};
+ const l=document.createElement('link');l.rel='stylesheet';l.href=D.wcss;l.onload=l.onerror=ok;const s=document.createElement('script');s.src=D.wjs;s.onload=ok;s.onerror=no;document.head.append(l,s)}
+const push=(f,quiet)=>{history.pushState({wcTop:(hs().wcTop||0)+1,wcPrev:location.hash},'',f);if(!quiet)sync(1)};
+// to a layer below: one step back when that is what lies under this one, else in place
+function go(f,then){if(hs().wcPrev===f||(f==='#hl'&&hs().wcList)){after=then;history.back()}else{history.replaceState(history.state,'',f);sync(1);if(then)then()}}
+function focusIn(){const a=document.activeElement;if(cur<0&&TW&&!TW.hidden){WP.focus();return}if(cur<0){const r=last>=0&&rows.querySelector('.cur');(r||q('#tst')).focus({preventScroll:!!r&&ltop!=null})}
  else if(!(a&&a.classList.contains('tnv')&&!a.disabled&&sh.contains(a)))cc.querySelector('h2').focus({preventScroll:true})}
-function sync(anim){const w=want(),key=w==null?null:location.hash;if(key===seen&&open===(w!=null))return;seen=key;WCCard.stop();
+function sync(anim){const wk=D.cid&&/^#(walk(-my|-start)?$|w[cm]-.)/.test(location.hash);let w=wk?-2:want();const key=w==null?null:location.hash;if(key===seen&&open===(w!=null))return;
+ if(wk){if(!window.WCWalk){lw();return}if(!R)build();if(!WP)WP=WCWalk.panel({D,H,tw:TW,go,push,close,drag:DR,pic,resync:()=>{seen=null;sync(0)}});
+  const r=WP.at(location.hash);if(r.then){r.then(()=>{seen=null;sync(anim)});return}if(r.card){C=r.card;w=C.i}seen=location.hash}else{seen=key;if(w!=null)C=TOPC}
+ WCCard.stop();
  if(w==null){if(!open)return;open=false;drop();sh.style.transform='';R.classList.remove('on');
   const done=()=>{R.hidden=true;inert.forEach(el=>el.inert=false);inert=[];document.documentElement.style.overflow=document.documentElement.style.overscrollBehavior='';document.body.style.paddingRight='';ltop=null;tile.focus({preventScroll:true})};
   if(anim&&!still())tm=setTimeout(done,260);else done();return}
- clearTimeout(tm);if(!R)build();if(w<0)showList();else showCard(w);
+ clearTimeout(tm);if(!R)build();if(w===-2)showWalk();else if(w<0)showList();else showCard(w);
  if(!open){open=true;R.hidden=false;const sw=innerWidth-document.documentElement.clientWidth;
   for(const el of document.body.children)if(el!==R&&!el.inert&&el.tagName!=='SCRIPT'){el.inert=true;inert.push(el)}
   document.documentElement.style.overflow='hidden';document.documentElement.style.overscrollBehavior='none';if(sw>0)document.body.style.paddingRight=sw+'px';
-  if(w<0)showList();   // scroll place needs the sheet laid out
+  if(w===-1)showList();   // scroll place needs the sheet laid out
   if(anim&&!still()){sh.getBoundingClientRect();requestAnimationFrame(()=>R.classList.add('on'))}else R.classList.add('on')}
  focusIn()}
 function close(){const d=hs().wcTop||0;if(d>0){closing=true;history.go(-d)}else{history.replaceState(null,'',location.pathname+location.search);sync(1)}}
-function toList(){if(hs().wcList)history.back();else{history.replaceState({wcTop:hs().wcTop||0},'','#hl');sync(1)}}
-function step(k){const i=cur+k;if(cur<0||i<0||i>=N)return;history.replaceState(history.state,'',frag(i));sync(1)}
+function step(k){const i=cur+k;if(cur<0||i<0||i>=C.S.length)return;history.replaceState(history.state,'',frag(i));sync(1)}
 tile.setAttribute('aria-haspopup','dialog');
 tile.addEventListener('click',e=>{if(e.button||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;e.preventDefault();ltop=null;last=-1;history.pushState({wcTop:1},'','#hl');sync(1)});
-addEventListener('popstate',()=>{if(closing){closing=false;if(want()!=null)history.replaceState(null,'',location.pathname+location.search)}sync(1)});
-addEventListener('hashchange',()=>sync(1));addEventListener('pageshow',e=>{if(e.persisted)sync(0)});addEventListener('pagehide',()=>WCCard.stop());
+addEventListener('popstate',()=>{if(closing){closing=false;if(ours())history.replaceState(null,'',location.pathname+location.search)}sync(1);if(after){const f=after;after=null;f()}});
+addEventListener('hashchange',()=>sync(1));addEventListener('pageshow',e=>{if(e.persisted){if(WP)seen=null;sync(0)}});
+addEventListener('storage',e=>{if(WP&&open&&e.key==='wc-walk-'+D.cid){seen=null;sync(0)}});addEventListener('pagehide',()=>WCCard.stop());
 sync(0);
 })();
