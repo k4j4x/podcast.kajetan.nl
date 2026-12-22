@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-es-3000.jpg"/>
-    <lastBuildDate>Tue, 22 Dec 2026 05:31:23 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 06:01:34 +0000</lastBuildDate>
+    <item>
+      <title>Krefeld: guía de viaje e historia | De la seda a las villas Bauhaus</title>
+      <link>https://wanderingcities.com/es/germany/krefeld/</link>
+      <description>Krefeld, en Alemania, guarda en la Casa de la Cultura de la Seda telares Jacquard de más de 100 años que siguen funcionando con tarjetas perforadas de cartón. En 1683, trece familias de cuáqueros y menonitas viajaron en el barco Concord, invitadas por William Penn, y fundaron Germantown, hoy parte de Philadelphia. Escucha el episodio completo para más historias y consejos sobre qué ver.
+
+Otros idiomas y más sobre Krefeld: https://wanderingcities.com/es/germany/krefeld/
+
+Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de turismo, patrimonio y museos. La conversación y las voces están generadas por IA.</description>
+      <itunes:summary>Krefeld, en Alemania, guarda en la Casa de la Cultura de la Seda telares Jacquard de más de 100 años que siguen funcionando con tarjetas perforadas de cartón. En 1683, trece familias de cuáqueros y menonitas viajaron en el barco Concord, invitadas por William Penn, y fundaron Germantown, hoy parte de Philadelphia. Escucha el episodio completo para más historias y consejos sobre qué ver.
+
+Otros idiomas y más sobre Krefeld: https://wanderingcities.com/es/germany/krefeld/
+
+Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de turismo, patrimonio y museos. La conversación y las voces están generadas por IA.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/es/es-krefeld-1276149829-v1.mp3" length="23404422" type="audio/mpeg"/>
+      <guid isPermaLink="false">3286baff-dc17-553e-ba68-ad94a63f5e80</guid>
+      <pubDate>Tue, 22 Dec 2026 06:00:52 +0000</pubDate>
+      <itunes:duration>00:24:15</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Monschau: guía de viaje e historia | Cómo un imperio textil quedó intacto</title>
       <link>https://wanderingcities.com/es/germany/monschau/</link>
