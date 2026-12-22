@@ -22,6 +22,7 @@ Currently 174 cities, 1025 episodes, 166 city maps. Each city has:
 - Belgium: [Phrases](https://wanderingcities.com/belgium/phrases/), [Customs](https://wanderingcities.com/belgium/customs/), [Food](https://wanderingcities.com/belgium/food/)
 - Germany: [Phrases](https://wanderingcities.com/germany/phrases/), [Customs](https://wanderingcities.com/germany/customs/), [Food](https://wanderingcities.com/germany/food/)
 - Netherlands: [Phrases](https://wanderingcities.com/netherlands/phrases/), [Customs](https://wanderingcities.com/netherlands/customs/), [Food](https://wanderingcities.com/netherlands/food/)
+- Poland: [Phrases](https://wanderingcities.com/poland/phrases/), [Customs](https://wanderingcities.com/poland/customs/), [Food](https://wanderingcities.com/poland/food/)
 
 ## Podcast feeds (RSS)
 
