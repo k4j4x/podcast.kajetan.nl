@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-it-3000.jpg"/>
-    <lastBuildDate>Tue, 22 Dec 2026 06:01:34 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 06:31:33 +0000</lastBuildDate>
+    <item>
+      <title>Krefeld: guida di viaggio e storia | Dalla seta alle ville del Bauhaus</title>
+      <link>https://wanderingcities.com/it/germany/krefeld/</link>
+      <description>Krefeld, in Germania, conserva in un'ex fabbrica di paramenti sacri antichi telai Jacquard ancora funzionanti, guidati da schede perforate di cartone e tenuti in vita da volontari. Nel 1828, dopo un taglio dei salari del 15%, circa 2000 tessitori si ribellarono e la cavalleria prussiana represse la rivolta. Ascolta l'episodio completo per altre storie e consigli su cosa vedere.
+
+Altre lingue e altro su Krefeld: https://wanderingcities.com/it/germany/krefeld/
+
+Fonti, tra le altre: Wikipedia e Wikivoyage (CC BY-SA 4.0) e siti ufficiali di turismo, patrimonio e musei. La conversazione e le voci sono generate dall'IA.</description>
+      <itunes:summary>Krefeld, in Germania, conserva in un'ex fabbrica di paramenti sacri antichi telai Jacquard ancora funzionanti, guidati da schede perforate di cartone e tenuti in vita da volontari. Nel 1828, dopo un taglio dei salari del 15%, circa 2000 tessitori si ribellarono e la cavalleria prussiana represse la rivolta. Ascolta l'episodio completo per altre storie e consigli su cosa vedere.
+
+Altre lingue e altro su Krefeld: https://wanderingcities.com/it/germany/krefeld/
+
+Fonti, tra le altre: Wikipedia e Wikivoyage (CC BY-SA 4.0) e siti ufficiali di turismo, patrimonio e musei. La conversazione e le voci sono generate dall'IA.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/it/it-krefeld-1276149829-v1.mp3" length="18560513" type="audio/mpeg"/>
+      <guid isPermaLink="false">5346b169-2b37-5fcb-85b1-acf06ad8070e</guid>
+      <pubDate>Tue, 22 Dec 2026 06:30:41 +0000</pubDate>
+      <itunes:duration>00:19:12</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Monschau: guida di viaggio e storia | Come la crisi salvò una città</title>
       <link>https://wanderingcities.com/it/germany/monschau/</link>
