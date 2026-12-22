@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-3000.jpg"/>
-    <lastBuildDate>Tue, 22 Dec 2026 08:31:14 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 09:01:26 +0000</lastBuildDate>
+    <item>
+      <title>Mönchengladbach Travel Guide &amp; History | Two Central Stations, One City</title>
+      <link>https://wanderingcities.com/germany/monchengladbach/?lang=en</link>
+      <description>Mönchengladbach, in Germany, has a 1913 water tower that fell out of use because its tank sat too low, and it now holds a Stone Age museum. In 1933 Joseph Goebbels had his birthplace Rheydt split off as its own city; they rejoined in 1975, so the city still has two central stations. Listen to the full episode for more stories and tips on what to see.
+
+Other languages and more about Mönchengladbach: https://wanderingcities.com/germany/monchengladbach/?lang=en
+
+Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, heritage and museum websites. The conversation and voices are AI-generated.</description>
+      <itunes:summary>Mönchengladbach, in Germany, has a 1913 water tower that fell out of use because its tank sat too low, and it now holds a Stone Age museum. In 1933 Joseph Goebbels had his birthplace Rheydt split off as its own city; they rejoined in 1975, so the city still has two central stations. Listen to the full episode for more stories and tips on what to see.
+
+Other languages and more about Mönchengladbach: https://wanderingcities.com/germany/monchengladbach/?lang=en
+
+Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, heritage and museum websites. The conversation and voices are AI-generated.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/wandering-cities-m%C3%B6nchengladbach-1276982173-v1.mp3" length="21275583" type="audio/mpeg"/>
+      <guid isPermaLink="false">bbd680ec-3abc-5661-af36-e08c9242daa3</guid>
+      <pubDate>Tue, 22 Dec 2026 09:00:48 +0000</pubDate>
+      <itunes:duration>00:22:00</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Borkum Travel Guide &amp; History | From Whaling Ships to Sea Spas</title>
       <link>https://wanderingcities.com/germany/borkum/?lang=en</link>
