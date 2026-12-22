@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-de-3000.jpg"/>
-    <lastBuildDate>Tue, 22 Dec 2026 04:53:37 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 05:31:22 +0000</lastBuildDate>
+    <item>
+      <title>Krefeld Reiseführer &amp; Geschichte | Kissinger und die Seidenbarone</title>
+      <link>https://wanderingcities.com/de/germany/krefeld/</link>
+      <description>Krefeld in Deutschland hat einen 87 Meter hohen Berg, der nach dem Zweiten Weltkrieg aus Millionen Kubikmetern Trümmern der zerbombten Stadt aufgetürmt wurde und heute bewaldet ist. Im März 1945 übertrugen die Amerikaner dem jungen, in Deutschland geborenen Soldaten Henry Kissinger die zivile Verwaltung der zerstörten Stadt. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
+
+Andere Sprachen und mehr über Krefeld: https://wanderingcities.com/de/germany/krefeld/
+
+Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</description>
+      <itunes:summary>Krefeld in Deutschland hat einen 87 Meter hohen Berg, der nach dem Zweiten Weltkrieg aus Millionen Kubikmetern Trümmern der zerbombten Stadt aufgetürmt wurde und heute bewaldet ist. Im März 1945 übertrugen die Amerikaner dem jungen, in Deutschland geborenen Soldaten Henry Kissinger die zivile Verwaltung der zerstörten Stadt. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
+
+Andere Sprachen und mehr über Krefeld: https://wanderingcities.com/de/germany/krefeld/
+
+Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/de/de-krefeld-1276149829-v1.mp3" length="16469906" type="audio/mpeg"/>
+      <guid isPermaLink="false">0db4010b-bced-5919-8624-0e20dac84ae6</guid>
+      <pubDate>Tue, 22 Dec 2026 05:30:37 +0000</pubDate>
+      <itunes:duration>00:17:02</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Monschau Reiseführer &amp; Geschichte | Tuchbarone und eine Burg ohne Dach</title>
       <link>https://wanderingcities.com/de/germany/monschau/</link>

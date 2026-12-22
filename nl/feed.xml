@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-nl-3000.jpg"/>
-    <lastBuildDate>Tue, 22 Dec 2026 04:53:37 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 05:31:23 +0000</lastBuildDate>
+    <item>
+      <title>Krefeld reisgids &amp; geschiedenis | Van geloofsvrijheid tot zijdestad</title>
+      <link>https://wanderingcities.com/nl/germany/krefeld/</link>
+      <description>Krefeld, in Duitsland, negeerde koning Wilhelm I in 1863 met gesloten luiken, waarna hij zijn bronzen standbeeld met de rug naar de binnenstad liet plaatsen. In 1683 vertrokken dertien families uit Krefeld met het schip de Concord naar Amerika, waar ze op uitnodiging van William Penn Germantown stichtten. Luister de hele aflevering voor meer verhalen en tips over wat je moet zien.
+
+Andere talen en meer over Krefeld: https://wanderingcities.com/nl/germany/krefeld/
+
+Bronnen o.a. Wikipedia en Wikivoyage (CC BY-SA 4.0) en officiële websites over toerisme, erfgoed en musea. Het gesprek en de stemmen zijn door AI gegenereerd.</description>
+      <itunes:summary>Krefeld, in Duitsland, negeerde koning Wilhelm I in 1863 met gesloten luiken, waarna hij zijn bronzen standbeeld met de rug naar de binnenstad liet plaatsen. In 1683 vertrokken dertien families uit Krefeld met het schip de Concord naar Amerika, waar ze op uitnodiging van William Penn Germantown stichtten. Luister de hele aflevering voor meer verhalen en tips over wat je moet zien.
+
+Andere talen en meer over Krefeld: https://wanderingcities.com/nl/germany/krefeld/
+
+Bronnen o.a. Wikipedia en Wikivoyage (CC BY-SA 4.0) en officiële websites over toerisme, erfgoed en musea. Het gesprek en de stemmen zijn door AI gegenereerd.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/nl/nl-krefeld-1276149829-v1.mp3" length="20842862" type="audio/mpeg"/>
+      <guid isPermaLink="false">8126babf-1606-5dd6-949d-e0ba0f30b074</guid>
+      <pubDate>Tue, 22 Dec 2026 05:31:22 +0000</pubDate>
+      <itunes:duration>00:21:35</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Monschau reisgids &amp; geschiedenis | Waarom de tijd hier bleef stilstaan</title>
       <link>https://wanderingcities.com/nl/germany/monschau/</link>
