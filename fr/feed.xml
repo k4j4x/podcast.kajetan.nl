@@ -14,10 +14,11 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-fr-3000.jpg"/>
-    <lastBuildDate>Wed, 23 Dec 2026 02:41:47 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 04:48:34 +0000</lastBuildDate>
     <item>
       <title>Borkum : guide de voyage et histoire | L'île aux clôtures d'os de baleine</title>
       <link>https://wanderingcities.com/fr/germany/borkum/</link>
+      <podcast:transcript url="https://wanderingcities.com/germany/borkum/transcript-fr.txt" type="text/plain" language="fr"/>
       <description>Borkum, en Allemagne, a des clôtures de maisons faites d'immenses os de mâchoire de baleine, comme celle d'un commandant qui a capturé près de 270 baleines. En 1879, le poêle du gardien a mis le feu à l'ancien phare, et un nouveau phare a été construit en six mois avec 1,7 million de briques. Écoutez l'épisode complet pour plus d'histoires et de conseils sur ce qu'il faut voir.
 
 Autres langues et plus sur Borkum : https://wanderingcities.com/fr/germany/borkum/
@@ -38,6 +39,7 @@ Sources, entre autres : Wikipédia et Wikivoyage (CC BY-SA 4.0) ainsi que les si
     <item>
       <title>Papenbourg : guide de voyage et histoire | Des tourbières aux géants des mers</title>
       <link>https://wanderingcities.com/fr/germany/papenburg/</link>
+      <podcast:transcript url="https://wanderingcities.com/germany/papenburg/transcript-fr.txt" type="text/plain" language="fr"/>
       <description>Papenbourg, en Allemagne, garde devant l'église Saint-Michel une vieille tour, copie presque conforme d'un phare de Riga que ses capitaines du 19e siècle ont reconstruite brique par brique chez eux. Le 17 avril 1631, en pleine guerre de Trente Ans, von Velen achète ce domaine marécageux pour en extraire la tourbe, un combustible convoité. Écoutez l'épisode complet pour plus d'histoires et de conseils sur ce qu'il faut voir.
 
 Autres langues et plus sur Papenburg : https://wanderingcities.com/fr/germany/papenburg/
@@ -58,6 +60,7 @@ Sources, entre autres : Wikipédia et Wikivoyage (CC BY-SA 4.0) ainsi que les si
     <item>
       <title>Krefeld : guide de voyage et histoire | De la soie aux villas du Bauhaus</title>
       <link>https://wanderingcities.com/fr/germany/krefeld/</link>
+      <podcast:transcript url="https://wanderingcities.com/germany/krefeld/transcript-fr.txt" type="text/plain" language="fr"/>
       <description>Krefeld, en Allemagne, a une Maison de la culture de la soie où d'anciens tisserands font tourner des métiers Jacquard guidés par des guirlandes de cartes perforées en carton. En 1683, treize familles de quakers et de mennonites quittent Krefeld sur le navire Concorde et fondent Germantown, aujourd'hui un quartier de Philadelphie. Écoutez l'épisode complet pour plus d'histoires et de conseils sur ce qu'il faut voir.
 
 Autres langues et plus sur Krefeld : https://wanderingcities.com/fr/germany/krefeld/

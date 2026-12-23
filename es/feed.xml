@@ -14,10 +14,11 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-es-3000.jpg"/>
-    <lastBuildDate>Wed, 23 Dec 2026 02:41:47 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 04:48:34 +0000</lastBuildDate>
     <item>
       <title>Borkum: guía de viaje e historia | De barcos balleneros a baños de mar</title>
       <link>https://wanderingcities.com/es/germany/borkum/</link>
+      <podcast:transcript url="https://wanderingcities.com/germany/borkum/transcript-es.txt" type="text/plain" language="es"/>
       <description>Borkum, en Alemania, guarda la casa de un antiguo capitán ballenero que capturó unos 270 cetáceos y rodeó su propiedad con una valla hecha solo de enormes mandíbulas de ballena. En 1879 el faro viejo se incendió por la chimenea de una estufa, y su sustituto se construyó en solo seis meses. Escucha el episodio completo para más historias y consejos sobre qué ver.
 
 Otros idiomas y más sobre Borkum: https://wanderingcities.com/es/germany/borkum/
@@ -38,6 +39,7 @@ Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de 
     <item>
       <title>Papenburgo: guía de viaje e historia | Cruceros gigantes nacidos del pantano</title>
       <link>https://wanderingcities.com/es/germany/papenburg/</link>
+      <podcast:transcript url="https://wanderingcities.com/germany/papenburg/transcript-es.txt" type="text/plain" language="es"/>
       <description>Papenburgo, en Alemania, ve salir cruceros de más de 300 metros del astillero Meyer marcha atrás por el estrecho río Ems, a paso de persona, mientras multitudes miran desde los diques. En 1631, un administrador local fundó aquí, sobre un pantano, la primera y más larga colonia de turbera de Alemania. Escucha el episodio completo para más historias y consejos sobre qué ver.
 
 Otros idiomas y más sobre Papenburg: https://wanderingcities.com/es/germany/papenburg/
@@ -58,6 +60,7 @@ Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de 
     <item>
       <title>Krefeld: guía de viaje e historia | De la seda a las villas Bauhaus</title>
       <link>https://wanderingcities.com/es/germany/krefeld/</link>
+      <podcast:transcript url="https://wanderingcities.com/germany/krefeld/transcript-es.txt" type="text/plain" language="es"/>
       <description>Krefeld, en Alemania, guarda en la Casa de la Cultura de la Seda telares Jacquard de más de 100 años que siguen funcionando con tarjetas perforadas de cartón. En 1683, trece familias de cuáqueros y menonitas viajaron en el barco Concord, invitadas por William Penn, y fundaron Germantown, hoy parte de Philadelphia. Escucha el episodio completo para más historias y consejos sobre qué ver.
 
 Otros idiomas y más sobre Krefeld: https://wanderingcities.com/es/germany/krefeld/

@@ -14,10 +14,11 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-de-3000.jpg"/>
-    <lastBuildDate>Wed, 23 Dec 2026 02:41:46 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 04:48:33 +0000</lastBuildDate>
     <item>
       <title>Borkum Reiseführer &amp; Geschichte | Wie eine Insel der Nordsee trotzt</title>
       <link>https://wanderingcities.com/de/germany/borkum/</link>
+      <podcast:transcript url="https://wanderingcities.com/germany/borkum/transcript-de.txt" type="text/plain" language="de"/>
       <description>Borkum, in Deutschland, hat Gartenzäune aus riesigen verwitterten Kinnladen von Walen, weil es auf der Insel kein Bauholz gab und die Walfänger tonnenweise Knochen mitbrachten. Im Februar 1879 brannte der alte Leuchtturm nach einem Ofenrohrbrand aus; noch im selben Jahr entstand in wenigen Monaten der neue, 60,3 Meter hohe Leuchtturm. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
 
 Andere Sprachen und mehr über Borkum: https://wanderingcities.com/de/germany/borkum/
@@ -38,6 +39,7 @@ Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites 
     <item>
       <title>Papenburg Reiseführer &amp; Geschichte | Wie man Ozeanriesen im Moor baut</title>
       <link>https://wanderingcities.com/de/germany/papenburg/</link>
+      <podcast:transcript url="https://wanderingcities.com/germany/papenburg/transcript-de.txt" type="text/plain" language="de"/>
       <description>Papenburg in Deutschland steht auf Moor: Für den 88 Meter hohen „Langen Anton“ der St. Antoniuskirche verschwanden sechs Millionen Ziegelsteine im Fundament. 1872 stellte die Meyer Werft komplett auf Eisenschiffbau mit Dampfmaschinen um, und die Leute im Ort lachten Tränen – doch von rund 20 Werften, die es 1860 gab, mussten fast alle schließen. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
 
 Andere Sprachen und mehr über Papenburg: https://wanderingcities.com/de/germany/papenburg/
@@ -58,6 +60,7 @@ Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites 
     <item>
       <title>Krefeld Reiseführer &amp; Geschichte | Kissinger und die Seidenbarone</title>
       <link>https://wanderingcities.com/de/germany/krefeld/</link>
+      <podcast:transcript url="https://wanderingcities.com/germany/krefeld/transcript-de.txt" type="text/plain" language="de"/>
       <description>Krefeld in Deutschland hat einen 87 Meter hohen Berg, der nach dem Zweiten Weltkrieg aus Millionen Kubikmetern Trümmern der zerbombten Stadt aufgetürmt wurde und heute bewaldet ist. Im März 1945 übertrugen die Amerikaner dem jungen, in Deutschland geborenen Soldaten Henry Kissinger die zivile Verwaltung der zerstörten Stadt. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
 
 Andere Sprachen und mehr über Krefeld: https://wanderingcities.com/de/germany/krefeld/
