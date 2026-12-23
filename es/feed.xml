@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-es-3000.jpg"/>
-    <lastBuildDate>Wed, 23 Dec 2026 05:36:22 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 06:01:02 +0000</lastBuildDate>
+    <item>
+      <title>Mönchengladbach: guía de viaje e historia | Del humo textil al oasis verde</title>
+      <link>https://wanderingcities.com/es/germany/monchengladbach/</link>
+      <description>Mönchengladbach, en Alemania, tiene en medio del asfalto brillante de la Sonnenhausplatz unos burros de bronce a tamaño real, obra de Rita McBride. En 1933 se deshizo la fusión con Rheydt porque Joseph Goebbels había nacido allí, y por eso la ciudad aún tiene dos estaciones principales. Escucha el episodio completo para más historias y consejos sobre qué ver.
+
+Otros idiomas y más sobre Mönchengladbach: https://wanderingcities.com/es/germany/monchengladbach/
+
+Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de turismo, patrimonio y museos. La conversación y las voces están generadas por IA.</description>
+      <itunes:summary>Mönchengladbach, en Alemania, tiene en medio del asfalto brillante de la Sonnenhausplatz unos burros de bronce a tamaño real, obra de Rita McBride. En 1933 se deshizo la fusión con Rheydt porque Joseph Goebbels había nacido allí, y por eso la ciudad aún tiene dos estaciones principales. Escucha el episodio completo para más historias y consejos sobre qué ver.
+
+Otros idiomas y más sobre Mönchengladbach: https://wanderingcities.com/es/germany/monchengladbach/
+
+Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de turismo, patrimonio y museos. La conversación y las voces están generadas por IA.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/es/es-monchengladbach-1276982173-v1.mp3" length="14109024" type="audio/mpeg"/>
+      <guid isPermaLink="false">0cf41f97-5a0b-59d9-9ab1-7f500467e3e1</guid>
+      <pubDate>Wed, 23 Dec 2026 06:00:32 +0000</pubDate>
+      <itunes:duration>00:14:34</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Borkum: guía de viaje e historia | De barcos balleneros a baños de mar</title>
       <link>https://wanderingcities.com/es/germany/borkum/</link>
