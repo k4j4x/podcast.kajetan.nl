@@ -10,6 +10,7 @@ Currently 176 cities, 1033 episodes, 171 city maps. Each city has:
 - phrases, customs and food for visitors, per country: /<country>/phrases/, /<country>/customs/, /<country>/food/
 - a free podcast episode in every published language, with description and (mostly) transcript: /<country>/<city>/podcast/
 - every page above also in German, Dutch, French, Spanish, Italian under /<language>/ (/de/, /nl/, /fr/, /es/, /it/), e.g. /nl/<country>/<city>/podcast/
+- some cities also have an episode in an extra language, on their English podcast page only (no feed): Polish for Gdynia (https://wanderingcities.com/pl/poland/gdynia/podcast/)
 - Polish pages (start screen, map, history, podcast when there is a Polish episode, and the country's customs and food) for: Gdynia (https://wanderingcities.com/pl/poland/gdynia/)
 
 ## Key pages
