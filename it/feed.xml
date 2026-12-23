@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-it-3000.jpg"/>
-    <lastBuildDate>Wed, 23 Dec 2026 06:01:02 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 06:31:44 +0000</lastBuildDate>
+    <item>
+      <title>Mönchengladbach: guida di viaggio e storia | Due stazioni principali, una città</title>
+      <link>https://wanderingcities.com/it/germany/monchengladbach/</link>
+      <description>Mönchengladbach, in Germania, è l'unica città tedesca con due stazioni principali, due Hauptbahnhof negli stessi confini comunali: quando nel 1975 si unì definitivamente con Rheydt, nessuna delle due stazioni perse il titolo. Nel 1888 la città prese il nome München Gladbach, ma con l'abbreviazione "M.Gladbach" molti commercianti la scambiavano per un quartiere di Monaco di Baviera. Ascolta l'episodio completo per altre storie e consigli su cosa vedere.
+
+Altre lingue e altro su Mönchengladbach: https://wanderingcities.com/it/germany/monchengladbach/
+
+Fonti, tra le altre: Wikipedia e Wikivoyage (CC BY-SA 4.0) e siti ufficiali di turismo, patrimonio e musei. La conversazione e le voci sono generate dall'IA.</description>
+      <itunes:summary>Mönchengladbach, in Germania, è l'unica città tedesca con due stazioni principali, due Hauptbahnhof negli stessi confini comunali: quando nel 1975 si unì definitivamente con Rheydt, nessuna delle due stazioni perse il titolo. Nel 1888 la città prese il nome München Gladbach, ma con l'abbreviazione "M.Gladbach" molti commercianti la scambiavano per un quartiere di Monaco di Baviera. Ascolta l'episodio completo per altre storie e consigli su cosa vedere.
+
+Altre lingue e altro su Mönchengladbach: https://wanderingcities.com/it/germany/monchengladbach/
+
+Fonti, tra le altre: Wikipedia e Wikivoyage (CC BY-SA 4.0) e siti ufficiali di turismo, patrimonio e musei. La conversazione e le voci sono generate dall'IA.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/it/it-monchengladbach-1276982173-v1.mp3" length="25913760" type="audio/mpeg"/>
+      <guid isPermaLink="false">630298d1-3459-598f-a72c-046e45455805</guid>
+      <pubDate>Wed, 23 Dec 2026 06:31:42 +0000</pubDate>
+      <itunes:duration>00:26:52</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Borkum: guida di viaggio e storia | Dove l'aria di mare diventa medicina</title>
       <link>https://wanderingcities.com/it/germany/borkum/</link>

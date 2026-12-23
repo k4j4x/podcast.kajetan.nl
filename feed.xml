@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-3000.jpg"/>
-    <lastBuildDate>Wed, 23 Dec 2026 06:01:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 06:31:43 +0000</lastBuildDate>
+    <item>
+      <title>Cologne Travel Guide &amp; History | Roman Roots, Spires, and Kölsch</title>
+      <link>https://wanderingcities.com/germany/cologne/?lang=en</link>
+      <description>Cologne, in Germany, owes a fragrance brand to French occupiers who numbered every house in the city; one factory got number 4711 and kept it as its name. In 1164, Archbishop Reynold of Dassel brought the relics of the three wise men to the city, taken as spoils of war from Milan. Listen to the full episode for more stories and tips on what to see.
+
+Other languages and more about Cologne: https://wanderingcities.com/germany/cologne/?lang=en
+
+Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, heritage and museum websites. The conversation and voices are AI-generated.</description>
+      <itunes:summary>Cologne, in Germany, owes a fragrance brand to French occupiers who numbered every house in the city; one factory got number 4711 and kept it as its name. In 1164, Archbishop Reynold of Dassel brought the relics of the three wise men to the city, taken as spoils of war from Milan. Listen to the full episode for more stories and tips on what to see.
+
+Other languages and more about Cologne: https://wanderingcities.com/germany/cologne/?lang=en
+
+Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, heritage and museum websites. The conversation and voices are AI-generated.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/wandering-cities-cologne-1276015998-v1.mp3" length="21071605" type="audio/mpeg"/>
+      <guid isPermaLink="false">060d3476-4afa-50a2-a328-78fef08e18f8</guid>
+      <pubDate>Wed, 23 Dec 2026 06:30:47 +0000</pubDate>
+      <itunes:duration>00:21:47</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Gdynia Travel Guide &amp; History | A Port City Built from Scratch</title>
       <link>https://wanderingcities.com/poland/gdynia/?lang=en</link>
