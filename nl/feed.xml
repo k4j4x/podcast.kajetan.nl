@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-nl-3000.jpg"/>
-    <lastBuildDate>Wed, 23 Dec 2026 04:48:33 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 05:36:22 +0000</lastBuildDate>
+    <item>
+      <title>Mönchengladbach reisgids &amp; geschiedenis | Twee centrale stations, één stad</title>
+      <link>https://wanderingcities.com/nl/germany/monchengladbach/</link>
+      <description>Mönchengladbach, in Duitsland, begreep niets van de kunst van Joseph Beuys: tijdens carnaval bouwden inwoners een van zijn dure bronzen beelden na en reden het op een praalwagen rond als hondenhok. In 1933 draaide Joseph Goebbels de fusie met zijn geboorteplaats Rheydt terug; daardoor heeft de stad sinds de samenvoeging in 1975 twee hoofdstations. Luister de hele aflevering voor meer verhalen en tips over wat je moet zien.
+
+Andere talen en meer over Mönchengladbach: https://wanderingcities.com/nl/germany/monchengladbach/
+
+Bronnen o.a. Wikipedia en Wikivoyage (CC BY-SA 4.0) en officiële websites over toerisme, erfgoed en musea. Het gesprek en de stemmen zijn door AI gegenereerd.</description>
+      <itunes:summary>Mönchengladbach, in Duitsland, begreep niets van de kunst van Joseph Beuys: tijdens carnaval bouwden inwoners een van zijn dure bronzen beelden na en reden het op een praalwagen rond als hondenhok. In 1933 draaide Joseph Goebbels de fusie met zijn geboorteplaats Rheydt terug; daardoor heeft de stad sinds de samenvoeging in 1975 twee hoofdstations. Luister de hele aflevering voor meer verhalen en tips over wat je moet zien.
+
+Andere talen en meer over Mönchengladbach: https://wanderingcities.com/nl/germany/monchengladbach/
+
+Bronnen o.a. Wikipedia en Wikivoyage (CC BY-SA 4.0) en officiële websites over toerisme, erfgoed en musea. Het gesprek en de stemmen zijn door AI gegenereerd.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/nl/nl-monchengladbach-1276982173-v1.mp3" length="21587331" type="audio/mpeg"/>
+      <guid isPermaLink="false">d024ca53-aeb2-5024-9bad-c57f2c5da691</guid>
+      <pubDate>Wed, 23 Dec 2026 05:34:48 +0000</pubDate>
+      <itunes:duration>00:22:22</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Borkum reisgids &amp; geschiedenis | Van walvisjagers tot kuuroord</title>
       <link>https://wanderingcities.com/nl/germany/borkum/</link>

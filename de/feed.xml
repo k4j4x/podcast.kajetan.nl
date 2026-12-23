@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-de-3000.jpg"/>
-    <lastBuildDate>Wed, 23 Dec 2026 04:48:33 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 05:36:21 +0000</lastBuildDate>
+    <item>
+      <title>Mönchengladbach Reiseführer &amp; Geschichte | Zwei Hauptbahnhöfe für eine Stadt</title>
+      <link>https://wanderingcities.com/de/germany/monchengladbach/</link>
+      <description>Mönchengladbach, in Deutschland, hat einen Wasserturm von 1909 an der Viersenerstraße, in dessen Fassade der damalige Oberbürgermeister mit seiner Familie in Stein verewigt wurde. 1950 änderte die Stadt die Schreibweise von Münchengladbach zu Mönchen-Gladbach, weil Waggons und Lieferungen immer wieder nach Bayern statt an den Niederrhein geschickt wurden. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
+
+Andere Sprachen und mehr über Mönchengladbach: https://wanderingcities.com/de/germany/monchengladbach/
+
+Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</description>
+      <itunes:summary>Mönchengladbach, in Deutschland, hat einen Wasserturm von 1909 an der Viersenerstraße, in dessen Fassade der damalige Oberbürgermeister mit seiner Familie in Stein verewigt wurde. 1950 änderte die Stadt die Schreibweise von Münchengladbach zu Mönchen-Gladbach, weil Waggons und Lieferungen immer wieder nach Bayern statt an den Niederrhein geschickt wurden. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
+
+Andere Sprachen und mehr über Mönchengladbach: https://wanderingcities.com/de/germany/monchengladbach/
+
+Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/de/de-monchengladbach-1276982173-v1.mp3" length="17512318" type="audio/mpeg"/>
+      <guid isPermaLink="false">60befd91-2763-5299-a770-31be50d6db55</guid>
+      <pubDate>Wed, 23 Dec 2026 05:34:01 +0000</pubDate>
+      <itunes:duration>00:18:07</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Borkum Reiseführer &amp; Geschichte | Wie eine Insel der Nordsee trotzt</title>
       <link>https://wanderingcities.com/de/germany/borkum/</link>
@@ -134,10 +154,10 @@ Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites 
 Andere Sprachen und mehr über Münster: https://wanderingcities.com/de/germany/munster/
 
 Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</itunes:summary>
-      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/de/de-munster-1276714504-v1.mp3" length="23657564" type="audio/mpeg"/>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/de/de-munster-1276714504-v2.mp3" length="21488774" type="audio/mpeg"/>
       <guid isPermaLink="false">7bf7cae4-3a8b-5eed-9f11-83c779a756f4</guid>
       <pubDate>Mon, 21 Dec 2026 05:31:21 +0000</pubDate>
-      <itunes:duration>00:24:31</itunes:duration>
+      <itunes:duration>00:22:15</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
