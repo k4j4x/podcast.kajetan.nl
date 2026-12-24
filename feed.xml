@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-3000.jpg"/>
-    <lastBuildDate>Thu, 24 Dec 2026 07:31:22 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 08:01:29 +0000</lastBuildDate>
+    <item>
+      <title>Oberhausen Travel Guide &amp; History | From Steelworks to Culture</title>
+      <link>https://wanderingcities.com/germany/oberhausen/?lang=en</link>
+      <description>Oberhausen, in Germany, has a 117.5-metre Gasometer where a heavy metal disc once floated on the gas inside, rising and sinking like a giant piston. In 1962, a group of filmmakers declared the Oberhausen Manifesto at the city's short film festival, demanding a total break from the old commercialized ways of making movies. Listen to the full episode for more stories and tips on what to see.
+
+Other languages and more about Oberhausen: https://wanderingcities.com/germany/oberhausen/?lang=en
+
+Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, heritage and museum websites. The conversation and voices are AI-generated.</description>
+      <itunes:summary>Oberhausen, in Germany, has a 117.5-metre Gasometer where a heavy metal disc once floated on the gas inside, rising and sinking like a giant piston. In 1962, a group of filmmakers declared the Oberhausen Manifesto at the city's short film festival, demanding a total break from the old commercialized ways of making movies. Listen to the full episode for more stories and tips on what to see.
+
+Other languages and more about Oberhausen: https://wanderingcities.com/germany/oberhausen/?lang=en
+
+Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, heritage and museum websites. The conversation and voices are AI-generated.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/wandering-cities-oberhausen-1276448936-v1.mp3" length="20055895" type="audio/mpeg"/>
+      <guid isPermaLink="false">0fb7005f-c504-5938-ba4f-a816d4c96e31</guid>
+      <pubDate>Thu, 24 Dec 2026 08:01:28 +0000</pubDate>
+      <itunes:duration>00:20:44</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Cologne Travel Guide &amp; History | Roman Roots, Spires, and Kölsch</title>
       <link>https://wanderingcities.com/germany/cologne/?lang=en</link>

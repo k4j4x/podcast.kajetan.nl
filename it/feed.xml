@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-it-3000.jpg"/>
-    <lastBuildDate>Thu, 24 Dec 2026 07:31:24 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 08:01:30 +0000</lastBuildDate>
+    <item>
+      <title>Colonia: guida di viaggio e storia | Dal Kölner Dom alla birra Kölsch</title>
+      <link>https://wanderingcities.com/it/germany/cologne/</link>
+      <description>Colonia, in Germania, ha una leggenda secondo cui i neonati non li porta la cicogna, ma vengono pescati da un pozzo buio nella cripta di una chiesa, il Kunibertus Piutz. Nel 1709 il profumiere italiano Giovanni Maria Farina si stabilì in città e distillò una fragranza fresca agli agrumi, che chiamò acqua di colonia. Ascolta l'episodio completo per altre storie e consigli su cosa vedere.
+
+Altre lingue e altro su Cologne: https://wanderingcities.com/it/germany/cologne/
+
+Fonti, tra le altre: Wikipedia e Wikivoyage (CC BY-SA 4.0) e siti ufficiali di turismo, patrimonio e musei. La conversazione e le voci sono generate dall'IA.</description>
+      <itunes:summary>Colonia, in Germania, ha una leggenda secondo cui i neonati non li porta la cicogna, ma vengono pescati da un pozzo buio nella cripta di una chiesa, il Kunibertus Piutz. Nel 1709 il profumiere italiano Giovanni Maria Farina si stabilì in città e distillò una fragranza fresca agli agrumi, che chiamò acqua di colonia. Ascolta l'episodio completo per altre storie e consigli su cosa vedere.
+
+Altre lingue e altro su Cologne: https://wanderingcities.com/it/germany/cologne/
+
+Fonti, tra le altre: Wikipedia e Wikivoyage (CC BY-SA 4.0) e siti ufficiali di turismo, patrimonio e musei. La conversazione e le voci sono generate dall'IA.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/it/it-cologne-1276015998-v1.mp3" length="19812372" type="audio/mpeg"/>
+      <guid isPermaLink="false">d89f3d13-f49c-5568-a3a6-a7219dffa3c1</guid>
+      <pubDate>Thu, 24 Dec 2026 08:00:44 +0000</pubDate>
+      <itunes:duration>00:20:31</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Eutin: guida di viaggio e storia | Lettere d'amore dentro una quercia</title>
       <link>https://wanderingcities.com/it/germany/eutin/</link>
