@@ -106,7 +106,7 @@ body{margin:0}main.mapwrap{max-width:none;padding:0}
 <body>
 <header class="top mtop"><a href="/de/germany/neuss/" class="back" id="home"><img src="/city-art/1276075502.jpg" alt="Zeichnung von Neuss"><span class="bk"><small>‹</small> <span id="backt">Zurück zu Neuss</span></span></a><label class="langpill"><span aria-hidden="true">🌐 <b id="lc"></b> ▾</span><select id="lang" aria-label="Language"></select></label></header>
 <h1 id="h1">Neuss Karte: Sehenswürdigkeiten</h1>
-<div id="eprow" hidden><a id="ep" class="btn" href="/de/germany/neuss/"></a></div>
+<div id="eprow" hidden><a id="ep" class="btn" href="/germany/neuss/podcast/"></a></div>
 <div id="mw"><div id="map" role="region" aria-label="Map"></div>
 <button id="mnb" type="button" aria-expanded="false" aria-controls="mnp"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2.8" stroke-linecap="round"/></svg></button>
 <form id="sf" role="search" autocomplete="off"><input id="sq" type="search" enterkeyhint="search" aria-autocomplete="list" aria-controls="sres" aria-expanded="false"><button id="sb" type="submit">🔍</button><div id="sres" hidden></div></form><button id="wkb" type="button" class="wb" hidden></button><div id="wkp" hidden></div>
@@ -170,7 +170,7 @@ function pinOff(){const r=mapEl.getBoundingClientRect(),t=r.top+scrollY+70,ct=Ma
 function half(on){card.classList.toggle('half',on);$('gr').setAttribute('aria-expanded',!on);$('cc').scrollTop=0}
 // o: {half: card half open (pin in view), zoom: at least this zoom, now: no animation, pop: opened by the back/forward button}
 function show(h,o){o=o||{};const u=UI[L],k=CTX&&h.top?tops.indexOf(h)+1:0,cc=$('cc');
- const opt={L,u,cats:CATS,speech:SPEECH[L],spotify:D.spotify,listen:`/de/germany/neuss/`,pin:u.tomap};
+ const opt={L,u,cats:CATS,speech:SPEECH[L],spotify:D.spotify,listen:`/germany/neuss/podcast/#${L}`,pin:u.tomap};
  cc.innerHTML=(WM&&WM<4?'<button type="button" class="wkt"></button>':'')+(k?`<a class="tback" href="${esc(cityTop(h))}">‹ ${esc(u.label)} · ${esc(u.of.replace('{i}',k).replace('{n}',tops.length))}</a>`:'')+WCCard.html(h,opt);
  WCCard.stop();WCCard.bind(cc,h,opt);
  cc.querySelector('.pn').onclick=()=>{half(true);map.easeTo({center:[h.lon,h.lat],offset:[0,pinOff()],duration:400})};
