@@ -14,10 +14,11 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-3000.jpg"/>
-    <lastBuildDate>Thu, 24 Dec 2026 02:49:45 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 04:03:00 +0000</lastBuildDate>
     <item>
       <title>Cologne Travel Guide &amp; History | Roman Roots, Spires, and Kölsch</title>
       <link>https://wanderingcities.com/germany/cologne/?lang=en</link>
+      <podcast:transcript url="https://wanderingcities.com/germany/cologne/transcript-en.txt" type="text/plain" language="en"/>
       <description>Cologne, in Germany, owes a fragrance brand to French occupiers who numbered every house in the city; one factory got number 4711 and kept it as its name. In 1164, Archbishop Reynold of Dassel brought the relics of the three wise men to the city, taken as spoils of war from Milan. Listen to the full episode for more stories and tips on what to see.
 
 Other languages and more about Cologne: https://wanderingcities.com/germany/cologne/?lang=en
@@ -38,6 +39,7 @@ Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, he
     <item>
       <title>Gdynia Travel Guide &amp; History | A Port City Built from Scratch</title>
       <link>https://wanderingcities.com/poland/gdynia/?lang=en</link>
+      <podcast:transcript url="https://wanderingcities.com/poland/gdynia/transcript-en.txt" type="text/plain" language="en"/>
       <description>Gdynia, in Poland, has a Polish sailor's house on the South Pier whose rounded centre and flat little roof look exactly like a captain's bridge. In 1929 the people of the Pomerania region paid for the tall ship Dar Pomorza through a public fundraising campaign. Listen to the full episode for more stories and tips on what to see.
 
 Other languages and more about Gdynia: https://wanderingcities.com/poland/gdynia/?lang=en
@@ -58,6 +60,7 @@ Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, he
     <item>
       <title>Eutin Travel Guide &amp; History | A Matchmaking Oak and a Castle</title>
       <link>https://wanderingcities.com/germany/eutin/?lang=en</link>
+      <podcast:transcript url="https://wanderingcities.com/germany/eutin/transcript-en.txt" type="text/plain" language="en"/>
       <description>Eutin, in Germany, sits just outside a forest where a 500-year-old oak has a ladder against its trunk, and the postman climbs it to drop love letters into a knot hole for anyone to read. In 1811 the town planted roses everywhere to greet Napoleon's forces, which earned it the nickname the city of roses. Listen to the full episode for more stories and tips on what to see.
 
 Other languages and more about Eutin: https://wanderingcities.com/germany/eutin/?lang=en
