@@ -102,12 +102,15 @@ body{margin:0}main.mapwrap{max-width:none;padding:0}
 .back small{color:var(--orange);font-size:1.3rem;font-weight:800}.back:hover #backt{text-decoration:underline}
 #eprow{padding:.5rem .8rem .7rem;background:var(--cream);border-bottom:1px solid var(--line)}#eprow[hidden]{display:none}
 </style>
+<script>if(/[?&]embed=1(&|$)/.test(location.search))document.documentElement.classList.add('emb')</script>
+<style>#embl{display:none}.emb,.emb body{height:100%;overflow:hidden}.emb .mtop,.emb #h1,.emb #eprow,.emb #list,.emb #wkb,.emb #wkp,.emb #wk{display:none!important}
+.emb #mw,.emb #map{height:100%;min-height:0}.emb #embl{display:block;position:absolute;z-index:5;left:10px;top:68px;padding:.35rem .75rem;border-radius:99px;background:#fff;color:#123333;font:700 .85rem/1.3 Manrope,system-ui,sans-serif;text-decoration:none;box-shadow:0 2px 10px rgba(18,51,51,.25)}</style>
 </head>
 <body>
 <header class="top mtop"><a href="/fr/netherlands/kinderdijk/" class="back" id="home"><img src="/city-art/1528999902.jpg" alt="Dessin de Kinderdijk"><span class="bk"><small>‹</small> <span id="backt">Retour à Kinderdijk</span></span></a><label class="langpill"><span aria-hidden="true">🌐 <b id="lc"></b> ▾</span><select id="lang" aria-label="Language"></select></label></header>
 <h1 id="h1">Kinderdijk carte : lieux à voir</h1>
 <div id="eprow" hidden><a id="ep" class="btn" href="/fr/netherlands/kinderdijk/podcast/"></a></div>
-<div id="mw"><div id="map" role="region" aria-label="Map"></div>
+<div id="mw"><div id="map" role="region" aria-label="Map"></div><a id="embl" href="/fr/netherlands/kinderdijk/">Wandering Cities ↗</a>
 <button id="mnb" type="button" aria-expanded="false" aria-controls="mnp"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2.8" stroke-linecap="round"/></svg></button>
 <form id="sf" role="search" autocomplete="off"><input id="sq" type="search" enterkeyhint="search" aria-autocomplete="list" aria-controls="sres" aria-expanded="false"><button id="sb" type="submit">🔍</button><div id="sres" hidden></div></form><button id="wkb" type="button" class="wb" hidden></button><div id="wkp" hidden></div>
 <div id="mnp" role="group" hidden><div class="dd" id="ddf"></div><div class="dd" id="ddv"></div></div></div>
@@ -125,10 +128,12 @@ for(const[k,v]of Object.entries(LANGS)){const o=document.createElement('option')
 const q=new URLSearchParams(location.search),FIX=(window.WC||{}).fixed;let L=FIX?WC.lang:q.get('lang')||(()=>{try{return localStorage.getItem('wc-lang')}catch(e){return null}})()||(navigator.language||'en').slice(0,2);if(!LANGS[L])L='en';sel.value=L;
 const esc=WCCard.esc;
 const pts=D.highlights.filter(h=>h.lat);
-let WM=0;const WK=window.WCWalk&&D.mid?WCWalk.open(D.city_id,pts,D.mid,true):null;  // the walk (wc_walk.py); WM: 0 off, 1 choosing, 2 my walk, 3 start choice, 4 pick the start
-const map=new maplibregl.Map({container:'map',style:'https://tiles.openfreemap.org/styles/liberty',attributionControl:{compact:true}});
+const EMB=document.documentElement.classList.contains('emb');  // the map inside another website: no walk, gestures left to that page, links in a new tab
+if(EMB)document.addEventListener('click',e=>{const a=e.target.closest&&e.target.closest('a[href]');if(a){a.target='_blank';a.rel='noopener'}},true);
+let WM=0;const WK=window.WCWalk&&D.mid&&!EMB?WCWalk.open(D.city_id,pts,D.mid,true):null;  // the walk (wc_walk.py); WM: 0 off, 1 choosing, 2 my walk, 3 start choice, 4 pick the start
+const map=new maplibregl.Map({container:'map',style:'https://tiles.openfreemap.org/styles/liberty',attributionControl:{compact:true},cooperativeGestures:EMB,locale:EMB?Object.fromEntries(['Windows','Mac','Mobile'].map((k,i)=>['CooperativeGesturesHandler.'+k+'HelpText',({"en": ["Ctrl + défilement pour zoomer sur la carte", "⌘ + défilement pour zoomer sur la carte", "Utilisez deux doigts pour déplacer la carte"]}[L]||{"en": ["Ctrl + défilement pour zoomer sur la carte", "⌘ + défilement pour zoomer sur la carte", "Utilisez deux doigts pour déplacer la carte"]}.en)[i]])):{}});
 const $=id=>document.getElementById(id),FP={top:76,bottom:40,left:40,right:56};  // top: room for the search bar on the map
-const b=new maplibregl.LngLatBounds();pts.forEach(h=>b.extend([h.lon,h.lat]));map.fitBounds(b,{padding:FP,maxZoom:16,duration:0});
+const b=new maplibregl.LngLatBounds();const nr=EMB?pts.filter(h=>Math.hypot((h.lat-D.mid[0])*111,(h.lon-D.mid[1])*111*Math.cos(h.lat*Math.PI/180))<1.5):[];(nr.length>3?nr:pts).forEach(h=>b.extend([h.lon,h.lat]));map.fitBounds(b,{padding:FP,maxZoom:16,duration:0});
 map.addControl(new maplibregl.NavigationControl({showCompass:false}));
 const mapEl=document.getElementById('map');let VM='drawings';try{const v=localStorage.getItem('wc-map-show');if(v==='auto'||v==='dots')VM=v}catch(e){}  // "Show" is remembered for all cities (Kaj 2026-12-22 29A), the Highlights filter is not
 const zf=()=>mapEl.classList.toggle('far',VM==='dots'||(VM==='auto'&&map.getZoom()<13));map.on('zoom',zf);map.on('load',zf);map.on('moveend',zf);map.on('resize',zf);zf();
@@ -155,7 +160,7 @@ function dd(root,ic,label,opts,cur,pick){if(OPEN&&OPEN.root===root)OPEN=null;roo
 mnp.addEventListener('focusout',e=>{if(e.relatedTarget&&!mnp.contains(e.relatedTarget)&&e.relatedTarget!==mnb)menu(false)});
 $('ddv').hidden=!pts.some(h=>h.mini);
 function drawVM(){const u=UI[L];dd($('ddv'),'👁',u.show,[['auto',u.vauto],['dots','● '+u.vdots],['drawings','🖼 '+u.vdraw]],VM,k=>{VM=k;try{localStorage.setItem('wc-map-show',k)}catch(e){}zf();drawVM()})}
-map.addControl(new maplibregl.GeolocateControl({positionOptions:{enableHighAccuracy:true},trackUserLocation:true}));
+if(!EMB)map.addControl(new maplibregl.GeolocateControl({positionOptions:{enableHighAccuracy:true},trackUserLocation:true}));
 const inEp=h=>!!(h.episode&&h.episode[L]);const tops=pts.filter(h=>h.top).sort((a,b)=>a.top-b.top);let F='all';
 pts.forEach(h=>{const c=CATS[h.category]||CATS.landmark;const el=document.createElement('div');el.className='pin';
  if(h.mini){el.classList.add('mini');el.style.setProperty('--c',c[0]);el.style.backgroundImage=`url(${h.mini})`}
