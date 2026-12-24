@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-fr-3000.jpg"/>
-    <lastBuildDate>Thu, 24 Dec 2026 05:35:11 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 06:01:37 +0000</lastBuildDate>
+    <item>
+      <title>Eutin : guide de voyage et histoire | Le Weimar du Nord au bord du lac</title>
+      <link>https://wanderingcities.com/fr/germany/eutin/</link>
+      <description>Eutin, en Allemagne, a à sa lisière un chêne de 500 ans doté de sa propre adresse postale depuis 1927 : les facteurs déposent le courrier dans un trou du tronc, et des inconnus viennent lire les lettres. En 1257, l'évêque Johann von Diest accorda à Eutin les droits de ville selon le droit de Lübeck. Écoutez l'épisode complet pour plus d'histoires et de conseils sur ce qu'il faut voir.
+
+Autres langues et plus sur Eutin : https://wanderingcities.com/fr/germany/eutin/
+
+Sources, entre autres : Wikipédia et Wikivoyage (CC BY-SA 4.0) ainsi que les sites officiels du tourisme, du patrimoine et des musées. La conversation et les voix sont générées par IA.</description>
+      <itunes:summary>Eutin, en Allemagne, a à sa lisière un chêne de 500 ans doté de sa propre adresse postale depuis 1927 : les facteurs déposent le courrier dans un trou du tronc, et des inconnus viennent lire les lettres. En 1257, l'évêque Johann von Diest accorda à Eutin les droits de ville selon le droit de Lübeck. Écoutez l'épisode complet pour plus d'histoires et de conseils sur ce qu'il faut voir.
+
+Autres langues et plus sur Eutin : https://wanderingcities.com/fr/germany/eutin/
+
+Sources, entre autres : Wikipédia et Wikivoyage (CC BY-SA 4.0) ainsi que les sites officiels du tourisme, du patrimoine et des musées. La conversation et les voix sont générées par IA.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/fr/fr-eutin-1276288365-v1.mp3" length="19319941" type="audio/mpeg"/>
+      <guid isPermaLink="false">c3d03f70-3d6b-5f43-8661-fc2e3b71c43d</guid>
+      <pubDate>Thu, 24 Dec 2026 06:00:43 +0000</pubDate>
+      <itunes:duration>00:20:00</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Gdynia : guide de voyage et histoire | Une métropole née du sable</title>
       <link>https://wanderingcities.com/fr/poland/gdynia/</link>
