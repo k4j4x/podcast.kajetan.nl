@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-es-3000.jpg"/>
-    <lastBuildDate>Thu, 24 Dec 2026 06:01:37 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 06:31:38 +0000</lastBuildDate>
+    <item>
+      <title>Eutin: guía de viaje e historia | La secreta Weimar del Norte</title>
+      <link>https://wanderingcities.com/es/germany/eutin/</link>
+      <description>Eutin, en Alemania, tiene un castillo de ladrillo rojo rodeado por un foso, pero al cruzar el puente se entra en un patio que parece arrancado del sur de Italia. En 2004 la ciudad quitó el nombre Rosenstadt de su logotipo: la leyenda de las rosas plantadas en 1811 para apaciguar a Napoleón era falsa. Escucha el episodio completo para más historias y consejos sobre qué ver.
+
+Otros idiomas y más sobre Eutin: https://wanderingcities.com/es/germany/eutin/
+
+Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de turismo, patrimonio y museos. La conversación y las voces están generadas por IA.</description>
+      <itunes:summary>Eutin, en Alemania, tiene un castillo de ladrillo rojo rodeado por un foso, pero al cruzar el puente se entra en un patio que parece arrancado del sur de Italia. En 2004 la ciudad quitó el nombre Rosenstadt de su logotipo: la leyenda de las rosas plantadas en 1811 para apaciguar a Napoleón era falsa. Escucha el episodio completo para más historias y consejos sobre qué ver.
+
+Otros idiomas y más sobre Eutin: https://wanderingcities.com/es/germany/eutin/
+
+Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de turismo, patrimonio y museos. La conversación y las voces están generadas por IA.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/es/es-eutin-1276288365-v1.mp3" length="28431623" type="audio/mpeg"/>
+      <guid isPermaLink="false">2f47d9d9-46d0-5dc4-8699-06493bec1e5f</guid>
+      <pubDate>Thu, 24 Dec 2026 06:31:02 +0000</pubDate>
+      <itunes:duration>00:29:29</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Gdynia: guía de viaje e historia | Cómo nació una metrópolis modernista</title>
       <link>https://wanderingcities.com/es/poland/gdynia/</link>
