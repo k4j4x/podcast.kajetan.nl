@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-nl-3000.jpg"/>
-    <lastBuildDate>Thu, 24 Dec 2026 06:31:37 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 07:01:26 +0000</lastBuildDate>
+    <item>
+      <title>Keulen reisgids &amp; geschiedenis | Van Romeins fort tot Kölner Dom</title>
+      <link>https://wanderingcities.com/nl/germany/cologne/</link>
+      <description>Keulen, in Duitsland, heeft in de crypte van de Sint-Kunnibertbasiliek een waterput waarvan de Keulenaren eeuwenlang vertelden dat de baby's daaruit kwamen, en niet van de ooievaar. In 1860 kreeg de Dom een ijzeren dakconstructie, destijds de grootste stalen structuur ter wereld, die voorkwam dat de kerk in de Tweede Wereldoorlog afbrandde. Luister de hele aflevering voor meer verhalen en tips over wat je moet zien.
+
+Andere talen en meer over Cologne: https://wanderingcities.com/nl/germany/cologne/
+
+Bronnen o.a. Wikipedia en Wikivoyage (CC BY-SA 4.0) en officiële websites over toerisme, erfgoed en musea. Het gesprek en de stemmen zijn door AI gegenereerd.</description>
+      <itunes:summary>Keulen, in Duitsland, heeft in de crypte van de Sint-Kunnibertbasiliek een waterput waarvan de Keulenaren eeuwenlang vertelden dat de baby's daaruit kwamen, en niet van de ooievaar. In 1860 kreeg de Dom een ijzeren dakconstructie, destijds de grootste stalen structuur ter wereld, die voorkwam dat de kerk in de Tweede Wereldoorlog afbrandde. Luister de hele aflevering voor meer verhalen en tips over wat je moet zien.
+
+Andere talen en meer over Cologne: https://wanderingcities.com/nl/germany/cologne/
+
+Bronnen o.a. Wikipedia en Wikivoyage (CC BY-SA 4.0) en officiële websites over toerisme, erfgoed en musea. Het gesprek en de stemmen zijn door AI gegenereerd.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/nl/nl-cologne-1276015998-v1.mp3" length="15382289" type="audio/mpeg"/>
+      <guid isPermaLink="false">b77e2705-bdd8-5818-979b-a3db3382406d</guid>
+      <pubDate>Thu, 24 Dec 2026 07:01:25 +0000</pubDate>
+      <itunes:duration>00:15:54</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Eutin reisgids &amp; geschiedenis | Liefdesbrieven aan een oude eik</title>
       <link>https://wanderingcities.com/nl/germany/eutin/</link>
