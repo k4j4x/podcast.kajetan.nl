@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-es-3000.jpg"/>
-    <lastBuildDate>Thu, 24 Dec 2026 04:03:01 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 05:35:11 +0000</lastBuildDate>
+    <item>
+      <title>Gdynia: guía de viaje e historia | Cómo nació una metrópolis modernista</title>
+      <link>https://wanderingcities.com/es/poland/gdynia/</link>
+      <description>Gdynia, en Polonia, tiene la casa del marinero polaco, un edificio cuya fachada redondeada imita el puente de mando de un barco y que hoy pertenece a la universidad marítima. El 10 de febrero de 1926, Gdynia obtuvo sus derechos de ciudad, y la calle 10 Lutego lleva el nombre de esa fecha. Escucha el episodio completo para más historias y consejos sobre qué ver.
+
+Otros idiomas y más sobre Gdynia: https://wanderingcities.com/es/poland/gdynia/
+
+Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de turismo, patrimonio y museos. La conversación y las voces están generadas por IA.</description>
+      <itunes:summary>Gdynia, en Polonia, tiene la casa del marinero polaco, un edificio cuya fachada redondeada imita el puente de mando de un barco y que hoy pertenece a la universidad marítima. El 10 de febrero de 1926, Gdynia obtuvo sus derechos de ciudad, y la calle 10 Lutego lleva el nombre de esa fecha. Escucha el episodio completo para más historias y consejos sobre qué ver.
+
+Otros idiomas y más sobre Gdynia: https://wanderingcities.com/es/poland/gdynia/
+
+Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de turismo, patrimonio y museos. La conversación y las voces están generadas por IA.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/es/es-gdynia-1616385189-v1.mp3" length="24124156" type="audio/mpeg"/>
+      <guid isPermaLink="false">6f239cdd-6abf-51fe-bd82-7106d5c16cf1</guid>
+      <pubDate>Thu, 24 Dec 2026 05:33:01 +0000</pubDate>
+      <itunes:duration>00:25:00</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Mönchengladbach: guía de viaje e historia | Del humo textil al oasis verde</title>
       <link>https://wanderingcities.com/es/germany/monchengladbach/</link>

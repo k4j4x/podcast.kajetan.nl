@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-fr-3000.jpg"/>
-    <lastBuildDate>Thu, 24 Dec 2026 04:03:01 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 05:35:11 +0000</lastBuildDate>
+    <item>
+      <title>Gdynia : guide de voyage et histoire | Une métropole née du sable</title>
+      <link>https://wanderingcities.com/fr/poland/gdynia/</link>
+      <description>Gdynia, en Pologne, a sa maison du marin polonais, dont le coin arrondi et la superstructure vitrée évoquent le poste de pilotage d'un capitaine en pleine rue ; elle abrite aujourd'hui la faculté de navigation. En 1920, les dockers de Gdansk font grève et bloquent le déchargement des armes destinées à la Pologne. Écoutez l'épisode complet pour plus d'histoires et de conseils sur ce qu'il faut voir.
+
+Autres langues et plus sur Gdynia : https://wanderingcities.com/fr/poland/gdynia/
+
+Sources, entre autres : Wikipédia et Wikivoyage (CC BY-SA 4.0) ainsi que les sites officiels du tourisme, du patrimoine et des musées. La conversation et les voix sont générées par IA.</description>
+      <itunes:summary>Gdynia, en Pologne, a sa maison du marin polonais, dont le coin arrondi et la superstructure vitrée évoquent le poste de pilotage d'un capitaine en pleine rue ; elle abrite aujourd'hui la faculté de navigation. En 1920, les dockers de Gdansk font grève et bloquent le déchargement des armes destinées à la Pologne. Écoutez l'épisode complet pour plus d'histoires et de conseils sur ce qu'il faut voir.
+
+Autres langues et plus sur Gdynia : https://wanderingcities.com/fr/poland/gdynia/
+
+Sources, entre autres : Wikipédia et Wikivoyage (CC BY-SA 4.0) ainsi que les sites officiels du tourisme, du patrimoine et des musées. La conversation et les voix sont générées par IA.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/fr/fr-gdynia-1616385189-v1.mp3" length="12283661" type="audio/mpeg"/>
+      <guid isPermaLink="false">16aee8d8-9cf3-5906-b1c3-8e402a718d4a</guid>
+      <pubDate>Thu, 24 Dec 2026 05:33:29 +0000</pubDate>
+      <itunes:duration>00:12:40</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Mönchengladbach : guide de voyage et histoire | Une ville en quête de son identité</title>
       <link>https://wanderingcities.com/fr/germany/monchengladbach/</link>

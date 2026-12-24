@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-nl-3000.jpg"/>
-    <lastBuildDate>Thu, 24 Dec 2026 04:03:01 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 05:35:11 +0000</lastBuildDate>
+    <item>
+      <title>Gdynia reisgids &amp; geschiedenis | Een modernistische stad uit het niets</title>
+      <link>https://wanderingcities.com/nl/poland/gdynia/</link>
+      <description>Gdynia, in Polen, heeft een schip van steen: het Huis van de Poolse Zeiler, met een ronde opbouw op het dak die één op één een kapiteinsbrug is. In 1920, tijdens de Pools-Russische oorlog, weigerden havenarbeiders in Gdansk wapens voor Polen te lossen, waarna de regering nog diezelfde winter ingenieurs naar de kust stuurde. Luister de hele aflevering voor meer verhalen en tips over wat je moet zien.
+
+Andere talen en meer over Gdynia: https://wanderingcities.com/nl/poland/gdynia/
+
+Bronnen o.a. Wikipedia en Wikivoyage (CC BY-SA 4.0) en officiële websites over toerisme, erfgoed en musea. Het gesprek en de stemmen zijn door AI gegenereerd.</description>
+      <itunes:summary>Gdynia, in Polen, heeft een schip van steen: het Huis van de Poolse Zeiler, met een ronde opbouw op het dak die één op één een kapiteinsbrug is. In 1920, tijdens de Pools-Russische oorlog, weigerden havenarbeiders in Gdansk wapens voor Polen te lossen, waarna de regering nog diezelfde winter ingenieurs naar de kust stuurde. Luister de hele aflevering voor meer verhalen en tips over wat je moet zien.
+
+Andere talen en meer over Gdynia: https://wanderingcities.com/nl/poland/gdynia/
+
+Bronnen o.a. Wikipedia en Wikivoyage (CC BY-SA 4.0) en officiële websites over toerisme, erfgoed en musea. Het gesprek en de stemmen zijn door AI gegenereerd.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/nl/nl-gdynia-1616385189-v1.mp3" length="22670182" type="audio/mpeg"/>
+      <guid isPermaLink="false">6b12b84e-d885-57d7-89c6-0dce4dce1a3b</guid>
+      <pubDate>Thu, 24 Dec 2026 05:35:10 +0000</pubDate>
+      <itunes:duration>00:23:29</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Mönchengladbach reisgids &amp; geschiedenis | Twee centrale stations, één stad</title>
       <link>https://wanderingcities.com/nl/germany/monchengladbach/</link>

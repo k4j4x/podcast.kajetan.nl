@@ -14,7 +14,47 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-de-3000.jpg"/>
-    <lastBuildDate>Thu, 24 Dec 2026 04:03:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 05:35:10 +0000</lastBuildDate>
+    <item>
+      <title>Gdynia Reiseführer &amp; Geschichte | Eine Hafenstadt aus dem Nichts</title>
+      <link>https://wanderingcities.com/de/poland/gdynia/</link>
+      <description>Gdynia, in Polen, hat weiße Häuser im Schiffsstil, und beim Dom Żeglarza Polskiego wirkt das halbrunde Dach wie die Kapitänsbrücke eines Kreuzfahrtschiffs, das gleich durch die Straßen pflügt. Wo 1918 nur Sand, Torfmoore und ein paar Fischerhütten lagen, erhielt Gdynia am 10. Februar 1926 offiziell das Stadtrecht. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
+
+Andere Sprachen und mehr über Gdynia: https://wanderingcities.com/de/poland/gdynia/
+
+Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</description>
+      <itunes:summary>Gdynia, in Polen, hat weiße Häuser im Schiffsstil, und beim Dom Żeglarza Polskiego wirkt das halbrunde Dach wie die Kapitänsbrücke eines Kreuzfahrtschiffs, das gleich durch die Straßen pflügt. Wo 1918 nur Sand, Torfmoore und ein paar Fischerhütten lagen, erhielt Gdynia am 10. Februar 1926 offiziell das Stadtrecht. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
+
+Andere Sprachen und mehr über Gdynia: https://wanderingcities.com/de/poland/gdynia/
+
+Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/de/de-gdynia-1616385189-v1.mp3" length="22222276" type="audio/mpeg"/>
+      <guid isPermaLink="false">bd09e339-61f0-50d7-90d4-2477f5e05c99</guid>
+      <pubDate>Thu, 24 Dec 2026 05:32:06 +0000</pubDate>
+      <itunes:duration>00:23:01</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Eutin Reiseführer &amp; Geschichte | Weimar des Nordens und NS-Rückzugsort</title>
+      <link>https://wanderingcities.com/de/germany/eutin/</link>
+      <description>Eutin in Schleswig-Holstein hat eine über 500 Jahre alte Eiche mit eigener Postanschrift: Der Briefträger steigt eine Holzleiter hinauf und wirft Briefe von Menschen auf Partnersuche in ein Astloch, drei Meter über dem Boden. 1277 floh der Lübecker Bischof vor den wütenden Bürgern und verlegte seinen Sitz samt Domkapitel nach Eutin. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
+
+Andere Sprachen und mehr über Eutin: https://wanderingcities.com/de/germany/eutin/
+
+Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</description>
+      <itunes:summary>Eutin in Schleswig-Holstein hat eine über 500 Jahre alte Eiche mit eigener Postanschrift: Der Briefträger steigt eine Holzleiter hinauf und wirft Briefe von Menschen auf Partnersuche in ein Astloch, drei Meter über dem Boden. 1277 floh der Lübecker Bischof vor den wütenden Bürgern und verlegte seinen Sitz samt Domkapitel nach Eutin. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
+
+Andere Sprachen und mehr über Eutin: https://wanderingcities.com/de/germany/eutin/
+
+Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/de/de-eutin-1276288365-v1.mp3" length="22234409" type="audio/mpeg"/>
+      <guid isPermaLink="false">30c4a9fc-0756-5c7e-b272-a31e63b274e9</guid>
+      <pubDate>Thu, 24 Dec 2026 05:31:17 +0000</pubDate>
+      <itunes:duration>00:23:02</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Mönchengladbach Reiseführer &amp; Geschichte | Zwei Hauptbahnhöfe für eine Stadt</title>
       <link>https://wanderingcities.com/de/germany/monchengladbach/</link>
