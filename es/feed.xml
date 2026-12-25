@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-es-3000.jpg"/>
-    <lastBuildDate>Fri, 25 Dec 2026 06:01:01 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 06:31:24 +0000</lastBuildDate>
+    <item>
+      <title>Neuss: guía de viaje e historia | Entre misiles de la OTAN y reliquias</title>
+      <link>https://wanderingcities.com/es/germany/neuss/</link>
+      <description>Neuss, en Alemania, guarda la Fundación Langen, un edificio de hormigón y espejos de agua de Tadao Ando levantado sobre una antigua base de cohetes nucleares de la OTAN. En 1741 un rayo destruyó el techo original y los campanarios de la catedral de San Quirino, y al reconstruirla le pusieron una cúpula barroca. Escucha el episodio completo para más historias y consejos sobre qué ver.
+
+Otros idiomas y más sobre Neuss: https://wanderingcities.com/es/germany/neuss/
+
+Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de turismo, patrimonio y museos. La conversación y las voces están generadas por IA.</description>
+      <itunes:summary>Neuss, en Alemania, guarda la Fundación Langen, un edificio de hormigón y espejos de agua de Tadao Ando levantado sobre una antigua base de cohetes nucleares de la OTAN. En 1741 un rayo destruyó el techo original y los campanarios de la catedral de San Quirino, y al reconstruirla le pusieron una cúpula barroca. Escucha el episodio completo para más historias y consejos sobre qué ver.
+
+Otros idiomas y más sobre Neuss: https://wanderingcities.com/es/germany/neuss/
+
+Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de turismo, patrimonio y museos. La conversación y las voces están generadas por IA.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/es/es-neuss-1276075502-v1.mp3" length="20912138" type="audio/mpeg"/>
+      <guid isPermaLink="false">46b64569-2363-5da9-b37b-6318bb1dd97c</guid>
+      <pubDate>Fri, 25 Dec 2026 06:30:48 +0000</pubDate>
+      <itunes:duration>00:21:39</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Oberhausen: guía de viaje e historia | De altos hornos a salas de arte</title>
       <link>https://wanderingcities.com/es/germany/oberhausen/</link>
