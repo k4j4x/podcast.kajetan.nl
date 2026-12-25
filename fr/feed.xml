@@ -14,10 +14,11 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-fr-3000.jpg"/>
-    <lastBuildDate>Fri, 25 Dec 2026 01:31:12 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 04:32:00 +0000</lastBuildDate>
     <item>
       <title>Cologne : guide de voyage et histoire | Entre cathédrale gothique et Kölsch</title>
       <link>https://wanderingcities.com/fr/germany/cologne/</link>
+      <podcast:transcript url="https://wanderingcities.com/germany/cologne/transcript-fr.txt" type="text/plain" language="fr"/>
       <description>Cologne, en Allemagne, possède une cathédrale dont l'entretien coûte environ 30 000 € par jour, mais que les registres de la ville évaluent à exactement 27 €. En 1860, la cathédrale a reçu une charpente en fer, qui l'a empêchée de brûler quand les bombes ont rasé le centre-ville pendant la Seconde Guerre mondiale. Écoutez l'épisode complet pour plus d'histoires et de conseils sur ce qu'il faut voir.
 
 Autres langues et plus sur Cologne : https://wanderingcities.com/fr/germany/cologne/
@@ -38,6 +39,7 @@ Sources, entre autres : Wikipédia et Wikivoyage (CC BY-SA 4.0) ainsi que les si
     <item>
       <title>Eutin : guide de voyage et histoire | Le Weimar du Nord au bord du lac</title>
       <link>https://wanderingcities.com/fr/germany/eutin/</link>
+      <podcast:transcript url="https://wanderingcities.com/germany/eutin/transcript-fr.txt" type="text/plain" language="fr"/>
       <description>Eutin, en Allemagne, a à sa lisière un chêne de 500 ans doté de sa propre adresse postale depuis 1927 : les facteurs déposent le courrier dans un trou du tronc, et des inconnus viennent lire les lettres. En 1257, l'évêque Johann von Diest accorda à Eutin les droits de ville selon le droit de Lübeck. Écoutez l'épisode complet pour plus d'histoires et de conseils sur ce qu'il faut voir.
 
 Autres langues et plus sur Eutin : https://wanderingcities.com/fr/germany/eutin/
@@ -58,6 +60,7 @@ Sources, entre autres : Wikipédia et Wikivoyage (CC BY-SA 4.0) ainsi que les si
     <item>
       <title>Gdynia : guide de voyage et histoire | Une métropole née du sable</title>
       <link>https://wanderingcities.com/fr/poland/gdynia/</link>
+      <podcast:transcript url="https://wanderingcities.com/poland/gdynia/transcript-fr.txt" type="text/plain" language="fr"/>
       <description>Gdynia, en Pologne, a sa maison du marin polonais, dont le coin arrondi et la superstructure vitrée évoquent le poste de pilotage d'un capitaine en pleine rue ; elle abrite aujourd'hui la faculté de navigation. En 1920, les dockers de Gdansk font grève et bloquent le déchargement des armes destinées à la Pologne. Écoutez l'épisode complet pour plus d'histoires et de conseils sur ce qu'il faut voir.
 
 Autres langues et plus sur Gdynia : https://wanderingcities.com/fr/poland/gdynia/

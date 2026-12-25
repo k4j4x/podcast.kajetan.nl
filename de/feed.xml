@@ -14,10 +14,11 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-de-3000.jpg"/>
-    <lastBuildDate>Fri, 25 Dec 2026 01:31:12 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 04:31:59 +0000</lastBuildDate>
     <item>
       <title>Köln Reiseführer &amp; Geschichte | 27-Euro-Dom und rebellische Bürger</title>
       <link>https://wanderingcities.com/de/germany/cologne/</link>
+      <podcast:transcript url="https://wanderingcities.com/germany/cologne/transcript-de.txt" type="text/plain" language="de"/>
       <description>Köln, in Deutschland, hat am historischen Rathaus eine Holzfigur namens Platzjabeck, die zu jeder vollen Stunde den Mund aufreißt und den Leuten auf dem Platz frech die Zunge rausstreckt. 1288 schlugen die Kölner Bürger in der Schlacht von Worringen ihren eigenen Erzbischof, der danach keine weltliche Macht über die Stadt mehr hatte. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
 
 Andere Sprachen und mehr über Cologne: https://wanderingcities.com/de/germany/cologne/
@@ -38,6 +39,7 @@ Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites 
     <item>
       <title>Gdynia Reiseführer &amp; Geschichte | Eine Hafenstadt aus dem Nichts</title>
       <link>https://wanderingcities.com/de/poland/gdynia/</link>
+      <podcast:transcript url="https://wanderingcities.com/poland/gdynia/transcript-de.txt" type="text/plain" language="de"/>
       <description>Gdynia, in Polen, hat weiße Häuser im Schiffsstil, und beim Dom Żeglarza Polskiego wirkt das halbrunde Dach wie die Kapitänsbrücke eines Kreuzfahrtschiffs, das gleich durch die Straßen pflügt. Wo 1918 nur Sand, Torfmoore und ein paar Fischerhütten lagen, erhielt Gdynia am 10. Februar 1926 offiziell das Stadtrecht. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
 
 Andere Sprachen und mehr über Gdynia: https://wanderingcities.com/de/poland/gdynia/
@@ -58,6 +60,7 @@ Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites 
     <item>
       <title>Eutin Reiseführer &amp; Geschichte | Weimar des Nordens und NS-Rückzugsort</title>
       <link>https://wanderingcities.com/de/germany/eutin/</link>
+      <podcast:transcript url="https://wanderingcities.com/germany/eutin/transcript-de.txt" type="text/plain" language="de"/>
       <description>Eutin in Schleswig-Holstein hat eine über 500 Jahre alte Eiche mit eigener Postanschrift: Der Briefträger steigt eine Holzleiter hinauf und wirft Briefe von Menschen auf Partnersuche in ein Astloch, drei Meter über dem Boden. 1277 floh der Lübecker Bischof vor den wütenden Bürgern und verlegte seinen Sitz samt Domkapitel nach Eutin. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
 
 Andere Sprachen und mehr über Eutin: https://wanderingcities.com/de/germany/eutin/

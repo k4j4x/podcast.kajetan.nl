@@ -14,10 +14,11 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-es-3000.jpg"/>
-    <lastBuildDate>Fri, 25 Dec 2026 01:31:13 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 04:32:00 +0000</lastBuildDate>
     <item>
       <title>Colonia: guía de viaje e historia | Una catedral tasada en 27 euros</title>
       <link>https://wanderingcities.com/es/germany/cologne/</link>
+      <podcast:transcript url="https://wanderingcities.com/germany/cologne/transcript-es.txt" type="text/plain" language="es"/>
       <description>Colonia, en Alemania, tiene una catedral de 300.000 toneladas de piedra que figura en los registros contables con un valor oficial de exactamente 27 €. En 1860 se decidió hacer el techo del Dom con vigas de hierro fundido en vez de madera, y no ardió con las bombas incendiarias de la guerra. Escucha el episodio completo para más historias y consejos sobre qué ver.
 
 Otros idiomas y más sobre Cologne: https://wanderingcities.com/es/germany/cologne/
@@ -38,6 +39,7 @@ Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de 
     <item>
       <title>Eutin: guía de viaje e historia | La secreta Weimar del Norte</title>
       <link>https://wanderingcities.com/es/germany/eutin/</link>
+      <podcast:transcript url="https://wanderingcities.com/germany/eutin/transcript-es.txt" type="text/plain" language="es"/>
       <description>Eutin, en Alemania, tiene un castillo de ladrillo rojo rodeado por un foso, pero al cruzar el puente se entra en un patio que parece arrancado del sur de Italia. En 2004 la ciudad quitó el nombre Rosenstadt de su logotipo: la leyenda de las rosas plantadas en 1811 para apaciguar a Napoleón era falsa. Escucha el episodio completo para más historias y consejos sobre qué ver.
 
 Otros idiomas y más sobre Eutin: https://wanderingcities.com/es/germany/eutin/
@@ -58,6 +60,7 @@ Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de 
     <item>
       <title>Gdynia: guía de viaje e historia | Cómo nació una metrópolis modernista</title>
       <link>https://wanderingcities.com/es/poland/gdynia/</link>
+      <podcast:transcript url="https://wanderingcities.com/poland/gdynia/transcript-es.txt" type="text/plain" language="es"/>
       <description>Gdynia, en Polonia, tiene la casa del marinero polaco, un edificio cuya fachada redondeada imita el puente de mando de un barco y que hoy pertenece a la universidad marítima. El 10 de febrero de 1926, Gdynia obtuvo sus derechos de ciudad, y la calle 10 Lutego lleva el nombre de esa fecha. Escucha el episodio completo para más historias y consejos sobre qué ver.
 
 Otros idiomas y más sobre Gdynia: https://wanderingcities.com/es/poland/gdynia/
