@@ -14,7 +14,47 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-3000.jpg"/>
-    <lastBuildDate>Fri, 25 Dec 2026 08:01:31 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 08:31:42 +0000</lastBuildDate>
+    <item>
+      <title>Kleve Travel Guide &amp; History | From Tudor Bride to Margarine</title>
+      <link>https://wanderingcities.com/germany/kleve/?lang=en</link>
+      <description>Kleve, in Germany, is where a schoolboy named Joseph Beuys stepped forward at a 1933 Nazi book burning in a school yard and pulled a single book on the classification of nature out of the fire. In 1914 the mineral springs that made Bad Kleve a spa town suddenly stopped flowing. Listen to the full episode for more stories and tips on what to see.
+
+Other languages and more about Kleve: https://wanderingcities.com/germany/kleve/?lang=en
+
+Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, heritage and museum websites. The conversation and voices are AI-generated.</description>
+      <itunes:summary>Kleve, in Germany, is where a schoolboy named Joseph Beuys stepped forward at a 1933 Nazi book burning in a school yard and pulled a single book on the classification of nature out of the fire. In 1914 the mineral springs that made Bad Kleve a spa town suddenly stopped flowing. Listen to the full episode for more stories and tips on what to see.
+
+Other languages and more about Kleve: https://wanderingcities.com/germany/kleve/?lang=en
+
+Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, heritage and museum websites. The conversation and voices are AI-generated.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/wandering-cities-kleve-1276674243-v1.mp3" length="22875028" type="audio/mpeg"/>
+      <guid isPermaLink="false">8573ea49-7760-54c4-965b-ebe7faa76ae0</guid>
+      <pubDate>Fri, 25 Dec 2026 08:31:41 +0000</pubDate>
+      <itunes:duration>00:23:40</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Stolberg Travel Guide &amp; History | How Yellow Copper Built a Town</title>
+      <link>https://wanderingcities.com/germany/stolberg/?lang=en</link>
+      <description>Stolberg, in Germany, grew rich on a misunderstanding: people baked red copper with a local yellow ore, believing they were dyeing the metal to look like gold, while actually making brass. In 1888, a wealthy local manufacturer bought the ruined castle and rebuilt it as a romantic fantasy with towers and battlements. Listen to the full episode for more stories and tips on what to see.
+
+Other languages and more about Stolberg: https://wanderingcities.com/germany/stolberg/?lang=en
+
+Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, heritage and museum websites. The conversation and voices are AI-generated.</description>
+      <itunes:summary>Stolberg, in Germany, grew rich on a misunderstanding: people baked red copper with a local yellow ore, believing they were dyeing the metal to look like gold, while actually making brass. In 1888, a wealthy local manufacturer bought the ruined castle and rebuilt it as a romantic fantasy with towers and battlements. Listen to the full episode for more stories and tips on what to see.
+
+Other languages and more about Stolberg: https://wanderingcities.com/germany/stolberg/?lang=en
+
+Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, heritage and museum websites. The conversation and voices are AI-generated.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/wandering-cities-stolberg-1276202704-v1.mp3" length="22780573" type="audio/mpeg"/>
+      <guid isPermaLink="false">6015fd49-f752-586b-ba30-c941719337be</guid>
+      <pubDate>Fri, 25 Dec 2026 08:30:51 +0000</pubDate>
+      <itunes:duration>00:23:34</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Bocholt Travel Guide &amp; History | Two Wheels on the Dutch Border</title>
       <link>https://wanderingcities.com/germany/bocholt/?lang=en</link>
