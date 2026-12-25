@@ -15,12 +15,21 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#123333">
 <link rel="preload" href="/fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/style.css?v=e65bcafe">
+<meta name="robots" content="noindex">
 </head>
 <body class="pod">
 <header class="top"><a href="/" class="brand"><img src="/img/logo.png" alt="" width="36" height="36">Wandering Cities</a></header>
 <main>
 <h1>Page not found</h1><p><a href="/">Browse all cities</a></p>
+<script>
+(()=>{const T={"de": ["Seite nicht gefunden", "Alle Städte ansehen", "/de/", "Alle Städte", "Über uns", "/de/about/", "Bildnachweise", "Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert."], "nl": ["Pagina niet gevonden", "Bekijk alle steden", "/nl/", "Alle steden", "Over", "/nl/about/", "Beeldverantwoording", "Bronnen o.a. Wikipedia en Wikivoyage (CC BY-SA 4.0) en officiële websites over toerisme, erfgoed en musea. Het gesprek en de stemmen zijn door AI gegenereerd."], "fr": ["Page introuvable", "Voir toutes les villes", "/fr/", "Toutes les villes", "À propos", "/fr/about/", "Crédits des images", "Sources, entre autres : Wikipédia et Wikivoyage (CC BY-SA 4.0) ainsi que les sites officiels du tourisme, du patrimoine et des musées. La conversation et les voix sont générées par IA."], "es": ["Página no encontrada", "Ver todas las ciudades", "/es/", "Todas las ciudades", "Acerca de", "/es/about/", "Créditos de las imágenes", "Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de turismo, patrimonio y museos. La conversación y las voces están generadas por IA."], "it": ["Pagina non trovata", "Vedi tutte le città", "/it/", "Tutte le città", "Chi siamo", "/it/about/", "Crediti delle immagini", "Fonti, tra le altre: Wikipedia e Wikivoyage (CC BY-SA 4.0) e siti ufficiali di turismo, patrimonio e musei. La conversazione e le voci sono generate dall'IA."], "pl": ["Nie znaleziono strony", "Zobacz wszystkie miasta", "/", "Wszystkie miasta", "O projekcie", "/about/", "Źródła ilustracji", "Źródła to m.in. Wikipedia i Wikivoyage (CC BY-SA 4.0) oraz oficjalne strony o turystyce, zabytkach i muzeach. Rozmowa i głosy zostały wygenerowane przez AI."]},l=(location.pathname.match(/^\/([a-z]{2})\//)||[])[1],t=T[l];if(!t)return;
+const q=s=>document.querySelector(s),a=q('main a');
+document.documentElement.lang=l;document.title=t[0]+" · Wandering Cities";q('h1').textContent=t[0];
+a.textContent=t[1];a.href=q('.brand').href=t[2];
+addEventListener('DOMContentLoaded',()=>{const f=document.querySelectorAll('footer a');   // the footer comes after this script
+ f[0].textContent=t[3];f[0].href=t[2];f[1].textContent=t[4];f[1].href=t[5];f[2].textContent=t[6];q('footer p').textContent=t[7]})})();
+</script>
 </main>
 <footer><p>Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, heritage and museum websites. The conversation and voices are AI-generated.</p><p><a href="/">All cities</a> · <a href="/about/">About</a> · <a href="/credits/">Image credits</a></p><p class="legal">Text, audio and transcripts © Kajetan Studio. Use for AI training, text and data mining or automated scraping is not permitted (opt-out under Art. 4 EU Directive 2019/790). Photos and map drawings: see the licence shown with each.</p></footer>
 </body>
