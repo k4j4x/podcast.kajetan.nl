@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-3000.jpg"/>
-    <lastBuildDate>Fri, 25 Dec 2026 07:31:36 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 08:01:31 +0000</lastBuildDate>
+    <item>
+      <title>Bocholt Travel Guide &amp; History | Two Wheels on the Dutch Border</title>
+      <link>https://wanderingcities.com/germany/bocholt/?lang=en</link>
+      <description>Bocholt, in Germany, has no lion or eagle on its coat of arms, just a green beech tree that must have exactly 17 leaves, 23 beechnuts and five roots. On March 22nd, 1945, an Allied bombing raid destroyed 84% of the city, and its 1618 town hall was rebuilt brick by brick. Listen to the full episode for more stories and tips on what to see.
+
+Other languages and more about Bocholt: https://wanderingcities.com/germany/bocholt/?lang=en
+
+Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, heritage and museum websites. The conversation and voices are AI-generated.</description>
+      <itunes:summary>Bocholt, in Germany, has no lion or eagle on its coat of arms, just a green beech tree that must have exactly 17 leaves, 23 beechnuts and five roots. On March 22nd, 1945, an Allied bombing raid destroyed 84% of the city, and its 1618 town hall was rebuilt brick by brick. Listen to the full episode for more stories and tips on what to see.
+
+Other languages and more about Bocholt: https://wanderingcities.com/germany/bocholt/?lang=en
+
+Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, heritage and museum websites. The conversation and voices are AI-generated.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/wandering-cities-bocholt-1276001655-v1.mp3" length="24419390" type="audio/mpeg"/>
+      <guid isPermaLink="false">ff20250e-cd78-5995-b146-23ec705437ae</guid>
+      <pubDate>Fri, 25 Dec 2026 08:00:53 +0000</pubDate>
+      <itunes:duration>00:25:16</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Düren Travel Guide &amp; History | Rebuilt from Wartime Rubble</title>
       <link>https://wanderingcities.com/germany/duren/?lang=en</link>
