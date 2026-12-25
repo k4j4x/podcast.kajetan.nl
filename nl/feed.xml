@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-nl-3000.jpg"/>
-    <lastBuildDate>Fri, 25 Dec 2026 04:31:59 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 05:33:51 +0000</lastBuildDate>
+    <item>
+      <title>Oberhausen reisgids &amp; geschiedenis | Van staalcrisis naar nieuw leven</title>
+      <link>https://wanderingcities.com/nl/germany/oberhausen/</link>
+      <description>Oberhausen, in Duitsland, heeft een zwarte stalen gasometer van 117,5 meter hoog, waarin vroeger een ijzeren schijf van 600 ton op het gas dreef en mee op en neer ging met de hoogovens. In 1962 kwamen 26 jonge West-Duitse filmmakers samen op het kortefilmfestival van Oberhausen en verklaarden: "Papa's cinema is dood. Luister de hele aflevering voor meer verhalen en tips over wat je moet zien.
+
+Andere talen en meer over Oberhausen: https://wanderingcities.com/nl/germany/oberhausen/
+
+Bronnen o.a. Wikipedia en Wikivoyage (CC BY-SA 4.0) en officiële websites over toerisme, erfgoed en musea. Het gesprek en de stemmen zijn door AI gegenereerd.</description>
+      <itunes:summary>Oberhausen, in Duitsland, heeft een zwarte stalen gasometer van 117,5 meter hoog, waarin vroeger een ijzeren schijf van 600 ton op het gas dreef en mee op en neer ging met de hoogovens. In 1962 kwamen 26 jonge West-Duitse filmmakers samen op het kortefilmfestival van Oberhausen en verklaarden: "Papa's cinema is dood. Luister de hele aflevering voor meer verhalen en tips over wat je moet zien.
+
+Andere talen en meer over Oberhausen: https://wanderingcities.com/nl/germany/oberhausen/
+
+Bronnen o.a. Wikipedia en Wikivoyage (CC BY-SA 4.0) en officiële websites over toerisme, erfgoed en musea. Het gesprek en de stemmen zijn door AI gegenereerd.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/nl/nl-oberhausen-1276448936-v1.mp3" length="15586609" type="audio/mpeg"/>
+      <guid isPermaLink="false">029baaff-debd-55b5-8fb9-eb1cd0600907</guid>
+      <pubDate>Fri, 25 Dec 2026 05:33:50 +0000</pubDate>
+      <itunes:duration>00:16:07</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Keulen reisgids &amp; geschiedenis | Van Romeins fort tot Kölner Dom</title>
       <link>https://wanderingcities.com/nl/germany/cologne/</link>

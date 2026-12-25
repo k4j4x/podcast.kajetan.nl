@@ -14,7 +14,47 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-de-3000.jpg"/>
-    <lastBuildDate>Fri, 25 Dec 2026 04:31:59 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 05:33:51 +0000</lastBuildDate>
+    <item>
+      <title>Oberhausen Reiseführer &amp; Geschichte | Vom Stahlwerk zur Kulturbühne</title>
+      <link>https://wanderingcities.com/de/germany/oberhausen/</link>
+      <description>Oberhausen in Deutschland hat seinen Namen von einem Bahnhof: Die neue Gemeinde übernahm einfach, was schon auf dem Schild der Bahnstation nahe Schloss Oberhausen stand. 1962 traten in Oberhausen 26 junge Filmemacher vor die Presse, verlasen das Oberhausener Manifest und forderten einen neuen Film mit dem Satz „Papas Kino ist tot“. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
+
+Andere Sprachen und mehr über Oberhausen: https://wanderingcities.com/de/germany/oberhausen/
+
+Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</description>
+      <itunes:summary>Oberhausen in Deutschland hat seinen Namen von einem Bahnhof: Die neue Gemeinde übernahm einfach, was schon auf dem Schild der Bahnstation nahe Schloss Oberhausen stand. 1962 traten in Oberhausen 26 junge Filmemacher vor die Presse, verlasen das Oberhausener Manifest und forderten einen neuen Film mit dem Satz „Papas Kino ist tot“. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
+
+Andere Sprachen und mehr über Oberhausen: https://wanderingcities.com/de/germany/oberhausen/
+
+Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/de/de-oberhausen-1276448936-v1.mp3" length="23705201" type="audio/mpeg"/>
+      <guid isPermaLink="false">ec62aa50-f0e3-5a3a-8dc5-98dd1afe178b</guid>
+      <pubDate>Fri, 25 Dec 2026 05:31:40 +0000</pubDate>
+      <itunes:duration>00:24:34</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Neuss Reiseführer &amp; Geschichte | Deutschlands älteste Stadt am Rhein</title>
+      <link>https://wanderingcities.com/de/germany/neuss/</link>
+      <description>Neuss, in Deutschland, hat auf der Museum Insel Hombroich Pavillons ohne künstliches Licht und ohne Schilder, in denen sich die Farben eines Bildes ändern, wenn draußen eine Wolke vor die Sonne zieht. 1474 belagerte Karl der Kühne Neuss fast ein Jahr lang vergeblich; als Belohnung bekam die Stadt den goldenen Reichsadler im Wappen. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
+
+Andere Sprachen und mehr über Neuss: https://wanderingcities.com/de/germany/neuss/
+
+Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</description>
+      <itunes:summary>Neuss, in Deutschland, hat auf der Museum Insel Hombroich Pavillons ohne künstliches Licht und ohne Schilder, in denen sich die Farben eines Bildes ändern, wenn draußen eine Wolke vor die Sonne zieht. 1474 belagerte Karl der Kühne Neuss fast ein Jahr lang vergeblich; als Belohnung bekam die Stadt den goldenen Reichsadler im Wappen. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
+
+Andere Sprachen und mehr über Neuss: https://wanderingcities.com/de/germany/neuss/
+
+Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/de/de-neuss-1276075502-v1.mp3" length="22381109" type="audio/mpeg"/>
+      <guid isPermaLink="false">a9e19e4e-ed2a-5846-87d6-1edda0233922</guid>
+      <pubDate>Fri, 25 Dec 2026 05:30:49 +0000</pubDate>
+      <itunes:duration>00:23:11</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Köln Reiseführer &amp; Geschichte | 27-Euro-Dom und rebellische Bürger</title>
       <link>https://wanderingcities.com/de/germany/cologne/</link>

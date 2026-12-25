@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-es-3000.jpg"/>
-    <lastBuildDate>Fri, 25 Dec 2026 04:32:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 05:33:52 +0000</lastBuildDate>
+    <item>
+      <title>Oberhausen: guía de viaje e historia | De altos hornos a salas de arte</title>
+      <link>https://wanderingcities.com/es/germany/oberhausen/</link>
+      <description>Oberhausen, en Alemania, tiene un restaurante italiano, el Ilcarpacho, dentro de la Baumister Mule, un viejo molino de viento de 1848. En 1847 llegó el ferrocarril, y la estación tomó el nombre de un castillo cercano, el Sloss Overhausen; después el asentamiento de alrededor adoptó el nombre de la estación. Escucha el episodio completo para más historias y consejos sobre qué ver.
+
+Otros idiomas y más sobre Oberhausen: https://wanderingcities.com/es/germany/oberhausen/
+
+Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de turismo, patrimonio y museos. La conversación y las voces están generadas por IA.</description>
+      <itunes:summary>Oberhausen, en Alemania, tiene un restaurante italiano, el Ilcarpacho, dentro de la Baumister Mule, un viejo molino de viento de 1848. En 1847 llegó el ferrocarril, y la estación tomó el nombre de un castillo cercano, el Sloss Overhausen; después el asentamiento de alrededor adoptó el nombre de la estación. Escucha el episodio completo para más historias y consejos sobre qué ver.
+
+Otros idiomas y más sobre Oberhausen: https://wanderingcities.com/es/germany/oberhausen/
+
+Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de turismo, patrimonio y museos. La conversación y las voces están generadas por IA.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/es/es-oberhausen-1276448936-v1.mp3" length="13881228" type="audio/mpeg"/>
+      <guid isPermaLink="false">ba902ba6-d645-55de-91d8-c8b1e64a6685</guid>
+      <pubDate>Fri, 25 Dec 2026 05:32:12 +0000</pubDate>
+      <itunes:duration>00:14:20</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Colonia: guía de viaje e historia | Una catedral tasada en 27 euros</title>
       <link>https://wanderingcities.com/es/germany/cologne/</link>

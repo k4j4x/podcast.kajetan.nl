@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-fr-3000.jpg"/>
-    <lastBuildDate>Fri, 25 Dec 2026 04:32:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 05:33:52 +0000</lastBuildDate>
+    <item>
+      <title>Oberhausen : guide de voyage et histoire | Des hauts fourneaux à la culture</title>
+      <link>https://wanderingcities.com/fr/germany/oberhausen/</link>
+      <description>Oberhausen, en Allemagne, est dominée par un gazomètre de 117,5 mètres, où un énorme disque flottait sur le gaz stocké et montait avec lui. En 1962, de jeunes cinéastes y ont signé le manifeste d'Oberhausen pour déclarer que le cinéma de papa est mort. Écoutez l'épisode complet pour plus d'histoires et de conseils sur ce qu'il faut voir.
+
+Autres langues et plus sur Oberhausen : https://wanderingcities.com/fr/germany/oberhausen/
+
+Sources, entre autres : Wikipédia et Wikivoyage (CC BY-SA 4.0) ainsi que les sites officiels du tourisme, du patrimoine et des musées. La conversation et les voix sont générées par IA.</description>
+      <itunes:summary>Oberhausen, en Allemagne, est dominée par un gazomètre de 117,5 mètres, où un énorme disque flottait sur le gaz stocké et montait avec lui. En 1962, de jeunes cinéastes y ont signé le manifeste d'Oberhausen pour déclarer que le cinéma de papa est mort. Écoutez l'épisode complet pour plus d'histoires et de conseils sur ce qu'il faut voir.
+
+Autres langues et plus sur Oberhausen : https://wanderingcities.com/fr/germany/oberhausen/
+
+Sources, entre autres : Wikipédia et Wikivoyage (CC BY-SA 4.0) ainsi que les sites officiels du tourisme, du patrimoine et des musées. La conversation et les voix sont générées par IA.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/fr/fr-oberhausen-1276448936-v1.mp3" length="15712618" type="audio/mpeg"/>
+      <guid isPermaLink="false">8fd445e3-e7d5-5e8f-a0df-90ae04f22c66</guid>
+      <pubDate>Fri, 25 Dec 2026 05:32:47 +0000</pubDate>
+      <itunes:duration>00:16:14</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Cologne : guide de voyage et histoire | Entre cathédrale gothique et Kölsch</title>
       <link>https://wanderingcities.com/fr/germany/cologne/</link>
