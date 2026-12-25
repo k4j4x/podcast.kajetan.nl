@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-nl-3000.jpg"/>
-    <lastBuildDate>Fri, 25 Dec 2026 05:33:51 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 06:01:01 +0000</lastBuildDate>
+    <item>
+      <title>Neuss reisgids &amp; geschiedenis | Duitslands vergeten oudste stad</title>
+      <link>https://wanderingcities.com/nl/germany/neuss/</link>
+      <description>Neuss, in Duitsland, zette na een blikseminslag in 1741 een barokke koepel met een standbeeld van Sint Quirinus op de toren van het romaanse Quirinusmünster. In 1474 hield de stad bijna een jaar stand tegen een leger van naar schatting 18.000 man van Karel de Stoute, hertog van Bourgondië. Luister de hele aflevering voor meer verhalen en tips over wat je moet zien.
+
+Andere talen en meer over Neuss: https://wanderingcities.com/nl/germany/neuss/
+
+Bronnen o.a. Wikipedia en Wikivoyage (CC BY-SA 4.0) en officiële websites over toerisme, erfgoed en musea. Het gesprek en de stemmen zijn door AI gegenereerd.</description>
+      <itunes:summary>Neuss, in Duitsland, zette na een blikseminslag in 1741 een barokke koepel met een standbeeld van Sint Quirinus op de toren van het romaanse Quirinusmünster. In 1474 hield de stad bijna een jaar stand tegen een leger van naar schatting 18.000 man van Karel de Stoute, hertog van Bourgondië. Luister de hele aflevering voor meer verhalen en tips over wat je moet zien.
+
+Andere talen en meer over Neuss: https://wanderingcities.com/nl/germany/neuss/
+
+Bronnen o.a. Wikipedia en Wikivoyage (CC BY-SA 4.0) en officiële websites over toerisme, erfgoed en musea. Het gesprek en de stemmen zijn door AI gegenereerd.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/nl/nl-neuss-1276075502-v1.mp3" length="15314930" type="audio/mpeg"/>
+      <guid isPermaLink="false">fca52c6d-f2f8-5718-a521-d511eaf71d5d</guid>
+      <pubDate>Fri, 25 Dec 2026 06:01:00 +0000</pubDate>
+      <itunes:duration>00:15:50</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Oberhausen reisgids &amp; geschiedenis | Van staalcrisis naar nieuw leven</title>
       <link>https://wanderingcities.com/nl/germany/oberhausen/</link>

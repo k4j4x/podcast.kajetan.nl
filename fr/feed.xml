@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-fr-3000.jpg"/>
-    <lastBuildDate>Fri, 25 Dec 2026 05:33:52 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 06:01:01 +0000</lastBuildDate>
+    <item>
+      <title>Neuss : guide de voyage et histoire | Des légions romaines à l'art actuel</title>
+      <link>https://wanderingcities.com/fr/germany/neuss/</link>
+      <description>Neuss, en Allemagne, cache sous le béton et le verre de la Langen Foundation une ancienne base de missiles nucléaires de l'OTAN, et plus bas encore, des vestiges de l'Empire romain. En 1474, Charles le Téméraire, duc de Bourgogne, assiège la ville pendant près d'un an, jusqu'en 1475, mais les habitants tiennent bon. Écoutez l'épisode complet pour plus d'histoires et de conseils sur ce qu'il faut voir.
+
+Autres langues et plus sur Neuss : https://wanderingcities.com/fr/germany/neuss/
+
+Sources, entre autres : Wikipédia et Wikivoyage (CC BY-SA 4.0) ainsi que les sites officiels du tourisme, du patrimoine et des musées. La conversation et les voix sont générées par IA.</description>
+      <itunes:summary>Neuss, en Allemagne, cache sous le béton et le verre de la Langen Foundation une ancienne base de missiles nucléaires de l'OTAN, et plus bas encore, des vestiges de l'Empire romain. En 1474, Charles le Téméraire, duc de Bourgogne, assiège la ville pendant près d'un an, jusqu'en 1475, mais les habitants tiennent bon. Écoutez l'épisode complet pour plus d'histoires et de conseils sur ce qu'il faut voir.
+
+Autres langues et plus sur Neuss : https://wanderingcities.com/fr/germany/neuss/
+
+Sources, entre autres : Wikipédia et Wikivoyage (CC BY-SA 4.0) ainsi que les sites officiels du tourisme, du patrimoine et des musées. La conversation et les voix sont générées par IA.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/fr/fr-neuss-1276075502-v1.mp3" length="10842554" type="audio/mpeg"/>
+      <guid isPermaLink="false">5c0268bb-b5cf-5354-97db-c0ec9e9c0274</guid>
+      <pubDate>Fri, 25 Dec 2026 06:00:26 +0000</pubDate>
+      <itunes:duration>00:11:10</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Oberhausen : guide de voyage et histoire | Des hauts fourneaux à la culture</title>
       <link>https://wanderingcities.com/fr/germany/oberhausen/</link>
