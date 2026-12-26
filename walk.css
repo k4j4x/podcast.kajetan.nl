@@ -10,6 +10,11 @@
 .wopt i{flex:none;box-sizing:border-box;width:24px;height:24px;border-radius:50%;border:2px solid #857a66;background:#fff}.wopt[aria-checked=true]{background:#f4ead6}.wopt[aria-checked=true] i{border:7px solid #1f5554}
 .wopt span{min-width:0;overflow-wrap:anywhere}.wopt b{display:block;line-height:1.25}.wopt small{display:block;font-size:.84rem;line-height:1.3;color:var(--muted)}.wopt[aria-busy=true]{opacity:.55}
 .wsec{padding:12px 20px 4px;font-size:.75rem;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:var(--muted)}
+.wad{flex:none;width:56px;min-height:56px;padding:0;border:0;background:none;cursor:pointer;display:flex;align-items:center;justify-content:center}
+.wad i{box-sizing:border-box;width:34px;height:34px;border-radius:50%;border:2px solid #1f5554;background:#fff;color:#1f5554;display:flex;align-items:center;justify-content:center;font:800 22px/1 Manrope,system-ui,sans-serif}.wad:focus-visible,.wpn:focus-visible,.wpd summary:focus-visible{outline:3px solid var(--amber);outline-offset:-3px}
+.wr .wpr{border-bottom:0;flex:1;min-width:0}.wsec{list-style:none}
+.wpd{margin:0 -16px;border-bottom:1px solid var(--line)}.wpd summary{min-height:48px;box-sizing:border-box;padding:12px 20px;font-weight:800;font-size:.95rem;line-height:1.5;color:#123333;cursor:pointer}.wpd ul{list-style:none;margin:0;padding:0}.wpd li{display:flex;border-top:1px solid var(--line)}
+.wpn{flex:1;min-width:0;padding:8px 0 8px 20px;border:0;background:none;font:inherit;text-align:left;color:#123333;cursor:pointer;overflow-wrap:anywhere}.wpn b,.wpn small{display:block;line-height:1.3}.wpn small{font-size:.84rem;color:var(--muted)}
 .wend{padding:6px 16px;text-align:center;list-style:none}
 .wb:focus-visible,.wb2:focus-visible,.wlk:focus-visible,.wck:focus-visible{outline:3px solid var(--amber);outline-offset:2px}.wopt:focus-visible{outline:3px solid var(--amber);outline-offset:-3px}
 .twv .thd{padding-left:8px;gap:4px}.twv .wbk{flex:none;width:44px;padding:0;font-size:1.6rem;text-align:center}.twv .thd h2{font-size:1.3rem;overflow-wrap:anywhere}
