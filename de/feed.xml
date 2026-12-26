@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-de-3000.jpg"/>
-    <lastBuildDate>Sat, 26 Dec 2026 04:48:51 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 05:32:43 +0000</lastBuildDate>
+    <item>
+      <title>Kleve Reiseführer &amp; Geschichte | Eiszeitgletscher und barocke Gärten</title>
+      <link>https://wanderingcities.com/de/germany/kleve/</link>
+      <description>Kleve, in Deutschland: Auf dem Schulhof seines Gymnasiums rettete der Schüler Joseph Beuys bei einer Bücherverbrennung der Nationalsozialisten ein einziges Buch aus den Flammen, ein Werk von Carl von Linné. Im Jahr 1741 wurde am Springenberg eine stark eisenhaltige Mineralquelle gefunden und Bad Kleve entstand, 1914 versiegte die Quelle plötzlich. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
+
+Andere Sprachen und mehr über Kleve: https://wanderingcities.com/de/germany/kleve/
+
+Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</description>
+      <itunes:summary>Kleve, in Deutschland: Auf dem Schulhof seines Gymnasiums rettete der Schüler Joseph Beuys bei einer Bücherverbrennung der Nationalsozialisten ein einziges Buch aus den Flammen, ein Werk von Carl von Linné. Im Jahr 1741 wurde am Springenberg eine stark eisenhaltige Mineralquelle gefunden und Bad Kleve entstand, 1914 versiegte die Quelle plötzlich. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
+
+Andere Sprachen und mehr über Kleve: https://wanderingcities.com/de/germany/kleve/
+
+Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/de/de-kleve-1276674243-v1.mp3" length="24941109" type="audio/mpeg"/>
+      <guid isPermaLink="false">5b70724f-2a02-5d75-b979-076f72a89bc3</guid>
+      <pubDate>Sat, 26 Dec 2026 05:30:56 +0000</pubDate>
+      <itunes:duration>00:25:51</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Düren Reiseführer &amp; Geschichte | Von Millionären und Kirschkernen</title>
       <link>https://wanderingcities.com/de/germany/duren/</link>
