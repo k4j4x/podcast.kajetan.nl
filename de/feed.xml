@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-de-3000.jpg"/>
-    <lastBuildDate>Sat, 26 Dec 2026 05:32:43 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 06:01:40 +0000</lastBuildDate>
+    <item>
+      <title>Stolberg Reiseführer &amp; Geschichte | Wie Messing die Kupferstadt schuf</title>
+      <link>https://wanderingcities.com/de/germany/stolberg/</link>
+      <description>Stolberg in Deutschland trägt den Beinamen Kupferstadt, obwohl dort nie reines Kupfer hergestellt wurde: Handwerker erhitzten importiertes Kupfer mit dem Zinkerz Galmei, bis es goldgelb wurde, und nannten das Ergebnis gelbes Kupfer. 1909 schenkte der Fabrikant Moritz Kraus der Stadt die Burg, deren Ruine er gekauft und im Stil des Historismus wieder aufgebaut hatte. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
+
+Andere Sprachen und mehr über Stolberg: https://wanderingcities.com/de/germany/stolberg/
+
+Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</description>
+      <itunes:summary>Stolberg in Deutschland trägt den Beinamen Kupferstadt, obwohl dort nie reines Kupfer hergestellt wurde: Handwerker erhitzten importiertes Kupfer mit dem Zinkerz Galmei, bis es goldgelb wurde, und nannten das Ergebnis gelbes Kupfer. 1909 schenkte der Fabrikant Moritz Kraus der Stadt die Burg, deren Ruine er gekauft und im Stil des Historismus wieder aufgebaut hatte. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
+
+Andere Sprachen und mehr über Stolberg: https://wanderingcities.com/de/germany/stolberg/
+
+Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/de/de-stolberg-1276202704-v1.mp3" length="30634551" type="audio/mpeg"/>
+      <guid isPermaLink="false">f9d2dde5-71a2-5eb0-80fe-6b830dcf1195</guid>
+      <pubDate>Sat, 26 Dec 2026 06:01:09 +0000</pubDate>
+      <itunes:duration>00:31:47</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Kleve Reiseführer &amp; Geschichte | Eiszeitgletscher und barocke Gärten</title>
       <link>https://wanderingcities.com/de/germany/kleve/</link>
