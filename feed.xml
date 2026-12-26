@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-3000.jpg"/>
-    <lastBuildDate>Sat, 26 Dec 2026 08:01:15 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 08:31:18 +0000</lastBuildDate>
+    <item>
+      <title>Nürburg Travel Guide &amp; History | A Castle Inside the Racetrack</title>
+      <link>https://wanderingcities.com/germany/nurburg/?lang=en</link>
+      <description>Nürburg, in Germany, has a church whose bronze door shows St. Nicholas on the outside and, cast on the inside, a map of the racetrack around the castle. Work on the track began in 1925, giving jobs to around 2,500 local workers, and it opened in 1927. Listen to the full episode for more stories and tips on what to see.
+
+Other languages and more about Nürburg: https://wanderingcities.com/germany/nurburg/?lang=en
+
+Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, heritage and museum websites. The conversation and voices are AI-generated.</description>
+      <itunes:summary>Nürburg, in Germany, has a church whose bronze door shows St. Nicholas on the outside and, cast on the inside, a map of the racetrack around the castle. Work on the track began in 1925, giving jobs to around 2,500 local workers, and it opened in 1927. Listen to the full episode for more stories and tips on what to see.
+
+Other languages and more about Nürburg: https://wanderingcities.com/germany/nurburg/?lang=en
+
+Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, heritage and museum websites. The conversation and voices are AI-generated.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/wandering-cities-n%C3%BCrburg-1528999933-v1.mp3" length="19416483" type="audio/mpeg"/>
+      <guid isPermaLink="false">f02cb537-f437-5d1f-ace0-9ff97e2ec332</guid>
+      <pubDate>Sat, 26 Dec 2026 08:31:18 +0000</pubDate>
+      <itunes:duration>00:20:04</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Kleve Travel Guide &amp; History | From Tudor Bride to Margarine</title>
       <link>https://wanderingcities.com/germany/kleve/?lang=en</link>
