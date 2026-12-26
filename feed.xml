@@ -14,10 +14,11 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-3000.jpg"/>
-    <lastBuildDate>Fri, 25 Dec 2026 22:25:05 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 04:48:50 +0000</lastBuildDate>
     <item>
       <title>Kleve Travel Guide &amp; History | From Tudor Bride to Margarine</title>
       <link>https://wanderingcities.com/germany/kleve/?lang=en</link>
+      <podcast:transcript url="https://wanderingcities.com/germany/kleve/transcript-en.txt" type="text/plain" language="en"/>
       <description>Kleve, in Germany, is where a schoolboy named Joseph Beuys stepped forward at a 1933 Nazi book burning in a school yard and pulled a single book on the classification of nature out of the fire. In 1914 the mineral springs that made Bad Kleve a spa town suddenly stopped flowing. Listen to the full episode for more stories and tips on what to see.
 
 Other languages and more about Kleve: https://wanderingcities.com/germany/kleve/?lang=en
@@ -38,6 +39,7 @@ Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, he
     <item>
       <title>Stolberg Travel Guide &amp; History | How Yellow Copper Built a Town</title>
       <link>https://wanderingcities.com/germany/stolberg/?lang=en</link>
+      <podcast:transcript url="https://wanderingcities.com/germany/stolberg/transcript-en.txt" type="text/plain" language="en"/>
       <description>Stolberg, in Germany, grew rich on a misunderstanding: people baked red copper with a local yellow ore, believing they were dyeing the metal to look like gold, while actually making brass. In 1888, a wealthy local manufacturer bought the ruined castle and rebuilt it as a romantic fantasy with towers and battlements. Listen to the full episode for more stories and tips on what to see.
 
 Other languages and more about Stolberg: https://wanderingcities.com/germany/stolberg/?lang=en
@@ -58,6 +60,7 @@ Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, he
     <item>
       <title>Bocholt Travel Guide &amp; History | Two Wheels on the Dutch Border</title>
       <link>https://wanderingcities.com/germany/bocholt/?lang=en</link>
+      <podcast:transcript url="https://wanderingcities.com/germany/bocholt/transcript-en.txt" type="text/plain" language="en"/>
       <description>Bocholt, in Germany, has no lion or eagle on its coat of arms, just a green beech tree that must have exactly 17 leaves, 23 beechnuts and five roots. On March 22nd, 1945, an Allied bombing raid destroyed 84% of the city, and its 1618 town hall was rebuilt brick by brick. Listen to the full episode for more stories and tips on what to see.
 
 Other languages and more about Bocholt: https://wanderingcities.com/germany/bocholt/?lang=en

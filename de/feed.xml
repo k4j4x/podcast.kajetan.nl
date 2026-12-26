@@ -14,10 +14,11 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-de-3000.jpg"/>
-    <lastBuildDate>Fri, 25 Dec 2026 22:25:06 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 04:48:51 +0000</lastBuildDate>
     <item>
       <title>Düren Reiseführer &amp; Geschichte | Von Millionären und Kirschkernen</title>
       <link>https://wanderingcities.com/de/germany/duren/</link>
+      <podcast:transcript url="https://wanderingcities.com/germany/duren/transcript-de.txt" type="text/plain" language="de"/>
       <description>Düren, in Deutschland, richtet auf der Annakirmes die Weltmeisterschaft im Kirschkernweitspucken aus, bei der Teilnehmer kleine Kirschkerne auf einer abgemessenen Bahn teilweise über 20 Meter weit spucken. Am 16. November 1944 zerstörte ein alliierter Bombenangriff die Dürener Innenstadt zu 99 Prozent. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
 
 Andere Sprachen und mehr über Düren: https://wanderingcities.com/de/germany/duren/
@@ -38,6 +39,7 @@ Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites 
     <item>
       <title>Oberhausen Reiseführer &amp; Geschichte | Vom Stahlwerk zur Kulturbühne</title>
       <link>https://wanderingcities.com/de/germany/oberhausen/</link>
+      <podcast:transcript url="https://wanderingcities.com/germany/oberhausen/transcript-de.txt" type="text/plain" language="de"/>
       <description>Oberhausen in Deutschland hat seinen Namen von einem Bahnhof: Die neue Gemeinde übernahm einfach, was schon auf dem Schild der Bahnstation nahe Schloss Oberhausen stand. 1962 traten in Oberhausen 26 junge Filmemacher vor die Presse, verlasen das Oberhausener Manifest und forderten einen neuen Film mit dem Satz „Papas Kino ist tot“. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
 
 Andere Sprachen und mehr über Oberhausen: https://wanderingcities.com/de/germany/oberhausen/
@@ -58,6 +60,7 @@ Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites 
     <item>
       <title>Neuss Reiseführer &amp; Geschichte | Deutschlands älteste Stadt am Rhein</title>
       <link>https://wanderingcities.com/de/germany/neuss/</link>
+      <podcast:transcript url="https://wanderingcities.com/germany/neuss/transcript-de.txt" type="text/plain" language="de"/>
       <description>Neuss, in Deutschland, hat auf der Museum Insel Hombroich Pavillons ohne künstliches Licht und ohne Schilder, in denen sich die Farben eines Bildes ändern, wenn draußen eine Wolke vor die Sonne zieht. 1474 belagerte Karl der Kühne Neuss fast ein Jahr lang vergeblich; als Belohnung bekam die Stadt den goldenen Reichsadler im Wappen. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
 
 Andere Sprachen und mehr über Neuss: https://wanderingcities.com/de/germany/neuss/

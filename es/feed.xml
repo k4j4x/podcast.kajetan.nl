@@ -14,10 +14,11 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-es-3000.jpg"/>
-    <lastBuildDate>Fri, 25 Dec 2026 22:25:07 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 04:48:52 +0000</lastBuildDate>
     <item>
       <title>Düren: guía de viaje e historia | La ciudad que renació del papel</title>
       <link>https://wanderingcities.com/es/germany/duren/</link>
+      <podcast:transcript url="https://wanderingcities.com/germany/duren/transcript-es.txt" type="text/plain" language="es"/>
       <description>Düren, en Alemania, recibió la cabeza de Santa Ana robada por un cantero llamado Leonhard, que se la llevó de una iglesia de Maguncia hasta la Martinskirche. En 1506 el papa Julio II decidió que la reliquia podía quedarse en Düren, pese a que Maguncia exigía su devolución. Escucha el episodio completo para más historias y consejos sobre qué ver.
 
 Otros idiomas y más sobre Düren: https://wanderingcities.com/es/germany/duren/
@@ -38,6 +39,7 @@ Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de 
     <item>
       <title>Neuss: guía de viaje e historia | Entre misiles de la OTAN y reliquias</title>
       <link>https://wanderingcities.com/es/germany/neuss/</link>
+      <podcast:transcript url="https://wanderingcities.com/germany/neuss/transcript-es.txt" type="text/plain" language="es"/>
       <description>Neuss, en Alemania, guarda la Fundación Langen, un edificio de hormigón y espejos de agua de Tadao Ando levantado sobre una antigua base de cohetes nucleares de la OTAN. En 1741 un rayo destruyó el techo original y los campanarios de la catedral de San Quirino, y al reconstruirla le pusieron una cúpula barroca. Escucha el episodio completo para más historias y consejos sobre qué ver.
 
 Otros idiomas y más sobre Neuss: https://wanderingcities.com/es/germany/neuss/
@@ -58,6 +60,7 @@ Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de 
     <item>
       <title>Oberhausen: guía de viaje e historia | De altos hornos a salas de arte</title>
       <link>https://wanderingcities.com/es/germany/oberhausen/</link>
+      <podcast:transcript url="https://wanderingcities.com/germany/oberhausen/transcript-es.txt" type="text/plain" language="es"/>
       <description>Oberhausen, en Alemania, tiene un restaurante italiano, el Ilcarpacho, dentro de la Baumister Mule, un viejo molino de viento de 1848. En 1847 llegó el ferrocarril, y la estación tomó el nombre de un castillo cercano, el Sloss Overhausen; después el asentamiento de alrededor adoptó el nombre de la estación. Escucha el episodio completo para más historias y consejos sobre qué ver.
 
 Otros idiomas y más sobre Oberhausen: https://wanderingcities.com/es/germany/oberhausen/
