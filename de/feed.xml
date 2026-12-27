@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-de-3000.jpg"/>
-    <lastBuildDate>Sun, 27 Dec 2026 04:51:49 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 05:35:08 +0000</lastBuildDate>
+    <item>
+      <title>Nürburg Reiseführer &amp; Geschichte | Eine Burg mitten in der Rennstrecke</title>
+      <link>https://wanderingcities.com/de/germany/nurburg/</link>
+      <description>Nürburg, in Deutschland, hat eine Burgruine, die zum Steinbruch wurde: Einheimische holten sich die behauenen Basaltsteine, die heute im Fundament des Hotels Burgstube und im Franziskanerkloster in Adenau stecken. 1534 meldete Amtmann Augustin von Braunsberg, dass ein Sturm das komplette Dach des Hauptturms abgerissen hatte. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
+
+Andere Sprachen und mehr über Nürburg: https://wanderingcities.com/de/germany/nurburg/
+
+Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</description>
+      <itunes:summary>Nürburg, in Deutschland, hat eine Burgruine, die zum Steinbruch wurde: Einheimische holten sich die behauenen Basaltsteine, die heute im Fundament des Hotels Burgstube und im Franziskanerkloster in Adenau stecken. 1534 meldete Amtmann Augustin von Braunsberg, dass ein Sturm das komplette Dach des Hauptturms abgerissen hatte. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
+
+Andere Sprachen und mehr über Nürburg: https://wanderingcities.com/de/germany/nurburg/
+
+Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/de/de-nurburg-1528999933-v1.mp3" length="21938494" type="audio/mpeg"/>
+      <guid isPermaLink="false">75a89728-9c27-590a-8136-e53d566064ef</guid>
+      <pubDate>Sun, 27 Dec 2026 05:33:09 +0000</pubDate>
+      <itunes:duration>00:22:44</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Bocholt Reiseführer &amp; Geschichte | Vom Webstuhl auf den Fahrradsattel</title>
       <link>https://wanderingcities.com/de/germany/bocholt/</link>

@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-nl-3000.jpg"/>
-    <lastBuildDate>Sun, 27 Dec 2026 04:51:49 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 05:35:09 +0000</lastBuildDate>
+    <item>
+      <title>Nürburg reisgids &amp; geschiedenis | Een kasteel midden in het circuit</title>
+      <link>https://wanderingcities.com/nl/germany/nurburg/</link>
+      <description>Nürburg, in Duitsland, staat deels op gestolen kasteelstenen: lokale boeren en monniken uit Adenau reden met karren de vulkaan op om het basalt los te wrikken, en in funderingen van oude pensions zit nog 12e-eeuwse steen. In 1689 brandden Franse troepen van Lodewijk XIV tijdens de Negenjarige Oorlog grote delen van het kasteel plat. Luister de hele aflevering voor meer verhalen en tips over wat je moet zien.
+
+Andere talen en meer over Nürburg: https://wanderingcities.com/nl/germany/nurburg/
+
+Bronnen o.a. Wikipedia en Wikivoyage (CC BY-SA 4.0) en officiële websites over toerisme, erfgoed en musea. Het gesprek en de stemmen zijn door AI gegenereerd.</description>
+      <itunes:summary>Nürburg, in Duitsland, staat deels op gestolen kasteelstenen: lokale boeren en monniken uit Adenau reden met karren de vulkaan op om het basalt los te wrikken, en in funderingen van oude pensions zit nog 12e-eeuwse steen. In 1689 brandden Franse troepen van Lodewijk XIV tijdens de Negenjarige Oorlog grote delen van het kasteel plat. Luister de hele aflevering voor meer verhalen en tips over wat je moet zien.
+
+Andere talen en meer over Nürburg: https://wanderingcities.com/nl/germany/nurburg/
+
+Bronnen o.a. Wikipedia en Wikivoyage (CC BY-SA 4.0) en officiële websites over toerisme, erfgoed en musea. Het gesprek en de stemmen zijn door AI gegenereerd.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/nl/nl-nurburg-1528999933-v1.mp3" length="22472973" type="audio/mpeg"/>
+      <guid isPermaLink="false">84411148-5151-546e-859f-78cdbfdde5af</guid>
+      <pubDate>Sun, 27 Dec 2026 05:35:07 +0000</pubDate>
+      <itunes:duration>00:23:17</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Bocholt reisgids &amp; geschiedenis | De stad waar bijna iedereen fietst</title>
       <link>https://wanderingcities.com/nl/germany/bocholt/</link>
