@@ -14,10 +14,11 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-de-3000.jpg"/>
-    <lastBuildDate>Sat, 26 Dec 2026 22:23:04 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 04:51:49 +0000</lastBuildDate>
     <item>
       <title>Bocholt Reiseführer &amp; Geschichte | Vom Webstuhl auf den Fahrradsattel</title>
       <link>https://wanderingcities.com/de/germany/bocholt/</link>
+      <podcast:transcript url="https://wanderingcities.com/germany/bocholt/transcript-de.txt" type="text/plain" language="de"/>
       <description>Bocholt, in Deutschland, hat ein Stadtwappen mit einer silbernen Buche, die genau 17 Blätter, 23 Bucheckern und fünf Wurzeln hat – so festgelegt, damit niemand das Siegel fälschen konnte. 1852 nahm in einer Bocholter Fabrik die erste Dampfmaschine ihren Betrieb auf und machte aus der ruhigen Handweberstadt ein Kraftzentrum mit rauchenden Schornsteinen. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
 
 Andere Sprachen und mehr über Bocholt: https://wanderingcities.com/de/germany/bocholt/
@@ -38,6 +39,7 @@ Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites 
     <item>
       <title>Stolberg Reiseführer &amp; Geschichte | Wie Messing die Kupferstadt schuf</title>
       <link>https://wanderingcities.com/de/germany/stolberg/</link>
+      <podcast:transcript url="https://wanderingcities.com/germany/stolberg/transcript-de.txt" type="text/plain" language="de"/>
       <description>Stolberg in Deutschland trägt den Beinamen Kupferstadt, obwohl dort nie reines Kupfer hergestellt wurde: Handwerker erhitzten importiertes Kupfer mit dem Zinkerz Galmei, bis es goldgelb wurde, und nannten das Ergebnis gelbes Kupfer. 1909 schenkte der Fabrikant Moritz Kraus der Stadt die Burg, deren Ruine er gekauft und im Stil des Historismus wieder aufgebaut hatte. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
 
 Andere Sprachen und mehr über Stolberg: https://wanderingcities.com/de/germany/stolberg/
@@ -58,6 +60,7 @@ Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites 
     <item>
       <title>Kleve Reiseführer &amp; Geschichte | Eiszeitgletscher und barocke Gärten</title>
       <link>https://wanderingcities.com/de/germany/kleve/</link>
+      <podcast:transcript url="https://wanderingcities.com/germany/kleve/transcript-de.txt" type="text/plain" language="de"/>
       <description>Kleve, in Deutschland: Auf dem Schulhof seines Gymnasiums rettete der Schüler Joseph Beuys bei einer Bücherverbrennung der Nationalsozialisten ein einziges Buch aus den Flammen, ein Werk von Carl von Linné. Im Jahr 1741 wurde am Springenberg eine stark eisenhaltige Mineralquelle gefunden und Bad Kleve entstand, 1914 versiegte die Quelle plötzlich. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
 
 Andere Sprachen und mehr über Kleve: https://wanderingcities.com/de/germany/kleve/

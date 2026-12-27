@@ -14,10 +14,11 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-it-3000.jpg"/>
-    <lastBuildDate>Sat, 26 Dec 2026 22:23:05 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 04:51:50 +0000</lastBuildDate>
     <item>
       <title>Bocholt: guida di viaggio e storia | La città tedesca che vive su due ruote</title>
       <link>https://wanderingcities.com/it/germany/bocholt/</link>
+      <podcast:transcript url="https://wanderingcities.com/germany/bocholt/transcript-it.txt" type="text/plain" language="it"/>
       <description>Bocholt, in Germania, ha nello stemma un faggio che deve avere esattamente 17 foglie, 23 faggiole e cinque radici: nel Medioevo un sigillo con 16 foglie faceva invalidare il documento. Nel marzo 1945, poche settimane prima della fine della guerra, un bombardamento aereo polverizzò l'80% del tessuto urbano in pochi minuti. Ascolta l'episodio completo per altre storie e consigli su cosa vedere.
 
 Altre lingue e altro su Bocholt: https://wanderingcities.com/it/germany/bocholt/
@@ -38,6 +39,7 @@ Fonti, tra le altre: Wikipedia e Wikivoyage (CC BY-SA 4.0) e siti ufficiali di t
     <item>
       <title>Stolberg: guida di viaggio e storia | La città del rame segnata dallo zinco</title>
       <link>https://wanderingcities.com/it/germany/stolberg/</link>
+      <podcast:transcript url="https://wanderingcities.com/germany/stolberg/transcript-it.txt" type="text/plain" language="it"/>
       <description>Stolberg, in Germania, è chiamata la città del rame, ma nella valle non c'era rame: i Kupfermeister fondevano la calamina locale con rame importato e ne ricavavano ottone, il "rame giallo". Tra il 1888 e il 1909 il fabbricante Mauritz Kraus ricostruì il castello, ormai un rudere, come un romantico dell'Ottocento pensava dovesse essere. Ascolta l'episodio completo per altre storie e consigli su cosa vedere.
 
 Altre lingue e altro su Stolberg: https://wanderingcities.com/it/germany/stolberg/
@@ -58,6 +60,7 @@ Fonti, tra le altre: Wikipedia e Wikivoyage (CC BY-SA 4.0) e siti ufficiali di t
     <item>
       <title>Kleve: guida di viaggio e storia | Morene glaciali e giardini barocchi</title>
       <link>https://wanderingcities.com/it/germany/kleve/</link>
+      <podcast:transcript url="https://wanderingcities.com/germany/kleve/transcript-it.txt" type="text/plain" language="it"/>
       <description>Kleve, in Germania, nasconde nella Spiegelturm del suo castello la "toilette degli Staufer": una doppia latrina medievale con un vero sistema di scarico ad acqua. Nel 1914, all'alba della Prima guerra mondiale, la sorgente minerale dello Springenberg smise di colpo di sgorgare, e la stazione termale di Bad Cleve finì da un giorno all'altro. Ascolta l'episodio completo per altre storie e consigli su cosa vedere.
 
 Altre lingue e altro su Kleve: https://wanderingcities.com/it/germany/kleve/

@@ -14,10 +14,11 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-fr-3000.jpg"/>
-    <lastBuildDate>Sat, 26 Dec 2026 22:23:04 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 04:51:49 +0000</lastBuildDate>
     <item>
       <title>Bocholt : guide de voyage et histoire | Cap sur la ville allemande du vélo</title>
       <link>https://wanderingcities.com/fr/germany/bocholt/</link>
+      <podcast:transcript url="https://wanderingcities.com/germany/bocholt/transcript-fr.txt" type="text/plain" language="fr"/>
       <description>Bocholt, en Allemagne, a un quartier où la frontière passe au milieu d'une rue : sur le trottoir de droite, on est en Allemagne, on traverse et on est aux Pays-Bas. En mars 1945, la ville a été bombardée et détruite jusqu'à 84 %, puis reconstruite d'après ses plans cadastraux d'origine. Écoutez l'épisode complet pour plus d'histoires et de conseils sur ce qu'il faut voir.
 
 Autres langues et plus sur Bocholt : https://wanderingcities.com/fr/germany/bocholt/
@@ -38,6 +39,7 @@ Sources, entre autres : Wikipédia et Wikivoyage (CC BY-SA 4.0) ainsi que les si
     <item>
       <title>Stolberg : guide de voyage et histoire | La ville du cuivre née du laiton</title>
       <link>https://wanderingcities.com/fr/germany/stolberg/</link>
+      <podcast:transcript url="https://wanderingcities.com/germany/stolberg/transcript-fr.txt" type="text/plain" language="fr"/>
       <description>Stolberg, en Allemagne, garde un cimetière où les maîtres du cuivre, roturiers et non nobles, reposent sous d'immenses tombes en pierre bleue couvertes de blasons qu'ils s'étaient inventés. En 1888, l'industriel Maurice Kraus a financé la reconstruction des portes fortifiées du château, qui abritent aujourd'hui un musée sur quatre niveaux. Écoutez l'épisode complet pour plus d'histoires et de conseils sur ce qu'il faut voir.
 
 Autres langues et plus sur Stolberg : https://wanderingcities.com/fr/germany/stolberg/
@@ -58,6 +60,7 @@ Sources, entre autres : Wikipédia et Wikivoyage (CC BY-SA 4.0) ainsi que les si
     <item>
       <title>Clèves : guide de voyage et histoire | De la Schwanenburg à Joseph Beuys</title>
       <link>https://wanderingcities.com/fr/germany/kleve/</link>
+      <podcast:transcript url="https://wanderingcities.com/germany/kleve/transcript-fr.txt" type="text/plain" language="fr"/>
       <description>Clèves, en Allemagne, est dominée par le château du Cygne, mais son blason ne montre aucun cygne : trois feuilles de trèfle dorées, car le trèfle sonne comme Clèves en allemand. En 1914, l'année où l'Europe s'embrase, la source minérale du Springenberg s'assèche brutalement, privant la station thermale de sa raison d'être. Écoutez l'épisode complet pour plus d'histoires et de conseils sur ce qu'il faut voir.
 
 Autres langues et plus sur Kleve : https://wanderingcities.com/fr/germany/kleve/
