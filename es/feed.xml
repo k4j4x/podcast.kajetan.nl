@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-es-3000.jpg"/>
-    <lastBuildDate>Sun, 27 Dec 2026 06:31:15 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 07:01:17 +0000</lastBuildDate>
+    <item>
+      <title>Han-sur-Lesse: guía de viaje e historia | Cuando un río desaparece bajo tierra</title>
+      <link>https://wanderingcities.com/es/belgium/han-sur-lesse/</link>
+      <description>Han-sur-Lesse, en Bélgica, es donde la tierra se traga un río, y en su barro apareció un diploma militar romano de Trajano, lanzado como ofrenda al inframundo. En 1959, una tormenta dejó atrapada a la espeleóloga Jacqueline Desmons 41 horas en la cueva, hasta que el buceador Mark Jasinski la rescató a ciegas. Escucha el episodio completo para más historias y consejos sobre qué ver.
+
+Otros idiomas y más sobre Han-sur-Lesse: https://wanderingcities.com/es/belgium/han-sur-lesse/
+
+Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de turismo, patrimonio y museos. La conversación y las voces están generadas por IA.</description>
+      <itunes:summary>Han-sur-Lesse, en Bélgica, es donde la tierra se traga un río, y en su barro apareció un diploma militar romano de Trajano, lanzado como ofrenda al inframundo. En 1959, una tormenta dejó atrapada a la espeleóloga Jacqueline Desmons 41 horas en la cueva, hasta que el buceador Mark Jasinski la rescató a ciegas. Escucha el episodio completo para más historias y consejos sobre qué ver.
+
+Otros idiomas y más sobre Han-sur-Lesse: https://wanderingcities.com/es/belgium/han-sur-lesse/
+
+Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de turismo, patrimonio y museos. La conversación y las voces están generadas por IA.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/es/es-han-sur-lesse-1528999917-v1.mp3" length="21464696" type="audio/mpeg"/>
+      <guid isPermaLink="false">67a7811a-f929-5943-a018-b8ad3477c364</guid>
+      <pubDate>Sun, 27 Dec 2026 07:00:49 +0000</pubDate>
+      <itunes:duration>00:22:14</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Nürburg: guía de viaje e historia | Una aldea medieval en el circuito</title>
       <link>https://wanderingcities.com/es/germany/nurburg/</link>
