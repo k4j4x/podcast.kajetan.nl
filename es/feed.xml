@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-es-3000.jpg"/>
-    <lastBuildDate>Sun, 27 Dec 2026 17:20:24 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 17:31:37 +0000</lastBuildDate>
+    <item>
+      <title>Kerkrade: guía de viaje e historia | Una frontera en medio de la acera</title>
+      <link>https://wanderingcities.com/es/netherlands/kerkrade/</link>
+      <description>Kerkrade, en los Países Bajos, tiene un edificio de oficinas cuyo vestíbulo está partido por la frontera: desde un escritorio alemán, ir al baño de mujeres significa cruzar una línea en el suelo hacia los Países Bajos. En 1815, el Congreso de Viena trazó la frontera por el medio de una calle del pueblo. Escucha el episodio completo para más historias y consejos sobre qué ver.
+
+Otros idiomas y más sobre Kerkrade: https://wanderingcities.com/es/netherlands/kerkrade/
+
+Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de turismo, patrimonio y museos. La conversación y las voces están generadas por IA.</description>
+      <itunes:summary>Kerkrade, en los Países Bajos, tiene un edificio de oficinas cuyo vestíbulo está partido por la frontera: desde un escritorio alemán, ir al baño de mujeres significa cruzar una línea en el suelo hacia los Países Bajos. En 1815, el Congreso de Viena trazó la frontera por el medio de una calle del pueblo. Escucha el episodio completo para más historias y consejos sobre qué ver.
+
+Otros idiomas y más sobre Kerkrade: https://wanderingcities.com/es/netherlands/kerkrade/
+
+Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de turismo, patrimonio y museos. La conversación y las voces están generadas por IA.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/es/es-kerkrade-1528289295-v1.mp3" length="28808641" type="audio/mpeg"/>
+      <guid isPermaLink="false">1882d437-26a6-5a61-a545-c7db16b179bd</guid>
+      <pubDate>Sun, 27 Dec 2026 17:31:04 +0000</pubDate>
+      <itunes:duration>00:29:53</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Han-sur-Lesse: guía de viaje e historia | Cuando un río desaparece bajo tierra</title>
       <link>https://wanderingcities.com/es/belgium/han-sur-lesse/</link>
