@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-nl-3000.jpg"/>
-    <lastBuildDate>Sun, 27 Dec 2026 06:01:34 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 06:31:14 +0000</lastBuildDate>
+    <item>
+      <title>Han-sur-Lesse reisgids &amp; geschiedenis | Waar een rivier ondergronds verdwijnt</title>
+      <link>https://wanderingcities.com/nl/belgium/han-sur-lesse/</link>
+      <description>Han-sur-Lesse, in België: hier verdwijnt de Lesse in een 45 meter diepe kloof, de Gouffre de Belvaux, en stroomt 2 kilometer onder de grond naar het Trou de Han. Op 6 augustus 1817 vond dorpsmolenaar Jean-Baptiste Remi met alleen fakkels als eerste een weg door de droge galerijen van de grot. Luister de hele aflevering voor meer verhalen en tips over wat je moet zien.
+
+Andere talen en meer over Han-sur-Lesse: https://wanderingcities.com/nl/belgium/han-sur-lesse/
+
+Bronnen o.a. Wikipedia en Wikivoyage (CC BY-SA 4.0) en officiële websites over toerisme, erfgoed en musea. Het gesprek en de stemmen zijn door AI gegenereerd.</description>
+      <itunes:summary>Han-sur-Lesse, in België: hier verdwijnt de Lesse in een 45 meter diepe kloof, de Gouffre de Belvaux, en stroomt 2 kilometer onder de grond naar het Trou de Han. Op 6 augustus 1817 vond dorpsmolenaar Jean-Baptiste Remi met alleen fakkels als eerste een weg door de droge galerijen van de grot. Luister de hele aflevering voor meer verhalen en tips over wat je moet zien.
+
+Andere talen en meer over Han-sur-Lesse: https://wanderingcities.com/nl/belgium/han-sur-lesse/
+
+Bronnen o.a. Wikipedia en Wikivoyage (CC BY-SA 4.0) en officiële websites over toerisme, erfgoed en musea. Het gesprek en de stemmen zijn door AI gegenereerd.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/nl/nl-han-sur-lesse-1528999917-v1.mp3" length="15967796" type="audio/mpeg"/>
+      <guid isPermaLink="false">270613d4-c41e-5bbf-87b5-0b62eaf50780</guid>
+      <pubDate>Sun, 27 Dec 2026 06:31:13 +0000</pubDate>
+      <itunes:duration>00:16:30</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Nürburg reisgids &amp; geschiedenis | Een kasteel midden in het circuit</title>
       <link>https://wanderingcities.com/nl/germany/nurburg/</link>
