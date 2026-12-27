@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-it-3000.jpg"/>
-    <lastBuildDate>Sun, 27 Dec 2026 05:35:10 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 06:01:35 +0000</lastBuildDate>
+    <item>
+      <title>Nürburg: guida di viaggio e storia | Dal vulcano medievale all'Inferno Verde</title>
+      <link>https://wanderingcities.com/it/germany/nurburg/</link>
+      <description>Nürburg, in Germania, ha un castello di basalto nero che, dopo l'abbandono, i frati francescani della vicina Adenau smontarono in parte per riparare il loro convento. Nel 1605 truppe nordeuropee occuparono la fortezza e rubarono il piombo colato tra i blocchi della torre principale, che per questo quasi crollò. Ascolta l'episodio completo per altre storie e consigli su cosa vedere.
+
+Altre lingue e altro su Nürburg: https://wanderingcities.com/it/germany/nurburg/
+
+Fonti, tra le altre: Wikipedia e Wikivoyage (CC BY-SA 4.0) e siti ufficiali di turismo, patrimonio e musei. La conversazione e le voci sono generate dall'IA.</description>
+      <itunes:summary>Nürburg, in Germania, ha un castello di basalto nero che, dopo l'abbandono, i frati francescani della vicina Adenau smontarono in parte per riparare il loro convento. Nel 1605 truppe nordeuropee occuparono la fortezza e rubarono il piombo colato tra i blocchi della torre principale, che per questo quasi crollò. Ascolta l'episodio completo per altre storie e consigli su cosa vedere.
+
+Altre lingue e altro su Nürburg: https://wanderingcities.com/it/germany/nurburg/
+
+Fonti, tra le altre: Wikipedia e Wikivoyage (CC BY-SA 4.0) e siti ufficiali di turismo, patrimonio e musei. La conversazione e le voci sono generate dall'IA.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/it/it-nurburg-1528999933-v1.mp3" length="24170864" type="audio/mpeg"/>
+      <guid isPermaLink="false">2c38292f-30c2-5e80-bf98-75fbc0ea326b</guid>
+      <pubDate>Sun, 27 Dec 2026 06:01:33 +0000</pubDate>
+      <itunes:duration>00:25:03</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Bocholt: guida di viaggio e storia | La città tedesca che vive su due ruote</title>
       <link>https://wanderingcities.com/it/germany/bocholt/</link>
