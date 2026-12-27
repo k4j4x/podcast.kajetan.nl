@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-3000.jpg"/>
-    <lastBuildDate>Sun, 27 Dec 2026 17:42:06 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 18:00:48 +0000</lastBuildDate>
+    <item>
+      <title>Bourtange Travel Guide &amp; History | Bullets Instead of Bribes</title>
+      <link>https://wanderingcities.com/netherlands/bourtange/?lang=en</link>
+      <description>Bourtange, in the Netherlands, has a red-painted wooden horse on its five-sided market square, where punished soldiers had to straddle its sharp back with heavy weights tied to their feet. In 1593, Spanish commander Francisco Verdugo attacked with 3,000 men, but their siege trenches filled with groundwater the moment they dug. Listen to the full episode for more stories and tips on what to see.
+
+Other languages and more about Bourtange: https://wanderingcities.com/netherlands/bourtange/?lang=en
+
+Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, heritage and museum websites. The conversation and voices are AI-generated.</description>
+      <itunes:summary>Bourtange, in the Netherlands, has a red-painted wooden horse on its five-sided market square, where punished soldiers had to straddle its sharp back with heavy weights tied to their feet. In 1593, Spanish commander Francisco Verdugo attacked with 3,000 men, but their siege trenches filled with groundwater the moment they dug. Listen to the full episode for more stories and tips on what to see.
+
+Other languages and more about Bourtange: https://wanderingcities.com/netherlands/bourtange/?lang=en
+
+Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, heritage and museum websites. The conversation and voices are AI-generated.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/wandering-cities-bourtange-1528999910-v1.mp3" length="19627903" type="audio/mpeg"/>
+      <guid isPermaLink="false">95817ca2-2c2b-5b25-b20a-641f3d0bbc4d</guid>
+      <pubDate>Sun, 27 Dec 2026 18:00:48 +0000</pubDate>
+      <itunes:duration>00:20:17</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Juist Travel Guide &amp; History | Where Horses Still Rule the Road</title>
       <link>https://wanderingcities.com/germany/juist/?lang=en</link>
