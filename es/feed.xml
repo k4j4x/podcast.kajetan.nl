@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-es-3000.jpg"/>
-    <lastBuildDate>Mon, 28 Dec 2026 08:01:30 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 08:31:30 +0000</lastBuildDate>
+    <item>
+      <title>Juist: guía de viaje e historia | Donde la marea dicta el horario</title>
+      <link>https://wanderingcities.com/es/germany/juist/</link>
+      <description>Juist, en Alemania, tiene un aeródromo al que la avioneta llega desde el continente en 7 minutos; luego un coche de caballos tarda unos 45 minutos en llevarte al pueblo. En 1651, la inundación de San Pedro, la Petriflut, partió la isla en dos y el mar se tragó la iglesia y varias casas. Escucha el episodio completo para más historias y consejos sobre qué ver.
+
+Otros idiomas y más sobre Juist: https://wanderingcities.com/es/germany/juist/
+
+Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de turismo, patrimonio y museos. La conversación y las voces están generadas por IA.</description>
+      <itunes:summary>Juist, en Alemania, tiene un aeródromo al que la avioneta llega desde el continente en 7 minutos; luego un coche de caballos tarda unos 45 minutos en llevarte al pueblo. En 1651, la inundación de San Pedro, la Petriflut, partió la isla en dos y el mar se tragó la iglesia y varias casas. Escucha el episodio completo para más historias y consejos sobre qué ver.
+
+Otros idiomas y más sobre Juist: https://wanderingcities.com/es/germany/juist/
+
+Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de turismo, patrimonio y museos. La conversación y las voces están generadas por IA.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/es/es-juist-1528999932-v1.mp3" length="23281956" type="audio/mpeg"/>
+      <guid isPermaLink="false">1e3b365e-fb55-5ca1-bf5b-9c4deed8ce16</guid>
+      <pubDate>Mon, 28 Dec 2026 08:30:52 +0000</pubDate>
+      <itunes:duration>00:24:07</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Mesen: guía de viaje e historia | Diecinueve minas bajo la colina</title>
       <link>https://wanderingcities.com/es/belgium/messines/</link>

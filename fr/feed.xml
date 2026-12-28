@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-fr-3000.jpg"/>
-    <lastBuildDate>Mon, 28 Dec 2026 08:01:30 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 08:31:29 +0000</lastBuildDate>
+    <item>
+      <title>Juist : guide de voyage et histoire | Là où le cheval remplace la voiture</title>
+      <link>https://wanderingcities.com/fr/germany/juist/</link>
+      <description>Juist, en Allemagne, a un phare qui n'a le droit de clignoter qu'au-dessus des terres de l'île, pour qu'aucun bateau de commerce ne le prenne pour un signal officiel. En février 1651, une tempête a coupé l'île en deux par une brèche de presque 2 km de large. Écoutez l'épisode complet pour plus d'histoires et de conseils sur ce qu'il faut voir.
+
+Autres langues et plus sur Juist : https://wanderingcities.com/fr/germany/juist/
+
+Sources, entre autres : Wikipédia et Wikivoyage (CC BY-SA 4.0) ainsi que les sites officiels du tourisme, du patrimoine et des musées. La conversation et les voix sont générées par IA.</description>
+      <itunes:summary>Juist, en Allemagne, a un phare qui n'a le droit de clignoter qu'au-dessus des terres de l'île, pour qu'aucun bateau de commerce ne le prenne pour un signal officiel. En février 1651, une tempête a coupé l'île en deux par une brèche de presque 2 km de large. Écoutez l'épisode complet pour plus d'histoires et de conseils sur ce qu'il faut voir.
+
+Autres langues et plus sur Juist : https://wanderingcities.com/fr/germany/juist/
+
+Sources, entre autres : Wikipédia et Wikivoyage (CC BY-SA 4.0) ainsi que les sites officiels du tourisme, du patrimoine et des musées. La conversation et les voix sont générées par IA.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/fr/fr-juist-1528999932-v1.mp3" length="16569849" type="audio/mpeg"/>
+      <guid isPermaLink="false">01b3d48d-0989-5269-9b7b-9da8cab31de4</guid>
+      <pubDate>Mon, 28 Dec 2026 08:31:28 +0000</pubDate>
+      <itunes:duration>00:17:08</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Messines : guide de voyage et histoire | Quand 19 mines ont secoué la crête</title>
       <link>https://wanderingcities.com/fr/belgium/messines/</link>
