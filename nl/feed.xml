@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-nl-3000.jpg"/>
-    <lastBuildDate>Mon, 28 Dec 2026 07:31:36 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 08:01:30 +0000</lastBuildDate>
+    <item>
+      <title>Juist reisgids &amp; geschiedenis | Het wandelende eiland zonder auto's</title>
+      <link>https://wanderingcities.com/nl/germany/juist/</link>
+      <description>Juist, in Duitsland, is een eiland zonder auto's: 's ochtends rolt er een vuilniswagen van 1,7 ton door de straten, getrokken door zware trekpaarden. In 1992 kregen de eilanders de oude lantaarn van Memmert en bouwden een eigen vuurtoren, waarvan het licht alleen over het eiland schijnt zodat schepen op zee het niet zien. Luister de hele aflevering voor meer verhalen en tips over wat je moet zien.
+
+Andere talen en meer over Juist: https://wanderingcities.com/nl/germany/juist/
+
+Bronnen o.a. Wikipedia en Wikivoyage (CC BY-SA 4.0) en officiële websites over toerisme, erfgoed en musea. Het gesprek en de stemmen zijn door AI gegenereerd.</description>
+      <itunes:summary>Juist, in Duitsland, is een eiland zonder auto's: 's ochtends rolt er een vuilniswagen van 1,7 ton door de straten, getrokken door zware trekpaarden. In 1992 kregen de eilanders de oude lantaarn van Memmert en bouwden een eigen vuurtoren, waarvan het licht alleen over het eiland schijnt zodat schepen op zee het niet zien. Luister de hele aflevering voor meer verhalen en tips over wat je moet zien.
+
+Andere talen en meer over Juist: https://wanderingcities.com/nl/germany/juist/
+
+Bronnen o.a. Wikipedia en Wikivoyage (CC BY-SA 4.0) en officiële websites over toerisme, erfgoed en musea. Het gesprek en de stemmen zijn door AI gegenereerd.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/nl/nl-juist-1528999932-v1.mp3" length="18107319" type="audio/mpeg"/>
+      <guid isPermaLink="false">fd3b6725-3d98-59e9-94ee-6d6cf8dd39a8</guid>
+      <pubDate>Mon, 28 Dec 2026 08:01:29 +0000</pubDate>
+      <itunes:duration>00:18:44</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Mesen reisgids &amp; geschiedenis | Slapende mijnen onder de velden</title>
       <link>https://wanderingcities.com/nl/belgium/messines/</link>

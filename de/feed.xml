@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-de-3000.jpg"/>
-    <lastBuildDate>Mon, 28 Dec 2026 07:31:35 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 08:01:29 +0000</lastBuildDate>
+    <item>
+      <title>Juist Reiseführer &amp; Geschichte | Wo Flut und Pferde den Takt vorgeben</title>
+      <link>https://wanderingcities.com/de/germany/juist/</link>
+      <description>Juist, in Deutschland, ist autofrei: Die Müllabfuhr fährt mit der Pferdekutsche vor, und selbst Ziegelsteine werden am Hafen vom Schiff auf Pferdekutschen umgeladen. 1651 riss die Petriflut einen bis zu 2 km breiten Durchbruch mitten durch die Insel, und die damalige Inselkirche wurde unterspült und stürzte ein. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
+
+Andere Sprachen und mehr über Juist: https://wanderingcities.com/de/germany/juist/
+
+Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</description>
+      <itunes:summary>Juist, in Deutschland, ist autofrei: Die Müllabfuhr fährt mit der Pferdekutsche vor, und selbst Ziegelsteine werden am Hafen vom Schiff auf Pferdekutschen umgeladen. 1651 riss die Petriflut einen bis zu 2 km breiten Durchbruch mitten durch die Insel, und die damalige Inselkirche wurde unterspült und stürzte ein. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
+
+Andere Sprachen und mehr über Juist: https://wanderingcities.com/de/germany/juist/
+
+Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/de/de-juist-1528999932-v1.mp3" length="21620843" type="audio/mpeg"/>
+      <guid isPermaLink="false">54b94db0-0b75-5a1a-95f6-1ae3b7c5ff79</guid>
+      <pubDate>Mon, 28 Dec 2026 08:00:49 +0000</pubDate>
+      <itunes:duration>00:22:24</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Mesen Reiseführer &amp; Geschichte | Als 19 Minen den Hügelrücken sprengten</title>
       <link>https://wanderingcities.com/de/belgium/messines/</link>
