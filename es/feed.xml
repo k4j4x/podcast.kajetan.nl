@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-es-3000.jpg"/>
-    <lastBuildDate>Mon, 28 Dec 2026 05:32:11 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 06:01:22 +0000</lastBuildDate>
+    <item>
+      <title>Hindeloopen: guía de viaje e historia | La ciudad que se detuvo en el tiempo</title>
+      <link>https://wanderingcities.com/es/netherlands/hindeloopen/</link>
+      <description>Hindeloopen, en los Países Bajos, tiene casas de capitanes con un ancla de hierro en la fachada: si estaba a la vista, el capitán estaba en tierra y disponible para aceptar carga. En 2021 un taller familiar de pintura de Hindeloopen, en su cuarta generación, fue nombrado proveedor oficial de la Casa Real holandesa. Escucha el episodio completo para más historias y consejos sobre qué ver.
+
+Otros idiomas y más sobre Hindeloopen: https://wanderingcities.com/es/netherlands/hindeloopen/
+
+Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de turismo, patrimonio y museos. La conversación y las voces están generadas por IA.</description>
+      <itunes:summary>Hindeloopen, en los Países Bajos, tiene casas de capitanes con un ancla de hierro en la fachada: si estaba a la vista, el capitán estaba en tierra y disponible para aceptar carga. En 2021 un taller familiar de pintura de Hindeloopen, en su cuarta generación, fue nombrado proveedor oficial de la Casa Real holandesa. Escucha el episodio completo para más historias y consejos sobre qué ver.
+
+Otros idiomas y más sobre Hindeloopen: https://wanderingcities.com/es/netherlands/hindeloopen/
+
+Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de turismo, patrimonio y museos. La conversación y las voces están generadas por IA.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/es/es-hindeloopen-1528999913-v1.mp3" length="18641377" type="audio/mpeg"/>
+      <guid isPermaLink="false">67092c9c-aa46-5929-bc4a-406c602ac76f</guid>
+      <pubDate>Mon, 28 Dec 2026 06:00:43 +0000</pubDate>
+      <itunes:duration>00:19:17</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Kerkrade: guía de viaje e historia | Una frontera en medio de la acera</title>
       <link>https://wanderingcities.com/es/netherlands/kerkrade/</link>
