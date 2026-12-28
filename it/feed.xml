@@ -14,10 +14,11 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-it-3000.jpg"/>
-    <lastBuildDate>Mon, 28 Dec 2026 01:35:56 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 04:34:46 +0000</lastBuildDate>
     <item>
       <title>Kerkrade: guida di viaggio e storia | Dal carbone alla Città del Suono</title>
       <link>https://wanderingcities.com/it/netherlands/kerkrade/</link>
+      <podcast:transcript url="https://wanderingcities.com/netherlands/kerkrade/transcript-it.txt" type="text/plain" language="it"/>
       <description>Kerkrade, nei Paesi Bassi, ha una strada, la Nieuwstraat, dove scendendo dal marciapiede si passa dai Paesi Bassi alla Germania, senza muri né sbarre, solo una linea appena intuibile sull'asfalto. Nel 1957, in vista delle bande in arrivo da Africa e Americhe, 2000 abitanti si iscrissero a corsi serali di lingue straniere. Ascolta l'episodio completo per altre storie e consigli su cosa vedere.
 
 Altre lingue e altro su Kerkrade: https://wanderingcities.com/it/netherlands/kerkrade/
@@ -38,6 +39,7 @@ Fonti, tra le altre: Wikipedia e Wikivoyage (CC BY-SA 4.0) e siti ufficiali di t
     <item>
       <title>Han-sur-Lesse: guida di viaggio e storia | Tesori sommersi nel letto della Lesse</title>
       <link>https://wanderingcities.com/it/belgium/han-sur-lesse/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/han-sur-lesse/transcript-it.txt" type="text/plain" language="it"/>
       <description>Han-sur-Lesse, in Belgio, ha una voragine di 45 metri, il gouffre di Belvaux, dove il fiume Lesse sparisce nella collina: nell'età del bronzo vi gettavano armi e dischi d'oro, probabilmente come offerte. Il sifone di Belvaux, dove nel 1971 morì lo speleosub Daniel Amé, fu superato solo nel 1988. Ascolta l'episodio completo per altre storie e consigli su cosa vedere.
 
 Altre lingue e altro su Han-sur-Lesse: https://wanderingcities.com/it/belgium/han-sur-lesse/
@@ -58,6 +60,7 @@ Fonti, tra le altre: Wikipedia e Wikivoyage (CC BY-SA 4.0) e siti ufficiali di t
     <item>
       <title>Nürburg: guida di viaggio e storia | Dal vulcano medievale all'Inferno Verde</title>
       <link>https://wanderingcities.com/it/germany/nurburg/</link>
+      <podcast:transcript url="https://wanderingcities.com/germany/nurburg/transcript-it.txt" type="text/plain" language="it"/>
       <description>Nürburg, in Germania, ha un castello di basalto nero che, dopo l'abbandono, i frati francescani della vicina Adenau smontarono in parte per riparare il loro convento. Nel 1605 truppe nordeuropee occuparono la fortezza e rubarono il piombo colato tra i blocchi della torre principale, che per questo quasi crollò. Ascolta l'episodio completo per altre storie e consigli su cosa vedere.
 
 Altre lingue e altro su Nürburg: https://wanderingcities.com/it/germany/nurburg/

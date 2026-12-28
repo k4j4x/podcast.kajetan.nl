@@ -14,10 +14,11 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-es-3000.jpg"/>
-    <lastBuildDate>Mon, 28 Dec 2026 01:35:56 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 04:34:46 +0000</lastBuildDate>
     <item>
       <title>Kerkrade: guía de viaje e historia | Una frontera en medio de la acera</title>
       <link>https://wanderingcities.com/es/netherlands/kerkrade/</link>
+      <podcast:transcript url="https://wanderingcities.com/netherlands/kerkrade/transcript-es.txt" type="text/plain" language="es"/>
       <description>Kerkrade, en los Países Bajos, tiene un edificio de oficinas cuyo vestíbulo está partido por la frontera: desde un escritorio alemán, ir al baño de mujeres significa cruzar una línea en el suelo hacia los Países Bajos. En 1815, el Congreso de Viena trazó la frontera por el medio de una calle del pueblo. Escucha el episodio completo para más historias y consejos sobre qué ver.
 
 Otros idiomas y más sobre Kerkrade: https://wanderingcities.com/es/netherlands/kerkrade/
@@ -38,6 +39,7 @@ Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de 
     <item>
       <title>Han-sur-Lesse: guía de viaje e historia | Cuando un río desaparece bajo tierra</title>
       <link>https://wanderingcities.com/es/belgium/han-sur-lesse/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/han-sur-lesse/transcript-es.txt" type="text/plain" language="es"/>
       <description>Han-sur-Lesse, en Bélgica, es donde la tierra se traga un río, y en su barro apareció un diploma militar romano de Trajano, lanzado como ofrenda al inframundo. En 1959, una tormenta dejó atrapada a la espeleóloga Jacqueline Desmons 41 horas en la cueva, hasta que el buceador Mark Jasinski la rescató a ciegas. Escucha el episodio completo para más historias y consejos sobre qué ver.
 
 Otros idiomas y más sobre Han-sur-Lesse: https://wanderingcities.com/es/belgium/han-sur-lesse/
@@ -58,6 +60,7 @@ Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de 
     <item>
       <title>Nürburg: guía de viaje e historia | Una aldea medieval en el circuito</title>
       <link>https://wanderingcities.com/es/germany/nurburg/</link>
+      <podcast:transcript url="https://wanderingcities.com/germany/nurburg/transcript-es.txt" type="text/plain" language="es"/>
       <description>Nürburg, en Alemania, tiene grabado en la puerta de bronce de su iglesia, junto a San Nicolás, el trazado del circuito de Nürburgring. En 1689 las tropas francesas de Luis XIV dejaron el castillo en ruinas, y sus piedras de basalto acabaron en granjas y conventos de la zona. Escucha el episodio completo para más historias y consejos sobre qué ver.
 
 Otros idiomas y más sobre Nürburg: https://wanderingcities.com/es/germany/nurburg/

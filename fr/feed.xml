@@ -14,10 +14,11 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-fr-3000.jpg"/>
-    <lastBuildDate>Mon, 28 Dec 2026 01:35:55 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 04:34:46 +0000</lastBuildDate>
     <item>
       <title>Han-sur-Lesse : guide de voyage et histoire | Là où la Lesse s'enfonce sous terre</title>
       <link>https://wanderingcities.com/fr/belgium/han-sur-lesse/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/han-sur-lesse/transcript-fr.txt" type="text/plain" language="fr"/>
       <description>Han-sur-Lesse, en Belgique, devient une île quand le gouffre de Belvaux ne peut plus avaler la Lesse : l'eau encercle le village, et les habitants disent simplement « la Lesse a tourné ». Le 6 août 1817, Jean-Baptiste Rey, le meunier du village, a réussi la première traversée documentée de la grotte par les galeries sèches. Écoutez l'épisode complet pour plus d'histoires et de conseils sur ce qu'il faut voir.
 
 Autres langues et plus sur Han-sur-Lesse : https://wanderingcities.com/fr/belgium/han-sur-lesse/
@@ -38,6 +39,7 @@ Sources, entre autres : Wikipédia et Wikivoyage (CC BY-SA 4.0) ainsi que les si
     <item>
       <title>Nürburg : guide de voyage et histoire | Du château médiéval à l'Enfer Vert</title>
       <link>https://wanderingcities.com/fr/germany/nurburg/</link>
+      <podcast:transcript url="https://wanderingcities.com/germany/nurburg/transcript-fr.txt" type="text/plain" language="fr"/>
       <description>Nürburg, en Allemagne : sur les portes en bronze de l'église Saint-Nicolaus, on voit, fondus dans le métal, le château, l'église et le tracé intégral du circuit automobile. En 1689, les troupes françaises de Louis XIV ont rasé la forteresse pour que les armées ennemies ne puissent plus s'en servir comme base. Écoutez l'épisode complet pour plus d'histoires et de conseils sur ce qu'il faut voir.
 
 Autres langues et plus sur Nürburg : https://wanderingcities.com/fr/germany/nurburg/
