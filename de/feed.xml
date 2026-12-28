@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-de-3000.jpg"/>
-    <lastBuildDate>Mon, 28 Dec 2026 04:34:45 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 05:32:10 +0000</lastBuildDate>
+    <item>
+      <title>Hindeloopen Reiseführer &amp; Geschichte | Königsschlitten und Seemannsgarn</title>
+      <link>https://wanderingcities.com/de/netherlands/hindeloopen/</link>
+      <description>Hindeloopen, in den Niederlanden: Hing an einem Kapitänshaus ein Anker an der Fassade, wussten die Spediteure, dass der Kapitän auf seinem Schiff in Amsterdam noch Frachtraum frei hatte. Auf der Pariser Weltausstellung 1889 wurde ein komplett eingerichtetes Hindelooper Zimmer gezeigt, das ein Publikumsmagnet war. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
+
+Andere Sprachen und mehr über Hindeloopen: https://wanderingcities.com/de/netherlands/hindeloopen/
+
+Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</description>
+      <itunes:summary>Hindeloopen, in den Niederlanden: Hing an einem Kapitänshaus ein Anker an der Fassade, wussten die Spediteure, dass der Kapitän auf seinem Schiff in Amsterdam noch Frachtraum frei hatte. Auf der Pariser Weltausstellung 1889 wurde ein komplett eingerichtetes Hindelooper Zimmer gezeigt, das ein Publikumsmagnet war. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
+
+Andere Sprachen und mehr über Hindeloopen: https://wanderingcities.com/de/netherlands/hindeloopen/
+
+Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/de/de-hindeloopen-1528999913-v1.mp3" length="14705712" type="audio/mpeg"/>
+      <guid isPermaLink="false">f1086a39-3990-54a5-ae07-8797ec5c58b0</guid>
+      <pubDate>Mon, 28 Dec 2026 05:30:34 +0000</pubDate>
+      <itunes:duration>00:15:11</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Han-sur-Lesse Reiseführer &amp; Geschichte | Wenn ein Fluss im Fels verschwindet</title>
       <link>https://wanderingcities.com/de/belgium/han-sur-lesse/</link>
