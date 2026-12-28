@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-es-3000.jpg"/>
-    <lastBuildDate>Mon, 28 Dec 2026 07:01:27 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 07:31:36 +0000</lastBuildDate>
+    <item>
+      <title>Mesen: guía de viaje e historia | Diecinueve minas bajo la colina</title>
+      <link>https://wanderingcities.com/es/belgium/messines/</link>
+      <description>Mesen, en Bélgica, tiene una torre de piedra traída desde Irlanda donde cada 11 de noviembre a las 11 de la mañana el sol ilumina el camino interior. En 1057, Adela de Francia, hija del rey francés, fundó un monasterio de mujeres y, al responder directamente al rey, se saltó al Conde de Flandes. Escucha el episodio completo para más historias y consejos sobre qué ver.
+
+Otros idiomas y más sobre Messines: https://wanderingcities.com/es/belgium/messines/
+
+Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de turismo, patrimonio y museos. La conversación y las voces están generadas por IA.</description>
+      <itunes:summary>Mesen, en Bélgica, tiene una torre de piedra traída desde Irlanda donde cada 11 de noviembre a las 11 de la mañana el sol ilumina el camino interior. En 1057, Adela de Francia, hija del rey francés, fundó un monasterio de mujeres y, al responder directamente al rey, se saltó al Conde de Flandes. Escucha el episodio completo para más historias y consejos sobre qué ver.
+
+Otros idiomas y más sobre Messines: https://wanderingcities.com/es/belgium/messines/
+
+Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de turismo, patrimonio y museos. La conversación y las voces están generadas por IA.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/es/es-messines-1528999925-v1.mp3" length="23756758" type="audio/mpeg"/>
+      <guid isPermaLink="false">718153bc-5cc5-5c04-b55e-34f3dbf3fdb2</guid>
+      <pubDate>Mon, 28 Dec 2026 07:30:57 +0000</pubDate>
+      <itunes:duration>00:24:37</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Hindeloopen: guía de viaje e historia | La ciudad que se detuvo en el tiempo</title>
       <link>https://wanderingcities.com/es/netherlands/hindeloopen/</link>
