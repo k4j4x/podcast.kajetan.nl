@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-nl-3000.jpg"/>
-    <lastBuildDate>Mon, 28 Dec 2026 09:29:29 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 09:32:20 +0000</lastBuildDate>
+    <item>
+      <title>Bourtange reisgids &amp; geschiedenis | Modder als wapen tegen Spanje</title>
+      <link>https://wanderingcities.com/nl/netherlands/bourtange/</link>
+      <description>Bourtange, in Nederland, bewaarde 45.000 pond buskruid in een kruidhuis met een los dak, dat bij een ontploffing als een champagnekurk zou wegschieten om de huizen eromheen te sparen. In 1593 stuurde Francisco Verdugo 3000 man op het nieuwe fort af, maar hun loopgraven liepen vol grondwater en hij moest zich terugtrekken. Luister de hele aflevering voor meer verhalen en tips over wat je moet zien.
+
+Andere talen en meer over Bourtange: https://wanderingcities.com/nl/netherlands/bourtange/
+
+Bronnen o.a. Wikipedia en Wikivoyage (CC BY-SA 4.0) en officiële websites over toerisme, erfgoed en musea. Het gesprek en de stemmen zijn door AI gegenereerd.</description>
+      <itunes:summary>Bourtange, in Nederland, bewaarde 45.000 pond buskruid in een kruidhuis met een los dak, dat bij een ontploffing als een champagnekurk zou wegschieten om de huizen eromheen te sparen. In 1593 stuurde Francisco Verdugo 3000 man op het nieuwe fort af, maar hun loopgraven liepen vol grondwater en hij moest zich terugtrekken. Luister de hele aflevering voor meer verhalen en tips over wat je moet zien.
+
+Andere talen en meer over Bourtange: https://wanderingcities.com/nl/netherlands/bourtange/
+
+Bronnen o.a. Wikipedia en Wikivoyage (CC BY-SA 4.0) en officiële websites over toerisme, erfgoed en musea. Het gesprek en de stemmen zijn door AI gegenereerd.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/nl/nl-bourtange-1528999910-v1.mp3" length="13895124" type="audio/mpeg"/>
+      <guid isPermaLink="false">564a8c1d-6a87-5eba-a43a-630e8a0c5c59</guid>
+      <pubDate>Mon, 28 Dec 2026 09:32:18 +0000</pubDate>
+      <itunes:duration>00:14:21</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Juist reisgids &amp; geschiedenis | Het wandelende eiland zonder auto's</title>
       <link>https://wanderingcities.com/nl/germany/juist/</link>
