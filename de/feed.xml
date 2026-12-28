@@ -14,7 +14,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-de-3000.jpg"/>
-    <lastBuildDate>Mon, 28 Dec 2026 06:01:21 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 06:31:39 +0000</lastBuildDate>
+    <item>
+      <title>Mesen Reiseführer &amp; Geschichte | Als 19 Minen den Hügelrücken sprengten</title>
+      <link>https://wanderingcities.com/de/belgium/messines/</link>
+      <description>Mesen, in Belgien, hat eine Kirche, deren wuchtigen Turm die Einheimischen „Dickkop“ nennen, und darin hängt ein Messingkronleuchter, den der deutsche Veteran Otto Meer stiftete, der hier in der Schlacht gekämpft hatte. Am 7. Juni 1917 zündeten britische Truppen 19 Minen unter dem Höhenrücken bei Mesen – ein Beben, das 19 Sekunden dauerte. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
+
+Andere Sprachen und mehr über Messines: https://wanderingcities.com/de/belgium/messines/
+
+Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</description>
+      <itunes:summary>Mesen, in Belgien, hat eine Kirche, deren wuchtigen Turm die Einheimischen „Dickkop“ nennen, und darin hängt ein Messingkronleuchter, den der deutsche Veteran Otto Meer stiftete, der hier in der Schlacht gekämpft hatte. Am 7. Juni 1917 zündeten britische Truppen 19 Minen unter dem Höhenrücken bei Mesen – ein Beben, das 19 Sekunden dauerte. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
+
+Andere Sprachen und mehr über Messines: https://wanderingcities.com/de/belgium/messines/
+
+Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/de/de-messines-1528999925-v1.mp3" length="23281399" type="audio/mpeg"/>
+      <guid isPermaLink="false">7dc73278-3847-5c71-b750-1f6c3a865d65</guid>
+      <pubDate>Mon, 28 Dec 2026 06:31:39 +0000</pubDate>
+      <itunes:duration>00:24:07</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Hindeloopen Reiseführer &amp; Geschichte | Königsschlitten und Seemannsgarn</title>
       <link>https://wanderingcities.com/de/netherlands/hindeloopen/</link>
