@@ -14,10 +14,11 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-de-3000.jpg"/>
-    <lastBuildDate>Tue, 29 Dec 2026 03:53:50 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 04:40:44 +0000</lastBuildDate>
     <item>
       <title>Bourtange Reiseführer &amp; Geschichte | Die Rückkehr der Sternenfestung</title>
       <link>https://wanderingcities.com/de/netherlands/bourtange/</link>
+      <podcast:transcript url="https://wanderingcities.com/netherlands/bourtange/transcript-de.txt" type="text/plain" language="de"/>
       <description>Bourtange, in den Niederlanden, hat vor dem Haus des Majors ein knallrotes Holzpferd stehen, auf dessen scharfkantigem Rücken bestrafte Soldaten sitzen mussten, oft mit schweren Gewichten an den Füßen. 1672 bot der Fürstbischof von Münster Kapitän Prott 200.000 Gulden für die kampflose Übergabe, doch Prott ließ ausrichten, er habe 200.000 Kugeln für ihn übrig. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
 
 Andere Sprachen und mehr über Bourtange: https://wanderingcities.com/de/netherlands/bourtange/
@@ -38,6 +39,7 @@ Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites 
     <item>
       <title>Juist Reiseführer &amp; Geschichte | Wo Flut und Pferde den Takt vorgeben</title>
       <link>https://wanderingcities.com/de/germany/juist/</link>
+      <podcast:transcript url="https://wanderingcities.com/germany/juist/transcript-de.txt" type="text/plain" language="de"/>
       <description>Juist, in Deutschland, ist autofrei: Die Müllabfuhr fährt mit der Pferdekutsche vor, und selbst Ziegelsteine werden am Hafen vom Schiff auf Pferdekutschen umgeladen. 1651 riss die Petriflut einen bis zu 2 km breiten Durchbruch mitten durch die Insel, und die damalige Inselkirche wurde unterspült und stürzte ein. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
 
 Andere Sprachen und mehr über Juist: https://wanderingcities.com/de/germany/juist/
@@ -58,6 +60,7 @@ Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites 
     <item>
       <title>Mesen Reiseführer &amp; Geschichte | Als 19 Minen den Hügelrücken sprengten</title>
       <link>https://wanderingcities.com/de/belgium/messines/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/messines/transcript-de.txt" type="text/plain" language="de"/>
       <description>Mesen, in Belgien, hat eine Kirche, deren wuchtigen Turm die Einheimischen „Dickkop“ nennen, und darin hängt ein Messingkronleuchter, den der deutsche Veteran Otto Meer stiftete, der hier in der Schlacht gekämpft hatte. Am 7. Juni 1917 zündeten britische Truppen 19 Minen unter dem Höhenrücken bei Mesen – ein Beben, das 19 Sekunden dauerte. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
 
 Andere Sprachen und mehr über Messines: https://wanderingcities.com/de/belgium/messines/

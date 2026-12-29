@@ -14,10 +14,11 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-it-3000.jpg"/>
-    <lastBuildDate>Tue, 29 Dec 2026 03:53:51 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 04:40:46 +0000</lastBuildDate>
     <item>
       <title>Juist: guida di viaggio e storia | Dove i cavalli sostituiscono le auto</title>
       <link>https://wanderingcities.com/it/germany/juist/</link>
+      <podcast:transcript url="https://wanderingcities.com/germany/juist/transcript-it.txt" type="text/plain" language="it"/>
       <description>Juist, in Germany, ha in paese un faro, il Memmert Feuer, la cui luce corre da est a ovest per non farsi vedere dalle navi: salva una vecchia lanterna dell'isola di Memmert. Nel 1651 l'inondazione di San Pietro, la Petriflut, spaccò l'isola in due, che restò divisa per quasi 300 anni. Ascolta l'episodio completo per altre storie e consigli su cosa vedere.
 
 Altre lingue e altro su Juist: https://wanderingcities.com/it/germany/juist/
@@ -38,6 +39,7 @@ Fonti, tra le altre: Wikipedia e Wikivoyage (CC BY-SA 4.0) e siti ufficiali di t
     <item>
       <title>Mesen: guida di viaggio e storia | Mine ancora sepolte sotto i campi</title>
       <link>https://wanderingcities.com/it/belgium/messines/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/messines/transcript-it.txt" type="text/plain" language="it"/>
       <description>Mesen, in Belgio, ha nella chiesa di San Nicola un lampadario in ottone donato da Otto Meyer, soldato tedesco sopravvissuto alla battaglia e poi tornato in città. Il 7 giugno 1917 i britannici fecero esplodere insieme 19 enormi mine, piazzate in tunnel sotto la cresta, e la terra tremò oltre il confine francese. Ascolta l'episodio completo per altre storie e consigli su cosa vedere.
 
 Altre lingue e altro su Messines: https://wanderingcities.com/it/belgium/messines/
@@ -58,6 +60,7 @@ Fonti, tra le altre: Wikipedia e Wikivoyage (CC BY-SA 4.0) e siti ufficiali di t
     <item>
       <title>Hindeloopen: guida di viaggio e storia | Un impero marittimo senza porto</title>
       <link>https://wanderingcities.com/it/netherlands/hindeloopen/</link>
+      <podcast:transcript url="https://wanderingcities.com/netherlands/hindeloopen/transcript-it.txt" type="text/plain" language="it"/>
       <description>Hindeloopen, nei Paesi Bassi, le case dei capitani hanno un'ancora appesa al muro: se era fuori, il capitano era tornato sano e salvo e pronto a firmare contratti. Nel 1940, a 20 gradi sotto zero, i primi cinque atleti della maratona delle 11 città tagliarono il traguardo abbracciati e furono dichiarati tutti vincitori. Ascolta l'episodio completo per altre storie e consigli su cosa vedere.
 
 Altre lingue e altro su Hindeloopen: https://wanderingcities.com/it/netherlands/hindeloopen/

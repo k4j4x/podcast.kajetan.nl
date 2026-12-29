@@ -14,10 +14,11 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-fr-3000.jpg"/>
-    <lastBuildDate>Tue, 29 Dec 2026 03:53:51 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 04:40:45 +0000</lastBuildDate>
     <item>
       <title>Juist : guide de voyage et histoire | Là où le cheval remplace la voiture</title>
       <link>https://wanderingcities.com/fr/germany/juist/</link>
+      <podcast:transcript url="https://wanderingcities.com/germany/juist/transcript-fr.txt" type="text/plain" language="fr"/>
       <description>Juist, en Allemagne, a un phare qui n'a le droit de clignoter qu'au-dessus des terres de l'île, pour qu'aucun bateau de commerce ne le prenne pour un signal officiel. En février 1651, une tempête a coupé l'île en deux par une brèche de presque 2 km de large. Écoutez l'épisode complet pour plus d'histoires et de conseils sur ce qu'il faut voir.
 
 Autres langues et plus sur Juist : https://wanderingcities.com/fr/germany/juist/
@@ -38,6 +39,7 @@ Sources, entre autres : Wikipédia et Wikivoyage (CC BY-SA 4.0) ainsi que les si
     <item>
       <title>Messines : guide de voyage et histoire | Quand 19 mines ont secoué la crête</title>
       <link>https://wanderingcities.com/fr/belgium/messines/</link>
+      <podcast:transcript url="https://wanderingcities.com/belgium/messines/transcript-fr.txt" type="text/plain" language="fr"/>
       <description>Messines, en Belgique, avait oublié sa crypte romane du 11e siècle, jusqu'à ce que la tour de l'église, abattue par les bombardements, transperce le sol et la révèle. Le 7 juin 1917 à 3h10, 19 mines creusées sous les lignes allemandes ont fait exploser près de 450 tonnes d'explosifs. Écoutez l'épisode complet pour plus d'histoires et de conseils sur ce qu'il faut voir.
 
 Autres langues et plus sur Messines : https://wanderingcities.com/fr/belgium/messines/
@@ -58,6 +60,7 @@ Sources, entre autres : Wikipédia et Wikivoyage (CC BY-SA 4.0) ainsi que les si
     <item>
       <title>Hindeloopen : guide de voyage et histoire | Une puissance maritime sans port</title>
       <link>https://wanderingcities.com/fr/netherlands/hindeloopen/</link>
+      <podcast:transcript url="https://wanderingcities.com/netherlands/hindeloopen/transcript-fr.txt" type="text/plain" language="fr"/>
       <description>Hindeloopen, aux Pays-Bas, a des maisons où pendent de lourdes ancres de navire : au 17e siècle, elles signalaient que le capitaine était rentré et acceptait du fret. En novembre 1806, Napoléon signe le décret de Berlin : le blocus continental paralyse le commerce maritime et les bateaux restent à quai. Écoutez l'épisode complet pour plus d'histoires et de conseils sur ce qu'il faut voir.
 
 Autres langues et plus sur Hindeloopen : https://wanderingcities.com/fr/netherlands/hindeloopen/
