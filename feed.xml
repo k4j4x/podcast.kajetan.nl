@@ -14,7 +14,7 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-3000.jpg"/>
-    <lastBuildDate>Tue, 29 Dec 2026 05:02:25 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 05:32:43 +0000</lastBuildDate>
     <item>
       <title>Bourtange Travel Guide &amp; History | Bullets Instead of Bribes</title>
       <link>https://wanderingcities.com/netherlands/bourtange/?lang=en</link>
@@ -92,10 +92,10 @@ Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, he
 Other languages and more about Hindeloopen: https://wanderingcities.com/netherlands/hindeloopen/?lang=en
 
 Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, heritage and museum websites. The conversation and voices are AI-generated.</itunes:summary>
-      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/wandering-cities-hindeloopen-1528999913-v1.mp3" length="21341961" type="audio/mpeg"/>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/wandering-cities-hindeloopen-1528999913-v2.mp3" length="22228452" type="audio/mpeg"/>
       <guid isPermaLink="false">2015a8b2-7891-5e21-a18b-4569d119c225</guid>
       <pubDate>Sun, 27 Dec 2026 07:31:01 +0000</pubDate>
-      <itunes:duration>00:22:04</itunes:duration>
+      <itunes:duration>00:23:00</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
