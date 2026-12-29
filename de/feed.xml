@@ -14,7 +14,7 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-de-3000.jpg"/>
-    <lastBuildDate>Tue, 29 Dec 2026 03:33:13 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 03:53:50 +0000</lastBuildDate>
     <item>
       <title>Bourtange Reiseführer &amp; Geschichte | Die Rückkehr der Sternenfestung</title>
       <link>https://wanderingcities.com/de/netherlands/bourtange/</link>
@@ -78,6 +78,7 @@ Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites 
     <item>
       <title>Hindeloopen Reiseführer &amp; Geschichte | Königsschlitten und Seemannsgarn</title>
       <link>https://wanderingcities.com/de/netherlands/hindeloopen/</link>
+      <podcast:transcript url="https://wanderingcities.com/netherlands/hindeloopen/transcript-de.txt" type="text/plain" language="de"/>
       <description>Hindeloopen, in den Niederlanden: Hing an einem Kapitänshaus ein Anker an der Fassade, wussten die Spediteure, dass der Kapitän auf seinem Schiff in Amsterdam noch Frachtraum frei hatte. Auf der Pariser Weltausstellung 1889 wurde ein komplett eingerichtetes Hindelooper Zimmer gezeigt, das ein Publikumsmagnet war. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
 
 Andere Sprachen und mehr über Hindeloopen: https://wanderingcities.com/de/netherlands/hindeloopen/
