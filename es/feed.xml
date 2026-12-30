@@ -14,7 +14,28 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-es-3000.jpg"/>
-    <lastBuildDate>Wed, 30 Dec 2026 05:16:23 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 05:35:15 +0000</lastBuildDate>
+    <item>
+      <title>Bourtange: guía de viaje e historia | La fortaleza en estrella que nunca cayó</title>
+      <link>https://wanderingcities.com/es/netherlands/bourtange/</link>
+      <podcast:transcript url="https://wanderingcities.com/netherlands/bourtange/transcript-es.txt" type="text/plain" language="es"/>
+      <description>Bourtange, en los Países Bajos, guardaba toneladas de pólvora en un polvorín con muros gordísimos y un techo suelto, para que una explosión levantara el tejado en lugar de arrasar el pueblo. En 1593, las trincheras de las tropas de Francisco Verdugo se inundaron de agua subterránea al cavarlas, y tuvo que retirarse. Escucha el episodio completo para más historias y consejos sobre qué ver.
+
+Otros idiomas y más sobre Bourtange: https://wanderingcities.com/es/netherlands/bourtange/
+
+Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de turismo, patrimonio y museos. La conversación y las voces están generadas por IA.</description>
+      <itunes:summary>Bourtange, en los Países Bajos, guardaba toneladas de pólvora en un polvorín con muros gordísimos y un techo suelto, para que una explosión levantara el tejado en lugar de arrasar el pueblo. En 1593, las trincheras de las tropas de Francisco Verdugo se inundaron de agua subterránea al cavarlas, y tuvo que retirarse. Escucha el episodio completo para más historias y consejos sobre qué ver.
+
+Otros idiomas y más sobre Bourtange: https://wanderingcities.com/es/netherlands/bourtange/
+
+Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de turismo, patrimonio y museos. La conversación y las voces están generadas por IA.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/es/es-bourtange-1528999910-v1.mp3" length="20531391" type="audio/mpeg"/>
+      <guid isPermaLink="false">ab95f145-285a-5320-bb89-e87374b318b7</guid>
+      <pubDate>Wed, 30 Dec 2026 05:30:45 +0000</pubDate>
+      <itunes:duration>00:21:15</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Juist: guía de viaje e historia | Donde la marea dicta el horario</title>
       <link>https://wanderingcities.com/es/germany/juist/</link>
