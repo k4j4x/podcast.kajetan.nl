@@ -14,7 +14,70 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-de-3000.jpg"/>
-    <lastBuildDate>Thu, 31 Dec 2026 05:14:31 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 05:48:43 +0000</lastBuildDate>
+    <item>
+      <title>Bacharach Reiseführer &amp; Geschichte | Die mittelalterliche Weinbörse am Rhein</title>
+      <link>https://wanderingcities.com/de/germany/bacharach/</link>
+      <podcast:transcript url="https://wanderingcities.com/germany/bacharach/transcript-de.txt" type="text/plain" language="de"/>
+      <description>Bacharach in Deutschland hat eine 1000 Jahre alte Burgruine, die Burg Stahleck, in der heute statt Rüstungen hunderte Teenager mit Rucksäcken stehen: Sie ist eine Jugendherberge. 1689 nahmen die Franzosen im Pfälzischen Erbfolgekrieg die Stadt ein und sprengten die Burg und vier Türme der Stadtmauer in die Luft. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
+
+Andere Sprachen und mehr über Bacharach: https://wanderingcities.com/de/germany/bacharach/
+
+Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</description>
+      <itunes:summary>Bacharach in Deutschland hat eine 1000 Jahre alte Burgruine, die Burg Stahleck, in der heute statt Rüstungen hunderte Teenager mit Rucksäcken stehen: Sie ist eine Jugendherberge. 1689 nahmen die Franzosen im Pfälzischen Erbfolgekrieg die Stadt ein und sprengten die Burg und vier Türme der Stadtmauer in die Luft. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
+
+Andere Sprachen und mehr über Bacharach: https://wanderingcities.com/de/germany/bacharach/
+
+Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/de/de-bacharach-1528999948-v1.mp3" length="17136991" type="audio/mpeg"/>
+      <guid isPermaLink="false">ef203190-ed4e-5f79-b5bb-1bb4d4a4a1f5</guid>
+      <pubDate>Thu, 31 Dec 2026 05:40:55 +0000</pubDate>
+      <itunes:duration>00:17:43</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Manderscheid Reiseführer &amp; Geschichte | Urpferdchen und zwei feindliche Burgen</title>
+      <link>https://wanderingcities.com/de/germany/manderscheid/</link>
+      <podcast:transcript url="https://wanderingcities.com/germany/manderscheid/transcript-de.txt" type="text/plain" language="de"/>
+      <description>Manderscheid, in Deutschland: Auf der Ruine der Oberburg lebte der Tagelöhner Matthias Josef Zirbes mit seiner Frau Margarete, hielt Ziegen im kaputten Turm und trieb Stollen in den Schiefer, auf der Suche nach einem Schatz der Trierer Kurfürsten. 1673 zerstörten französische Truppen unter General Furie die Oberburg teilweise, während des Holländischen Krieges. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
+
+Andere Sprachen und mehr über Manderscheid: https://wanderingcities.com/de/germany/manderscheid/
+
+Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</description>
+      <itunes:summary>Manderscheid, in Deutschland: Auf der Ruine der Oberburg lebte der Tagelöhner Matthias Josef Zirbes mit seiner Frau Margarete, hielt Ziegen im kaputten Turm und trieb Stollen in den Schiefer, auf der Suche nach einem Schatz der Trierer Kurfürsten. 1673 zerstörten französische Truppen unter General Furie die Oberburg teilweise, während des Holländischen Krieges. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
+
+Andere Sprachen und mehr über Manderscheid: https://wanderingcities.com/de/germany/manderscheid/
+
+Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/de/de-manderscheid-1528999930-v1.mp3" length="15949991" type="audio/mpeg"/>
+      <guid isPermaLink="false">0c28f388-190a-5ade-aa7b-919ada9fe63a</guid>
+      <pubDate>Thu, 31 Dec 2026 05:34:33 +0000</pubDate>
+      <itunes:duration>00:16:29</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Greetsiel Reiseführer &amp; Geschichte | Ein Fischerdorf ganz ohne Strand</title>
+      <link>https://wanderingcities.com/de/germany/greetsiel/</link>
+      <podcast:transcript url="https://wanderingcities.com/germany/greetsiel/transcript-de.txt" type="text/plain" language="de"/>
+      <description>Greetsiel, in Deutschland: Auf der Turmspitze der Kirche, deren Backsteinwände sich nach innen neigen, dreht sich kein Wetterhahn, sondern ein dreimastiges Schiff aus dem Jahr 1730. Die rote Mühle wurde 1921 auf altem Unterbau neu errichtet, mit Balken und Zahnrädern der Auricher Wallmühle von 1750, und mahlt bis heute mit Windkraft Getreide. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
+
+Andere Sprachen und mehr über Greetsiel: https://wanderingcities.com/de/germany/greetsiel/
+
+Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</description>
+      <itunes:summary>Greetsiel, in Deutschland: Auf der Turmspitze der Kirche, deren Backsteinwände sich nach innen neigen, dreht sich kein Wetterhahn, sondern ein dreimastiges Schiff aus dem Jahr 1730. Die rote Mühle wurde 1921 auf altem Unterbau neu errichtet, mit Balken und Zahnrädern der Auricher Wallmühle von 1750, und mahlt bis heute mit Windkraft Getreide. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
+
+Andere Sprachen und mehr über Greetsiel: https://wanderingcities.com/de/germany/greetsiel/
+
+Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/de/de-greetsiel-1528999927-v1.mp3" length="25101189" type="audio/mpeg"/>
+      <guid isPermaLink="false">4138b9d0-de40-575f-9860-fc67845704d1</guid>
+      <pubDate>Thu, 31 Dec 2026 05:30:56 +0000</pubDate>
+      <itunes:duration>00:26:01</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Bourtange Reiseführer &amp; Geschichte | Die Rückkehr der Sternenfestung</title>
       <link>https://wanderingcities.com/de/netherlands/bourtange/</link>
