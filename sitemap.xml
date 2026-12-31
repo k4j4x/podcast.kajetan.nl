@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://wanderingcities.com/</loc><lastmod>2026-12-30</lastmod></url>
-  <url><loc>https://wanderingcities.com/de/</loc><lastmod>2026-12-30</lastmod></url>
-  <url><loc>https://wanderingcities.com/nl/</loc><lastmod>2026-12-30</lastmod></url>
-  <url><loc>https://wanderingcities.com/fr/</loc><lastmod>2026-12-30</lastmod></url>
-  <url><loc>https://wanderingcities.com/es/</loc><lastmod>2026-12-30</lastmod></url>
-  <url><loc>https://wanderingcities.com/it/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://wanderingcities.com/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://wanderingcities.com/de/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://wanderingcities.com/nl/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://wanderingcities.com/fr/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://wanderingcities.com/es/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://wanderingcities.com/it/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://wanderingcities.com/about/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://wanderingcities.com/de/about/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://wanderingcities.com/nl/about/</loc><lastmod>2026-12-25</lastmod></url>
@@ -2329,24 +2329,30 @@
   <url><loc>https://wanderingcities.com/fr/belgium/bouillon/story/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://wanderingcities.com/es/belgium/bouillon/story/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://wanderingcities.com/it/belgium/bouillon/story/</loc><lastmod>2026-12-18</lastmod></url>
-  <url><loc>https://wanderingcities.com/netherlands/bourtange/</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://wanderingcities.com/de/netherlands/bourtange/</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://wanderingcities.com/nl/netherlands/bourtange/</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://wanderingcities.com/fr/netherlands/bourtange/</loc><lastmod>2026-12-30</lastmod></url>
-  <url><loc>https://wanderingcities.com/es/netherlands/bourtange/</loc><lastmod>2026-12-30</lastmod></url>
-  <url><loc>https://wanderingcities.com/it/netherlands/bourtange/</loc><lastmod>2026-12-30</lastmod></url>
-  <url><loc>https://wanderingcities.com/netherlands/bourtange/podcast/</loc><lastmod>2026-12-30</lastmod></url>
-  <url><loc>https://wanderingcities.com/de/netherlands/bourtange/podcast/</loc><lastmod>2026-12-30</lastmod></url>
-  <url><loc>https://wanderingcities.com/nl/netherlands/bourtange/podcast/</loc><lastmod>2026-12-30</lastmod></url>
-  <url><loc>https://wanderingcities.com/fr/netherlands/bourtange/podcast/</loc><lastmod>2026-12-30</lastmod></url>
-  <url><loc>https://wanderingcities.com/es/netherlands/bourtange/podcast/</loc><lastmod>2026-12-30</lastmod></url>
-  <url><loc>https://wanderingcities.com/it/netherlands/bourtange/podcast/</loc><lastmod>2026-12-30</lastmod></url>
-  <url><loc>https://wanderingcities.com/netherlands/bourtange/story/</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://wanderingcities.com/de/netherlands/bourtange/story/</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://wanderingcities.com/nl/netherlands/bourtange/story/</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://wanderingcities.com/fr/netherlands/bourtange/story/</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://wanderingcities.com/es/netherlands/bourtange/story/</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://wanderingcities.com/it/netherlands/bourtange/story/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://wanderingcities.com/netherlands/bourtange/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://wanderingcities.com/de/netherlands/bourtange/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://wanderingcities.com/nl/netherlands/bourtange/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://wanderingcities.com/fr/netherlands/bourtange/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://wanderingcities.com/es/netherlands/bourtange/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://wanderingcities.com/it/netherlands/bourtange/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://wanderingcities.com/netherlands/bourtange/podcast/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://wanderingcities.com/de/netherlands/bourtange/podcast/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://wanderingcities.com/nl/netherlands/bourtange/podcast/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://wanderingcities.com/fr/netherlands/bourtange/podcast/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://wanderingcities.com/es/netherlands/bourtange/podcast/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://wanderingcities.com/it/netherlands/bourtange/podcast/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://wanderingcities.com/netherlands/bourtange/map/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://wanderingcities.com/de/netherlands/bourtange/map/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://wanderingcities.com/nl/netherlands/bourtange/map/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://wanderingcities.com/fr/netherlands/bourtange/map/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://wanderingcities.com/es/netherlands/bourtange/map/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://wanderingcities.com/it/netherlands/bourtange/map/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://wanderingcities.com/netherlands/bourtange/story/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://wanderingcities.com/de/netherlands/bourtange/story/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://wanderingcities.com/nl/netherlands/bourtange/story/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://wanderingcities.com/fr/netherlands/bourtange/story/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://wanderingcities.com/es/netherlands/bourtange/story/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://wanderingcities.com/it/netherlands/bourtange/story/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://wanderingcities.com/netherlands/breda/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://wanderingcities.com/de/netherlands/breda/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://wanderingcities.com/nl/netherlands/breda/</loc><lastmod>2026-12-26</lastmod></url>
