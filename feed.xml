@@ -14,7 +14,28 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-3000.jpg"/>
-    <lastBuildDate>Fri, 01 Jan 2027 05:11:55 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 05:32:34 +0000</lastBuildDate>
+    <item>
+      <title>Prüm Travel Guide &amp; History | An Emperor's Tomb and a Crater</title>
+      <link>https://wanderingcities.com/germany/prum/?lang=en</link>
+      <podcast:transcript url="https://wanderingcities.com/germany/prum/transcript-en.txt" type="text/plain" language="en"/>
+      <description>Prüm, in Germany, is where Emperor Lothar I retired to become a monk and died six days later; workers found his lost bones while removing the old altar. On July 15th, 1949, 500 tons of explosives stored by French troops inside the Kalvarienberg hill blew up, leaving a 20-metre-deep crater and killing 12 people. Listen to the full episode for more stories and tips on what to see.
+
+Other languages and more about Prüm: https://wanderingcities.com/germany/prum/?lang=en
+
+Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, heritage and museum websites. The conversation and voices are AI-generated.</description>
+      <itunes:summary>Prüm, in Germany, is where Emperor Lothar I retired to become a monk and died six days later; workers found his lost bones while removing the old altar. On July 15th, 1949, 500 tons of explosives stored by French troops inside the Kalvarienberg hill blew up, leaving a 20-metre-deep crater and killing 12 people. Listen to the full episode for more stories and tips on what to see.
+
+Other languages and more about Prüm: https://wanderingcities.com/germany/prum/?lang=en
+
+Sources include Wikipedia and Wikivoyage (CC BY-SA 4.0) and official tourism, heritage and museum websites. The conversation and voices are AI-generated.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/wandering-cities-pr%C3%BCm-1528999935-v1.mp3" length="18920779" type="audio/mpeg"/>
+      <guid isPermaLink="false">4186da38-8671-57f0-a5d3-b19c1a66e097</guid>
+      <pubDate>Fri, 01 Jan 2027 05:30:44 +0000</pubDate>
+      <itunes:duration>00:19:33</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Bacharach Travel Guide &amp; History | How a Reef Built a Rhine Wine Hub</title>
       <link>https://wanderingcities.com/germany/bacharach/?lang=en</link>

@@ -14,7 +14,28 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-es-3000.jpg"/>
-    <lastBuildDate>Fri, 01 Jan 2027 05:11:56 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 05:32:36 +0000</lastBuildDate>
+    <item>
+      <title>Friedrichstadt: guía de viaje e historia | Una ciudad holandesa nacida del fracaso</title>
+      <link>https://wanderingcities.com/es/germany/friedrichstadt/</link>
+      <podcast:transcript url="https://wanderingcities.com/germany/friedrichstadt/transcript-es.txt" type="text/plain" language="es"/>
+      <description>Friedrichstadt, en Alemania, tiene una antigua casa de la moneda, la Alte Münze, que nunca llegó a acuñar ni una sola moneda y acabó sirviendo de almacén. Cuando los católicos llegaron en 1624, se les permitió construir su templo, pero tenían prohibido levantar torres o campanarios. Escucha el episodio completo para más historias y consejos sobre qué ver.
+
+Otros idiomas y más sobre Friedrichstadt: https://wanderingcities.com/es/germany/friedrichstadt/
+
+Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de turismo, patrimonio y museos. La conversación y las voces están generadas por IA.</description>
+      <itunes:summary>Friedrichstadt, en Alemania, tiene una antigua casa de la moneda, la Alte Münze, que nunca llegó a acuñar ni una sola moneda y acabó sirviendo de almacén. Cuando los católicos llegaron en 1624, se les permitió construir su templo, pero tenían prohibido levantar torres o campanarios. Escucha el episodio completo para más historias y consejos sobre qué ver.
+
+Otros idiomas y más sobre Friedrichstadt: https://wanderingcities.com/es/germany/friedrichstadt/
+
+Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de turismo, patrimonio y museos. La conversación y las voces están generadas por IA.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/es/es-friedrichstadt-1528999946-v2.mp3" length="24395852" type="audio/mpeg"/>
+      <guid isPermaLink="false">2191a4e3-569a-56bf-872c-90831f11ce6b</guid>
+      <pubDate>Fri, 01 Jan 2027 05:32:34 +0000</pubDate>
+      <itunes:duration>00:25:17</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Bacharach: guía de viaje e historia | El vino que pagó la multa de Nürnberg</title>
       <link>https://wanderingcities.com/es/germany/bacharach/</link>

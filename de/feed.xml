@@ -14,7 +14,28 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-de-3000.jpg"/>
-    <lastBuildDate>Fri, 01 Jan 2027 05:11:55 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 05:32:35 +0000</lastBuildDate>
+    <item>
+      <title>Friedrichstadt Reiseführer &amp; Geschichte | Wie ein Holländerstädtchen entstand</title>
+      <link>https://wanderingcities.com/de/germany/friedrichstadt/</link>
+      <podcast:transcript url="https://wanderingcities.com/germany/friedrichstadt/transcript-de.txt" type="text/plain" language="de"/>
+      <description>Friedrichstadt, in Deutschland, hat ein Gebäude namens Alte Münze, in dem nie eine einzige Münze geprägt wurde, weil das versprochene Münzprägeprivileg des Herzogs nie ankam. Im Herbst 1850 bombardierte dänische Artillerie die Stadt, und im Paludanus-Haus von 1637 steckt noch heute eine Kanonenkugel im Mauerwerk. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
+
+Andere Sprachen und mehr über Friedrichstadt: https://wanderingcities.com/de/germany/friedrichstadt/
+
+Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</description>
+      <itunes:summary>Friedrichstadt, in Deutschland, hat ein Gebäude namens Alte Münze, in dem nie eine einzige Münze geprägt wurde, weil das versprochene Münzprägeprivileg des Herzogs nie ankam. Im Herbst 1850 bombardierte dänische Artillerie die Stadt, und im Paludanus-Haus von 1637 steckt noch heute eine Kanonenkugel im Mauerwerk. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
+
+Andere Sprachen und mehr über Friedrichstadt: https://wanderingcities.com/de/germany/friedrichstadt/
+
+Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/de/de-friedrichstadt-1528999946-v2.mp3" length="25426377" type="audio/mpeg"/>
+      <guid isPermaLink="false">f0178377-91cf-5729-9ece-da4ce1f3040f</guid>
+      <pubDate>Fri, 01 Jan 2027 05:31:41 +0000</pubDate>
+      <itunes:duration>00:26:22</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Bacharach Reiseführer &amp; Geschichte | Die mittelalterliche Weinbörse am Rhein</title>
       <link>https://wanderingcities.com/de/germany/bacharach/</link>
