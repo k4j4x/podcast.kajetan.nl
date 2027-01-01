@@ -1,6 +1,6 @@
 # Wandering Cities
 
-> Quick travel guides for cities and towns in Belgium and Germany and the Netherlands and Poland, in 6 languages (English, German, Dutch, French, Spanish, Italian): what to see, a map of the highlights, the story of the city, local food, useful phrases and customs. Almost every city also has a free podcast episode (two hosts, with transcript).
+> Quick travel guides for cities and towns in Belgium and Germany and the Netherlands and Poland (France coming soon), in 6 languages (English, German, Dutch, French, Spanish, Italian): what to see, a map of the highlights, the story of the city, local food, useful phrases and customs. Almost every city also has a free podcast episode (two hosts, with transcript).
 
 Episodes, texts and transcripts are made with AI from cited sources (Wikipedia, Wikivoyage and official tourism, heritage and museum websites) and checked against those sources. The conversation and voices are AI-generated.
 
@@ -22,6 +22,7 @@ Currently 291 cities, 1146 episodes, 291 city maps. Each city has:
 ## Country pages
 
 - Belgium: [Phrases](https://wanderingcities.com/belgium/phrases/), [Customs](https://wanderingcities.com/belgium/customs/), [Food](https://wanderingcities.com/belgium/food/)
+- France: [Phrases](https://wanderingcities.com/france/phrases/), [Customs](https://wanderingcities.com/france/customs/), [Food](https://wanderingcities.com/france/food/)
 - Germany: [Phrases](https://wanderingcities.com/germany/phrases/), [Customs](https://wanderingcities.com/germany/customs/), [Food](https://wanderingcities.com/germany/food/)
 - Netherlands: [Phrases](https://wanderingcities.com/netherlands/phrases/), [Customs](https://wanderingcities.com/netherlands/customs/), [Food](https://wanderingcities.com/netherlands/food/)
 - Poland: [Phrases](https://wanderingcities.com/poland/phrases/), [Customs](https://wanderingcities.com/poland/customs/), [Food](https://wanderingcities.com/poland/food/)
