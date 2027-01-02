@@ -14,7 +14,49 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-es-3000.jpg"/>
-    <lastBuildDate>Sat, 02 Jan 2027 04:52:26 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 05:43:53 +0000</lastBuildDate>
+    <item>
+      <title>Cochem: guía de viaje e historia | Quince mil millones bajo tierra</title>
+      <link>https://wanderingcities.com/es/germany/cochem/</link>
+      <podcast:transcript url="https://wanderingcities.com/germany/cochem/transcript-es.txt" type="text/plain" language="es"/>
+      <description>Cochem, en Alemania, guardó durante décadas 15.000 millones de marcos de repuesto en un búnker oculto bajo un falso centro de formación del Bundesbank, en el barrio de Cond. En 1294 el rey Adolfo de Nasau empeñó la ciudad entera, con su castillo y sus habitantes, al arzobispo Boemundo I para pagar su coronación. Escucha el episodio completo para más historias y consejos sobre qué ver.
+
+Otros idiomas y más sobre Cochem: https://wanderingcities.com/es/germany/cochem/
+
+Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de turismo, patrimonio y museos. La conversación y las voces están generadas por IA.</description>
+      <itunes:summary>Cochem, en Alemania, guardó durante décadas 15.000 millones de marcos de repuesto en un búnker oculto bajo un falso centro de formación del Bundesbank, en el barrio de Cond. En 1294 el rey Adolfo de Nasau empeñó la ciudad entera, con su castillo y sus habitantes, al arzobispo Boemundo I para pagar su coronación. Escucha el episodio completo para más historias y consejos sobre qué ver.
+
+Otros idiomas y más sobre Cochem: https://wanderingcities.com/es/germany/cochem/
+
+Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de turismo, patrimonio y museos. La conversación y las voces están generadas por IA.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/es/es-cochem-1528999943-v1.mp3" length="26360646" type="audio/mpeg"/>
+      <guid isPermaLink="false">8b1f731b-7b60-5d11-90f8-4d8344876f66</guid>
+      <pubDate>Sat, 02 Jan 2027 05:40:49 +0000</pubDate>
+      <itunes:duration>00:27:20</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Terschelling: guía de viaje e historia | El mar frío que frena las nubes</title>
+      <link>https://wanderingcities.com/es/netherlands/terschelling/</link>
+      <podcast:transcript url="https://wanderingcities.com/netherlands/terschelling/transcript-es.txt" type="text/plain" language="es"/>
+      <description>Terschelling, en los Países Bajos, es donde Pieter Sip abrió un barril en la playa esperando licor y lo encontró lleno de arándanos rojos, que tiró a las dunas. En 1666 la flota inglesa de Robert Holmes quemó unos 150 barcos mercantes y el pueblo, del que solo quedaron la iglesia y el faro Brandaris. Escucha el episodio completo para más historias y consejos sobre qué ver.
+
+Otros idiomas y más sobre Terschelling: https://wanderingcities.com/es/netherlands/terschelling/
+
+Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de turismo, patrimonio y museos. La conversación y las voces están generadas por IA.</description>
+      <itunes:summary>Terschelling, en los Países Bajos, es donde Pieter Sip abrió un barril en la playa esperando licor y lo encontró lleno de arándanos rojos, que tiró a las dunas. En 1666 la flota inglesa de Robert Holmes quemó unos 150 barcos mercantes y el pueblo, del que solo quedaron la iglesia y el faro Brandaris. Escucha el episodio completo para más historias y consejos sobre qué ver.
+
+Otros idiomas y más sobre Terschelling: https://wanderingcities.com/es/netherlands/terschelling/
+
+Fuentes, entre otras: Wikipedia y Wikivoyage (CC BY-SA 4.0) y webs oficiales de turismo, patrimonio y museos. La conversación y las voces están generadas por IA.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/es/es-terschelling-1528999911-v1.mp3" length="18726215" type="audio/mpeg"/>
+      <guid isPermaLink="false">355078d1-53a1-5b60-b92f-daa68c7306d8</guid>
+      <pubDate>Sat, 02 Jan 2027 05:32:35 +0000</pubDate>
+      <itunes:duration>00:19:22</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Friedrichstadt: guía de viaje e historia | Una ciudad holandesa nacida del fracaso</title>
       <link>https://wanderingcities.com/es/germany/friedrichstadt/</link>

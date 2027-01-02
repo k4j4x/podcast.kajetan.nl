@@ -14,7 +14,91 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
     <itunes:image href="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/cover-de-3000.jpg"/>
-    <lastBuildDate>Sat, 02 Jan 2027 04:52:25 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 05:43:52 +0000</lastBuildDate>
+    <item>
+      <title>Cochem Reiseführer &amp; Geschichte | 15 Milliarden D-Mark im Geheimtresor</title>
+      <link>https://wanderingcities.com/de/germany/cochem/</link>
+      <podcast:transcript url="https://wanderingcities.com/germany/cochem/transcript-de.txt" type="text/plain" language="de"/>
+      <description>Cochem, in Deutschland, hat hinter zwei unscheinbaren Wohnhäusern bis zu 30 Meter tief im Fels einen Bunker, in dem die Bundesbank eine geheime Ersatzwährung für den Fall eines Dritten Weltkriegs lagerte. 1868 kaufte ein Berliner Kaufmann die Burgruine über der Stadt für 300 Taler und ließ sie neugotisch wieder aufbauen. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
+
+Andere Sprachen und mehr über Cochem: https://wanderingcities.com/de/germany/cochem/
+
+Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</description>
+      <itunes:summary>Cochem, in Deutschland, hat hinter zwei unscheinbaren Wohnhäusern bis zu 30 Meter tief im Fels einen Bunker, in dem die Bundesbank eine geheime Ersatzwährung für den Fall eines Dritten Weltkriegs lagerte. 1868 kaufte ein Berliner Kaufmann die Burgruine über der Stadt für 300 Taler und ließ sie neugotisch wieder aufbauen. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
+
+Andere Sprachen und mehr über Cochem: https://wanderingcities.com/de/germany/cochem/
+
+Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/de/de-cochem-1528999943-v1.mp3" length="23283905" type="audio/mpeg"/>
+      <guid isPermaLink="false">3b82e042-8e07-5369-9708-034104e63ae1</guid>
+      <pubDate>Sat, 02 Jan 2027 05:39:49 +0000</pubDate>
+      <itunes:duration>00:24:08</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Prüm Reiseführer &amp; Geschichte | Kaisergrab, Wikinger und ein Krater</title>
+      <link>https://wanderingcities.com/de/germany/prum/</link>
+      <podcast:transcript url="https://wanderingcities.com/germany/prum/transcript-de.txt" type="text/plain" language="de"/>
+      <description>Prüm, in Deutschland, ist der Ort, an dem Kaiser Lothar im Jahr 855 sein Amt niederlegte, Mönch wurde und nur sechs Tage später starb. Am 15. Juli 1949 explodierten im Stollen unter dem Kalvarienberg 500 Tonnen Munition und Sprengstoff der französischen Truppen, und zwölf Menschen starben. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
+
+Andere Sprachen und mehr über Prüm: https://wanderingcities.com/de/germany/prum/
+
+Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</description>
+      <itunes:summary>Prüm, in Deutschland, ist der Ort, an dem Kaiser Lothar im Jahr 855 sein Amt niederlegte, Mönch wurde und nur sechs Tage später starb. Am 15. Juli 1949 explodierten im Stollen unter dem Kalvarienberg 500 Tonnen Munition und Sprengstoff der französischen Truppen, und zwölf Menschen starben. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
+
+Andere Sprachen und mehr über Prüm: https://wanderingcities.com/de/germany/prum/
+
+Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/de/de-prum-1528999935-v1.mp3" length="18930854" type="audio/mpeg"/>
+      <guid isPermaLink="false">5217be8b-cf67-5aa2-86a7-b20796d9d5b1</guid>
+      <pubDate>Sat, 02 Jan 2027 05:38:51 +0000</pubDate>
+      <itunes:duration>00:19:36</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Heimbach Reiseführer &amp; Geschichte | Kunst auf der Burg, Musik im Kraftwerk</title>
+      <link>https://wanderingcities.com/de/germany/heimbach/</link>
+      <podcast:transcript url="https://wanderingcities.com/germany/heimbach/transcript-de.txt" type="text/plain" language="de"/>
+      <description>Heimbach, in Deutschland, lädt jedes Jahr im Juni ins Jugendstilkraftwerk: Beim Kammermusikfestival Spannungen sitzt man zwischen summenden Generatoren aus Messing und hört ein Mozart-Streichquartett. Beim großen Brand von 1687 wurden die Burg auf dem Grauwackefelsen und fast das gesamte Dorf vernichtet, übrig blieb nur ein Ruinenfeld. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
+
+Andere Sprachen und mehr über Heimbach: https://wanderingcities.com/de/germany/heimbach/
+
+Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</description>
+      <itunes:summary>Heimbach, in Deutschland, lädt jedes Jahr im Juni ins Jugendstilkraftwerk: Beim Kammermusikfestival Spannungen sitzt man zwischen summenden Generatoren aus Messing und hört ein Mozart-Streichquartett. Beim großen Brand von 1687 wurden die Burg auf dem Grauwackefelsen und fast das gesamte Dorf vernichtet, übrig blieb nur ein Ruinenfeld. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
+
+Andere Sprachen und mehr über Heimbach: https://wanderingcities.com/de/germany/heimbach/
+
+Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/de/de-heimbach-1528999931-v1.mp3" length="21160262" type="audio/mpeg"/>
+      <guid isPermaLink="false">78ca3b74-7228-5581-9c67-3183298b47b1</guid>
+      <pubDate>Sat, 02 Jan 2027 05:35:30 +0000</pubDate>
+      <itunes:duration>00:21:55</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Terschelling Reiseführer &amp; Geschichte | Sterne, Cranberrys und gebaute Dünen</title>
+      <link>https://wanderingcities.com/de/netherlands/terschelling/</link>
+      <podcast:transcript url="https://wanderingcities.com/netherlands/terschelling/transcript-de.txt" type="text/plain" language="de"/>
+      <description>Terschelling, in den Niederlanden, ist die Insel, auf der ein Insulaner ein angespültes Holzfass fand und auf Wein oder Schnaps hoffte – doch darin waren nur saure Cranberrys. 1932 bauten die Bewohner von Hand einen Deich, indem sie tausende Bündel Dünengras in den Sand pflanzten, und verankerten so den Boschplat an der Insel. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
+
+Andere Sprachen und mehr über Terschelling: https://wanderingcities.com/de/netherlands/terschelling/
+
+Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</description>
+      <itunes:summary>Terschelling, in den Niederlanden, ist die Insel, auf der ein Insulaner ein angespültes Holzfass fand und auf Wein oder Schnaps hoffte – doch darin waren nur saure Cranberrys. 1932 bauten die Bewohner von Hand einen Deich, indem sie tausende Bündel Dünengras in den Sand pflanzten, und verankerten so den Boschplat an der Insel. In der ganzen Folge gibt es mehr Geschichten und Tipps zu den Sehenswürdigkeiten.
+
+Andere Sprachen und mehr über Terschelling: https://wanderingcities.com/de/netherlands/terschelling/
+
+Quellen u. a. Wikipedia und Wikivoyage (CC BY-SA 4.0) sowie offizielle Websites für Tourismus, Denkmalpflege und Museen. Gespräch und Stimmen sind KI-generiert.</itunes:summary>
+      <enclosure url="https://s3.pub1.infomaniak.cloud/object/v1/AUTH_351a2c7d007c4675a12e71f8d3694562/duo-podcast/episodes/de/de-terschelling-1528999911-v1.mp3" length="24537794" type="audio/mpeg"/>
+      <guid isPermaLink="false">2044402f-b610-56d0-9220-2d112332e1e7</guid>
+      <pubDate>Sat, 02 Jan 2027 05:30:55 +0000</pubDate>
+      <itunes:duration>00:25:26</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Friedrichstadt Reiseführer &amp; Geschichte | Wie ein Holländerstädtchen entstand</title>
       <link>https://wanderingcities.com/de/germany/friedrichstadt/</link>
